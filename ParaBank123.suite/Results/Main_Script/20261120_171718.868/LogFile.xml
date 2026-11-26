@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-20 17:17:18.868 +0530"
+ tests="1"  failures="2" errors="2" time="26.783000">
+  <properties>
+   <property name="RunDate" value="2026-11-20 17:17:18.868 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="5" status="error"  time="26.765">
+    <failure type="LogError" message="FAIL: Unable to enter value in First Name:" />
+    <failure type="FAILURE" message="Image Search Error: click Error - Searching For Image: Bad value for &lt;Unknown Context&gt;.  Looking for a point, got &apos;hotspot&apos;. -- Execution Time 0:00:26 Main_Script.script" />
+    <error type="Throw" message="Image Search Error - click Error - Searching For Image: Bad value for &lt;Unknown Context&gt;.  Looking for a point, got &apos;hotspot&apos;." />
+  </testcase>
+ </testsuite>
+</testsuites>

@@ -1,0 +1,1649 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-12 14:45:26.930 +0530"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-12 14:45:27.142 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-12 14:45:29.519 +0530",
+				"message": "chrome --incognito   https://parabank.parasoft.com/[return]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-12 14:45:40.358 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (673, 354)",
+				"image": "(TEXT:\"Customer Login\")",
+				"handlerLine": 6,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-12 14:45:40.453 +0530",
+				"message": "PASS: Customer Login page displayed.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-12 14:45:40.700 +0530",
+				"scriptName": "CommonHandlers.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png",
+				"handlerLine": 8,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:45:42.994 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (636, 526)",
+				"image": "(TEXT:\"Register\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:50.248 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (898, 465)",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:52.134 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (963, 460)",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:52.917 +0530",
+				"message": "Rai",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:52.922 +0530",
+				"message": "PASS: First Name: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:54.586 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (898, 489)",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:56.342 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (965, 484)",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:57.230 +0530",
+				"message": "Srivigna",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:57.236 +0530",
+				"message": "PASS: Last Name: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:45:58.899 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (905, 513)",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:00.701 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (978, 508)",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:01.604 +0530",
+				"message": "Ghanpur",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:01.609 +0530",
+				"message": "PASS: Address: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:03.446 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (919, 538)",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:05.421 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (955, 532)",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:06.355 +0530",
+				"message": "Warangal",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:06.364 +0530",
+				"message": "PASS: City: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:08.093 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (916, 561)",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:09.867 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (999, 556)",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:10.823 +0530",
+				"message": "Telangana",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:10.823 +0530",
+				"message": "PASS: State: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:12.572 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (903, 586)",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:14.446 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (974, 580)",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:15.323 +0530",
+				"message": "506143",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:15.327 +0530",
+				"message": "PASS: Zip Code: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:17.002 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (906, 609)",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:18.852 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (980, 604)",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:19.854 +0530",
+				"message": "8927492701",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:19.861 +0530",
+				"message": "PASS: Phone #: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:21.700 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (919, 633)",
+				"image": "(TEXT:\"SSN:\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:23.747 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (955, 628)",
+				"image": "(TEXT:\"SSN:\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:24.573 +0530",
+				"message": "13413",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-12 14:46:24.583 +0530",
+				"message": "PASS: SSN: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:27.092 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (968, 676)",
+				"image": "(TEXT:\"Username:\")",
+				"handlerLine": 20,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:28.198 +0530",
+				"message": "srivigna758343",
+				"scriptName": "E2E.script",
+				"handlerLine": 21,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:30.633 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (969, 700)",
+				"image": "(TEXT:\"Password:\")",
+				"handlerLine": 23,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:31.666 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "E2E.script",
+				"handlerLine": 24,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:34.041 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (980, 724)",
+				"image": "(TEXT:\"Confirm:\")",
+				"handlerLine": 26,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:35.072 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "E2E.script",
+				"handlerLine": 27,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:37.556 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (980, 754)",
+				"image": "(TEXT:\"REGISTER\")",
+				"handlerLine": 29,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:42.695 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (986, 410)",
+				"image": "(TEXT:\"Your account was created successfully. You are now logged in.\")",
+				"handlerLine": 31,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-12 14:46:42.695 +0530",
+				"message": "Assertion Succeeded: Registration failed(true: ImageFound(Text:\"Your account was created successfully. You are now logged in.\", WaitFor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 31,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_optionalpopups",
+				"timestamp": "2026-11-12 14:46:48.792 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "Unable to Find Image (TEXT:\"Never\"). Text not found.",
+				"image": "(TEXT:\"Never\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_optionalpopups",
+				"timestamp": "2026-11-12 14:46:48.808 +0530",
+				"message": "Never popup did not appear.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_optionalpopups",
+				"timestamp": "2026-11-12 14:46:54.757 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "Unable to Find Image (TEXT:\"No, thanks\"). Text not found.",
+				"image": "(TEXT:\"No, thanks\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_optionalpopups",
+				"timestamp": "2026-11-12 14:46:54.772 +0530",
+				"message": "No, thanks popup did not appear.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:46:56.650 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (647, 570)",
+				"image": "(TEXT:\"Log Out\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:01.465 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (1043, 381)",
+				"image": "(TEXT:\"ATM Services\")",
+				"handlerLine": 6,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:01.465 +0530",
+				"message": "Assertion Succeeded: user has not be logged out(true: ImageFound(Text:\"ATM Services\", WaitFor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:03.117 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (613, 395)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:04.228 +0530",
+				"message": "srivigna758343",
+				"scriptName": "E2E.script",
+				"handlerLine": 9,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:06.605 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (613, 443)",
+				"image": "(TEXT:\"Password:\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:07.635 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "E2E.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:12.494 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (645, 477)",
+				"image": "(TEXT:\"LOG IN\")",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:23.674 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (179, 19)",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 44,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:23.674 +0530",
+				"message": "Assertion Succeeded: Accounts overview page not displayed(true: ImageFound(text:\"Accounts Overview\", WaitFor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 44,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:24.980 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (662, 347)",
+				"image": "(TEXT:\"Welcome Rai Srivigna\")",
+				"handlerLine": 47,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-12 14:47:24.980 +0530",
+				"message": "Assertion Succeeded: customer not logged(true: ImageFound(Text:\"Welcome Rai Srivigna\", WaitFor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 47,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_navigatetoaccountsoverview",
+				"timestamp": "2026-11-12 14:47:28.245 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 3,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_navigatetoaccountsoverview",
+				"timestamp": "2026-11-12 14:47:28.423 +0530",
+				"message": "at (679, 425)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:28.681 +0530",
+				"scriptName": "E2E.script",
+				"message": "(480,270,1440,810)",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png",
+				"handlerLine": 8,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:32.142 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [931,409,983,419]",
+				"image": "(TEXT:\"Balance*\")",
+				"handlerLine": 13,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:32.304 +0530",
+				"message": "(801,434,856,454)",
+				"scriptName": "E2E.script",
+				"handlerLine": 14,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:33.996 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (830, 442)",
+				"image": "(TEXT:\"1 5564\")",
+				"handlerLine": 15,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:38.751 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (948, 435)",
+				"image": "(TEXT:\"CHECKING\")",
+				"handlerLine": 18,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:38.831 +0530",
+				"message": "Account Type: CHECKING",
+				"scriptName": "E2E.script",
+				"handlerLine": 19,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:38.847 +0530",
+				"message": "Account Type Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 20,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:40.380 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [861,453,906,463]",
+				"image": "(TEXT:\"Balance\")",
+				"handlerLine": 32,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:42.070 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [855,476,906,486]",
+				"image": "(TEXT:\"Available\")",
+				"handlerLine": 33,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:42.216 +0530",
+				"message": "(906,448,1061,468)",
+				"scriptName": "E2E.script",
+				"handlerLine": 35,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:42.314 +0530",
+				"message": "(906,471,1055,491)",
+				"scriptName": "E2E.script",
+				"handlerLine": 38,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:42.414 +0530",
+				"message": "Balance Value: S515.50",
+				"scriptName": "E2E.script",
+				"handlerLine": 43,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:42.421 +0530",
+				"message": "Available Value: S515.50",
+				"scriptName": "E2E.script",
+				"handlerLine": 44,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-12 14:47:42.453 +0530",
+				"message": "PASS: Balance and Available amounts are equal.",
+				"scriptName": "E2E.script",
+				"handlerLine": 48,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:44.186 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (680, 402)",
+				"image": "(TEXT:\"Open New Account\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:46.368 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (844, 438)",
+				"image": "(TEXT:\"CHECKING\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:50.589 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (838, 484)",
+				"image": "(TEXT:\"SAVINGS\")",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:52.854 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (876, 563)",
+				"image": "(TEXT:\"OPEN NEW ACCOUNT\")",
+				"handlerLine": 6,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:57.550 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (931, 410)",
+				"image": "(TEXT:\"Congratulations, your account is now open.\")",
+				"handlerLine": 7,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:57.555 +0530",
+				"message": "Assertion Succeeded: opening new account failed(true: ImageFound(Text:\"Congratulations, your account is now open.\", WaitFor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 7,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:57.858 +0530",
+				"scriptName": "E2E.script",
+				"message": "(480,0,1440,1080)",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/New_AccountNumber.png",
+				"handlerLine": 8,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:59.182 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [808,433,973,443]",
+				"image": "(TEXT:\"Your new account number:\")",
+				"handlerLine": 11,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:59.297 +0530",
+				"message": "(808,428,1058,458)",
+				"scriptName": "E2E.script",
+				"handlerLine": 13,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-12 14:47:59.374 +0530",
+				"message": "15675",
+				"scriptName": "E2E.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:01.008 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (668, 449)",
+				"image": "(TEXT:\"Transfer Funds\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:03.351 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (907, 405)",
+				"image": "(TEXT:\"Amount:\")",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:04.134 +0530",
+				"message": "200",
+				"scriptName": "E2E.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:08.010 +0530",
+				"scriptName": "E2E.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"account\")",
+				"handlerLine": 9,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:08.198 +0530",
+				"message": "at (1132, 440)",
+				"scriptName": "E2E.script",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:10.461 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (1141, 486)",
+				"image": "(TEXT:\"15675\")",
+				"handlerLine": 12,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:12.823 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (850, 479)",
+				"image": "(TEXT:\"TRANSFER\")",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:17.744 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (889, 375)",
+				"image": "(TEXT:\"Transfer Complete!\")",
+				"handlerLine": 17,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:17.746 +0530",
+				"message": "Assertion Succeeded: Fund transfer failed(true: ImageFound(Text:\"Transfer Complete!\", WaitFor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 17,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:19.117 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [809,367,969,384]",
+				"image": "(TEXT:\"Transfer Complete!\")",
+				"handlerLine": 20,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:19.244 +0530",
+				"message": "(809,384,1369,434)",
+				"scriptName": "E2E.script",
+				"handlerLine": 21,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:19.302 +0530",
+				"message": "$200.00 has been transferred from account #15564 to account #15675.",
+				"scriptName": "E2E.script",
+				"handlerLine": 22,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:20.664 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (830, 409)",
+				"image": "(TEXT:\"$200.00\")",
+				"handlerLine": 25,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:20.678 +0530",
+				"message": "Assertion Succeeded: Transfer amount mismatch(true: ImageFound(Text:\"$200.00\", WaitFor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 25,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:22.064 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (1086, 409)",
+				"image": "(TEXT:\"1 5564\")",
+				"handlerLine": 28,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:22.064 +0530",
+				"message": "Assertion Succeeded: Source account number mismatch(true: ImageFound(Text:global accountNumber, WaitFor:10,ignoreSpaces:Yes))",
+				"scriptName": "E2E.script",
+				"handlerLine": 28,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:23.542 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (1196, 409)",
+				"image": "(TEXT:\"15675\")",
+				"handlerLine": 30,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:23.545 +0530",
+				"message": "Assertion Succeeded: Destination account number mismatch(true: ImageFound(Text:global newAccountNumber, WaitFor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 30,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:25.129 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (679, 425)",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 35,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:27.281 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [931,409,976,419]",
+				"image": "(TEXT:\"Balance\")",
+				"handlerLine": 38,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:27.394 +0530",
+				"message": "(921,419,1026,449)",
+				"scriptName": "E2E.script",
+				"handlerLine": 39,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:27.457 +0530",
+				"message": "Source Balance: $215.50",
+				"scriptName": "E2E.script",
+				"handlerLine": 40,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:28.873 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [931,409,976,419]",
+				"image": "(TEXT:\"Balance\")",
+				"handlerLine": 43,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:28.996 +0530",
+				"message": "(921,449,1026,479)",
+				"scriptName": "E2E.script",
+				"handlerLine": 44,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:29.072 +0530",
+				"message": "Destination Balance: $300.00",
+				"scriptName": "E2E.script",
+				"handlerLine": 45,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:30.605 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [892,494,921,504]",
+				"image": "(TEXT:\"Total\")",
+				"handlerLine": 48,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:30.723 +0530",
+				"message": "(921,489,1071,524)",
+				"scriptName": "E2E.script",
+				"handlerLine": 49,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:30.779 +0530",
+				"message": "Total Balance: $515.50",
+				"scriptName": "E2E.script",
+				"handlerLine": 50,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:30.941 +0530",
+				"message": "Source Account Balance Verification: FAIL - Mismatch",
+				"scriptName": "E2E.script",
+				"handlerLine": 74,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:30.953 +0530",
+				"message": "Expected: $315.50",
+				"scriptName": "E2E.script",
+				"handlerLine": 75,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:30.985 +0530",
+				"message": "Actual: $215.50",
+				"scriptName": "E2E.script",
+				"handlerLine": 76,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_capturefailurescreenshot",
+				"timestamp": "2026-11-12 14:48:31.239 +0530",
+				"scriptName": "CommonHandlers.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/FailureScreenshot.png",
+				"handlerLine": 2,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_capturefailurescreenshot",
+				"timestamp": "2026-11-12 14:48:31.255 +0530",
+				"message": "Failure screenshot captured.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 3,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:31.398 +0530",
+				"message": "Destination Account Balance Verification: FAIL - Mismatch",
+				"scriptName": "E2E.script",
+				"handlerLine": 74,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:31.414 +0530",
+				"message": "Expected: $200.00",
+				"scriptName": "E2E.script",
+				"handlerLine": 75,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:31.434 +0530",
+				"message": "Actual: $300.00",
+				"scriptName": "E2E.script",
+				"handlerLine": 76,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_capturefailurescreenshot",
+				"timestamp": "2026-11-12 14:48:31.668 +0530",
+				"scriptName": "CommonHandlers.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/FailureScreenshot.png",
+				"handlerLine": 2,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_capturefailurescreenshot",
+				"timestamp": "2026-11-12 14:48:31.678 +0530",
+				"message": "Failure screenshot captured.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 3,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-12 14:48:31.906 +0530",
+				"message": "Total Balance Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 72,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:33.698 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (675, 497)",
+				"image": "(TEXT:\"Find Transactions\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:36.263 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (909, 404)",
+				"image": "(TEXT:\"Select an account:\")",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:38.790 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (947, 409)",
+				"image": "(TEXT:\"1 5564\")",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:41.339 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (873, 691)",
+				"image": "(TEXT:\"Between\")",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:42.322 +0530",
+				"message": "11-12-2026",
+				"scriptName": "E2E.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:44.887 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (1048, 691)",
+				"image": "(TEXT:\"Between\")",
+				"handlerLine": 13,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:45.883 +0530",
+				"message": "11-12-2026",
+				"scriptName": "E2E.script",
+				"handlerLine": 14,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:48.588 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [808,662,928,675]",
+				"image": "(TEXT:\"Find by Date Range\")",
+				"handlerLine": 27,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:48.697 +0530",
+				"message": "SEARCHRECTANGLE = [798,675,1228,775]",
+				"scriptName": "E2E.script",
+				"handlerLine": 28,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:49.268 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (876, 735)",
+				"image": "(TEXT:\"FIND TRANSACTIONS\")",
+				"handlerLine": 29,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:49.477 +0530",
+				"message": "at (876, 735)",
+				"scriptName": "E2E.script",
+				"handlerLine": 30,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:49.487 +0530",
+				"message": "SEARCHRECTANGLE = []",
+				"scriptName": "E2E.script",
+				"handlerLine": 31,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:55.256 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (987, 442)",
+				"image": "(TEXT:\"Funds Transfer Sent\")",
+				"handlerLine": 35,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:55.351 +0530",
+				"message": "Trasaction details found",
+				"scriptName": "E2E.script",
+				"handlerLine": 36,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:58.555 +0530",
+				"scriptName": "E2E.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"Funds Transfer Sent\")",
+				"handlerLine": 43,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:48:58.743 +0530",
+				"message": "at (987, 470)",
+				"scriptName": "E2E.script",
+				"handlerLine": 44,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:49:00.243 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (1130, 471)",
+				"image": "(TEXT:\"$200.00\")",
+				"handlerLine": 46,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:49:00.243 +0530",
+				"message": "Assertion Succeeded: Transaction amount mismatch(true: ImageFound(Text:\"$200.00\", WaitFor:5))",
+				"scriptName": "E2E.script",
+				"handlerLine": 46,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:49:01.793 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (967, 458)",
+				"image": "(TEXT:\"Funds Transfer Sent\")",
+				"handlerLine": 47,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:49:01.796 +0530",
+				"message": "Assertion Succeeded: Transaction description mismatch(true: ImageFound(Text:\"Funds Transfer Sent\", WaitFor:5))",
+				"scriptName": "E2E.script",
+				"handlerLine": 47,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:49:03.293 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (923, 481)",
+				"image": "(TEXT:\"Debit\")",
+				"handlerLine": 48,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-12 14:49:03.312 +0530",
+				"message": "Assertion Succeeded: Transaction type mismatch(true: ImageFound(Text:\"Debit\", WaitFor:5))",
+				"scriptName": "E2E.script",
+				"handlerLine": 48,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:05.274 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (682, 522)",
+				"image": "(TEXT:\"Update Contact Info\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:07.445 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (895, 417)",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 17,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:07.650 +0530",
+				"message": "at (995, 417)",
+				"scriptName": "E2E.script",
+				"handlerLine": 18,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:08.391 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "E2E.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:09.260 +0530",
+				"message": "Kondra",
+				"scriptName": "E2E.script",
+				"handlerLine": 20,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:11.976 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (962, 436)",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 22,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:12.718 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "E2E.script",
+				"handlerLine": 23,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:13.603 +0530",
+				"message": "Anjali",
+				"scriptName": "E2E.script",
+				"handlerLine": 24,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:15.821 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (975, 460)",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 26,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:16.562 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "E2E.script",
+				"handlerLine": 27,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:17.697 +0530",
+				"message": "25 Test Street",
+				"scriptName": "E2E.script",
+				"handlerLine": 28,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:19.889 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (1003, 484)",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 30,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:20.626 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "E2E.script",
+				"handlerLine": 31,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:21.603 +0530",
+				"message": "Adhilabad",
+				"scriptName": "E2E.script",
+				"handlerLine": 32,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:23.838 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (997, 508)",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 34,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:24.579 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "E2E.script",
+				"handlerLine": 35,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:25.511 +0530",
+				"message": "Telangana",
+				"scriptName": "E2E.script",
+				"handlerLine": 36,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:27.889 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (971, 532)",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 38,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:28.637 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "E2E.script",
+				"handlerLine": 39,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:29.510 +0530",
+				"message": "500081",
+				"scriptName": "E2E.script",
+				"handlerLine": 40,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:31.710 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (977, 556)",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 42,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:32.450 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "E2E.script",
+				"handlerLine": 43,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:33.447 +0530",
+				"message": "9876543210",
+				"scriptName": "E2E.script",
+				"handlerLine": 44,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:33.565 +0530",
+				"message": "SEARCHRECTANGLE = [[960,540],[1920,1080]]",
+				"scriptName": "E2E.script",
+				"handlerLine": 46,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:34.603 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (999, 586)",
+				"image": "(TEXT:\"UPDATE PROFILE\")",
+				"handlerLine": 47,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:34.798 +0530",
+				"message": "at (999, 586)",
+				"scriptName": "E2E.script",
+				"handlerLine": 48,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:34.809 +0530",
+				"message": "SEARCHRECTANGLE = []",
+				"scriptName": "E2E.script",
+				"handlerLine": 49,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:39.636 +0530",
+				"scriptName": "E2E.script",
+				"message": "found at (874, 375)",
+				"image": "(TEXT:\"Profile Updated\")",
+				"handlerLine": 52,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:39.636 +0530",
+				"message": "Assertion Succeeded: Profile not updated.(true: ImageFound(text:\"Profile Updated\",waitfor:10))",
+				"scriptName": "E2E.script",
+				"handlerLine": 52,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:41.212 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (682, 522)",
+				"image": "(TEXT:\"Update Contact Info\")",
+				"handlerLine": 54,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:41.323 +0530",
+				"message": "SEARCHRECTANGLE = [[480,0],[1440,1080]]",
+				"scriptName": "E2E.script",
+				"handlerLine": 57,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:42.726 +0530",
+				"scriptName": "E2E.script",
+				"message": "at [809,367,928,384]",
+				"image": "(TEXT:\"Update Profile\")",
+				"handlerLine": 58,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:42.835 +0530",
+				"message": "SEARCHRECTANGLE = []",
+				"scriptName": "E2E.script",
+				"handlerLine": 59,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.185 +0530",
+				"message": "(799,384,1328,634)",
+				"scriptName": "E2E.script",
+				"handlerLine": 60,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.200 +0530",
+				"message": "First Name:\\nLast Name:\\nAddress:\\nCity:\\nState:\\nZip Code:\\nPhone #:\\nKondra\\n\\nAnjali\\n\\n25 Test Street\\n\\nAdhilabad\\n\\nTelangana\\n\\n500081\\n\\n9876543210\\n\\nUPDATE PROFILE",
+				"scriptName": "E2E.script",
+				"handlerLine": 61,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.327 +0530",
+				"message": "First Name Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 75,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.343 +0530",
+				"message": "Last Name Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 84,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.382 +0530",
+				"message": "Address Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 93,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.408 +0530",
+				"message": "City Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 102,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.474 +0530",
+				"message": "State Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 111,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.516 +0530",
+				"message": "ZIP Code Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 120,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:43.554 +0530",
+				"message": "Phone Verification: PASS",
+				"scriptName": "E2E.script",
+				"handlerLine": 129,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_update_logout",
+				"timestamp": "2026-11-12 14:49:45.177 +0530",
+				"scriptName": "E2E.script",
+				"message": "at (647, 570)",
+				"image": "(TEXT:\"Log Out\")",
+				"handlerLine": 137,
+				"identifier": "click"
+			},
+		{
+				"message": "(Duration:\"258.329\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-12 14:45:26 +0530\", Successes:\"22\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-12 14:49:45.267 +0530"
+			},
+		{
+				"message": "Execution Time 0:04:18 Main_Script.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-12 14:49:45.313 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-12 14:45:26.934 +0530"
+}

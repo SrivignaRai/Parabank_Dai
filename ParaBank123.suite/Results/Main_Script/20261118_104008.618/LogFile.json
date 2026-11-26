@@ -1,0 +1,1441 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-18 10:40:08.640 +0530"
+			},
+		{
+				"handlerName": "on_testdata",
+				"timestamp": "2026-11-18 10:40:08.803 +0530",
+				"message": "{Password:\"Srivigna#123\", UsernamePrefix:\"srivigna\"}",
+				"scriptName": "ReadTestData.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testdata",
+				"timestamp": "2026-11-18 10:40:08.865 +0530",
+				"message": "{Address:\"Ghanpur\", City:\"Warangal\", FirstName:\"Rai\", LastName:\"Srivigna\", Password:\"Srivigna#123\", Phone:\"8927492701\", SSN:\"13413\", State:\"Telangana\", ZipCode:\"506143\"}",
+				"scriptName": "ReadTestData.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-18 10:40:09.014 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-18 10:40:12.815 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (54, 829)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-18 10:40:12.924 +0530",
+				"message": "PASS: Run window opened successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-18 10:40:14.608 +0530",
+				"message": "chrome --incognito   https://parabank.parasoft.com/[return]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 17,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-18 10:40:24.549 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (673, 354)",
+				"image": "(TEXT:\"Customer Login\")",
+				"handlerLine": 20,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-18 10:40:24.629 +0530",
+				"message": "PASS: Customer Login page displayed.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 21,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-18 10:40:24.922 +0530",
+				"scriptName": "CommonHandlers.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png",
+				"handlerLine": 7,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-18 10:40:24.925 +0530",
+				"message": "Screenshot captured: LoginScreen",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:26.580 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (636, 526)",
+				"image": "(TEXT:\"Register\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:26.799 +0530",
+				"message": "at (636, 526)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:26.806 +0530",
+				"message": "PASS: Clicked successfully - Register",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:29.110 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (898, 465)",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:29.313 +0530",
+				"message": "at (998, 465)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:29.319 +0530",
+				"message": "PASS: Clicked successfully - First Name:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:30.109 +0530",
+				"message": "Rai",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:30.116 +0530",
+				"message": "PASS: First Name: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:32.290 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (898, 489)",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:32.476 +0530",
+				"message": "at (998, 489)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:32.476 +0530",
+				"message": "PASS: Clicked successfully - Last Name:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:33.424 +0530",
+				"message": "Srivigna",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:33.424 +0530",
+				"message": "PASS: Last Name: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:35.745 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (905, 513)",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:35.946 +0530",
+				"message": "at (1005, 513)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:35.949 +0530",
+				"message": "PASS: Clicked successfully - Address:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:36.862 +0530",
+				"message": "Ghanpur",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:36.870 +0530",
+				"message": "PASS: Address: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:39.480 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (919, 538)",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:39.672 +0530",
+				"message": "at (969, 538)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:39.679 +0530",
+				"message": "PASS: Clicked successfully - City:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:40.611 +0530",
+				"message": "Warangal",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:40.616 +0530",
+				"message": "PASS: City: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:42.972 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (916, 561)",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:43.158 +0530",
+				"message": "at (1016, 561)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:43.158 +0530",
+				"message": "PASS: Clicked successfully - State:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:44.112 +0530",
+				"message": "Telangana",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:44.117 +0530",
+				"message": "PASS: State: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:46.484 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (903, 586)",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:46.676 +0530",
+				"message": "at (1003, 586)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:46.682 +0530",
+				"message": "PASS: Clicked successfully - Zip Code:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:47.534 +0530",
+				"message": "506143",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:47.538 +0530",
+				"message": "PASS: Zip Code: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:49.922 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (906, 609)",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:50.103 +0530",
+				"message": "at (1006, 609)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:50.103 +0530",
+				"message": "PASS: Clicked successfully - Phone #:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:51.112 +0530",
+				"message": "8927492701",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:51.198 +0530",
+				"message": "PASS: Phone #: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:53.631 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (919, 633)",
+				"image": "(TEXT:\"SSN:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:53.828 +0530",
+				"message": "at (969, 633)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:53.836 +0530",
+				"message": "PASS: Clicked successfully - SSN:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:54.672 +0530",
+				"message": "13413",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:54.677 +0530",
+				"message": "PASS: SSN: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:56.955 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (900, 681)",
+				"image": "(TEXT:\"Username:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:57.157 +0530",
+				"message": "at (1000, 681)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:40:57.157 +0530",
+				"message": "PASS: Clicked successfully - Username:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:58.268 +0530",
+				"message": "srivigna856669",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:40:58.273 +0530",
+				"message": "PASS: Username: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:00.770 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (900, 705)",
+				"image": "(TEXT:\"Password:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:00.970 +0530",
+				"message": "at (1000, 705)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:00.973 +0530",
+				"message": "PASS: Clicked successfully - Password:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:41:02.017 +0530",
+				"message": "Srivigna#123",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:41:02.079 +0530",
+				"message": "PASS: Password: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:04.334 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (906, 729)",
+				"image": "(TEXT:\"Confirm:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:04.534 +0530",
+				"message": "at (1006, 729)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:04.536 +0530",
+				"message": "PASS: Clicked successfully - Confirm:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:41:05.578 +0530",
+				"message": "Srivigna#123",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:41:05.627 +0530",
+				"message": "PASS: Confirm: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-18 10:41:05.658 +0530",
+				"message": "TEXTSTYLE = {caseSensitive:\"True\"}",
+				"scriptName": "CommonWorkFlows.script",
+				"handlerLine": 24,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:07.940 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (980, 754)",
+				"image": "(TEXT:\"REGISTER\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:08.142 +0530",
+				"message": "at (980, 754)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:08.150 +0530",
+				"message": "PASS: Clicked successfully - REGISTER",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-18 10:41:08.195 +0530",
+				"message": "TEXTSTYLE = []",
+				"scriptName": "CommonWorkFlows.script",
+				"handlerLine": 26,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:41:13.377 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (986, 410)",
+				"image": "(TEXT:\"Your account was created successfully. You are now logged in.\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:41:13.472 +0530",
+				"message": "PASS: Text found - Your account was created successfully. You are now logged in.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_optionalpopups",
+				"timestamp": "2026-11-18 10:41:19.841 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "Unable to Find Image (TEXT:\"Never\"). Text not found.",
+				"image": "(TEXT:\"Never\")",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_optionalpopups",
+				"timestamp": "2026-11-18 10:41:19.865 +0530",
+				"message": "Never popup did not appear.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 8,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_optionalpopups",
+				"timestamp": "2026-11-18 10:41:26.309 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "Unable to Find Image (TEXT:\"No, thanks\"). Text not found.",
+				"image": "(TEXT:\"No, thanks\")",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_optionalpopups",
+				"timestamp": "2026-11-18 10:41:26.327 +0530",
+				"message": "No, thanks popup did not appear.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 8,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:27.824 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (647, 570)",
+				"image": "(TEXT:\"Log Out\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:28.033 +0530",
+				"message": "at (647, 570)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:28.038 +0530",
+				"message": "PASS: Clicked successfully - Log Out",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:41:33.451 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (1043, 381)",
+				"image": "(TEXT:\"ATM Services\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:41:33.534 +0530",
+				"message": "PASS: Text found - ATM Services",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:35.048 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (644, 380)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:35.253 +0530",
+				"message": "at (644, 400)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:35.259 +0530",
+				"message": "PASS: Clicked successfully - Username",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_entertext",
+				"timestamp": "2026-11-18 10:41:36.377 +0530",
+				"message": "srivigna856669",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertext",
+				"timestamp": "2026-11-18 10:41:36.377 +0530",
+				"message": "PASS: Text entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-18 10:41:36.409 +0530",
+				"message": "TEXTSTYLE = {caseSensitive:\"No\", TextDifference:2}",
+				"scriptName": "CommonWorkFlows.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:38.571 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (643, 428)",
+				"image": "(TEXT:\"Password:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:38.758 +0530",
+				"message": "at (643, 448)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:38.758 +0530",
+				"message": "PASS: Clicked successfully - Password:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-18 10:41:38.796 +0530",
+				"message": "TEXTSTYLE = []",
+				"scriptName": "CommonWorkFlows.script",
+				"handlerLine": 14,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_entertext",
+				"timestamp": "2026-11-18 10:41:39.828 +0530",
+				"message": "Srivigna#123",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertext",
+				"timestamp": "2026-11-18 10:41:39.864 +0530",
+				"message": "PASS: Text entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-18 10:41:39.889 +0530",
+				"message": "TEXTSTYLE = {caseSensitive:\"True\"}",
+				"scriptName": "CommonWorkFlows.script",
+				"handlerLine": 17,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:44.768 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (645, 477)",
+				"image": "(TEXT:\"LOG IN\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:44.971 +0530",
+				"message": "at (645, 477)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:41:44.977 +0530",
+				"message": "PASS: Clicked successfully - LOG IN",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-18 10:41:45.018 +0530",
+				"message": "TEXTSTYLE = []",
+				"scriptName": "CommonWorkFlows.script",
+				"handlerLine": 19,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:41:56.057 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (179, 19)",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:41:56.132 +0530",
+				"message": "PASS: Text found - Accounts Overview",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:41:57.620 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (662, 347)",
+				"image": "(TEXT:\"Welcome Rai Srivigna\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:41:57.700 +0530",
+				"message": "PASS: Text found - Welcome Rai Srivigna",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-18 10:41:57.973 +0530",
+				"scriptName": "CommonHandlers.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/Login_Success.png",
+				"handlerLine": 7,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-18 10:41:57.973 +0530",
+				"message": "Screenshot captured: Login_Success",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:01.177 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 6,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:01.439 +0530",
+				"message": "at (679, 425)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:01.450 +0530",
+				"message": "PASS: Clicked successfully - Accounts Overview",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-18 10:42:01.742 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "(480,270,1440,810)",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png",
+				"handlerLine": 9,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-18 10:42:01.815 +0530",
+				"message": "Screenshot captured: AccountNumbers",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:05.140 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at [931,409,983,419]",
+				"image": "(TEXT:\"Balance*\")",
+				"handlerLine": 5,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:05.298 +0530",
+				"message": "(801,434,856,454)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 14,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:05.381 +0530",
+				"message": "Extracted Text: 52083",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-18 10:42:05.443 +0530",
+				"message": "TEXTSTYLE = {ignoreSpaces:\"Yes\"}",
+				"scriptName": "Application_handlers.script",
+				"handlerLine": 21,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:06.859 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (830, 442)",
+				"image": "(TEXT:\"52083\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:07.049 +0530",
+				"message": "at (830, 442)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:07.058 +0530",
+				"message": "PASS: Clicked successfully - 52083",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-18 10:42:07.097 +0530",
+				"message": "TEXTSTYLE = []",
+				"scriptName": "Application_handlers.script",
+				"handlerLine": 23,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-18 10:42:11.802 +0530",
+				"scriptName": "Application_handlers.script",
+				"message": "found at (948, 435)",
+				"image": "(TEXT:\"CHECKING\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:42:13.634 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (948, 435)",
+				"image": "(TEXT:\"CHECKING\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:42:13.722 +0530",
+				"message": "PASS: Text found - CHECKING",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:15.356 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at [861,453,906,463]",
+				"image": "(TEXT:\"Balance\")",
+				"handlerLine": 5,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:15.554 +0530",
+				"message": "(906,448,1061,468)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 14,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:15.617 +0530",
+				"message": "Extracted Text: c S515.50",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:17.320 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at [855,476,906,486]",
+				"image": "(TEXT:\"Available\")",
+				"handlerLine": 5,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:17.493 +0530",
+				"message": "(906,471,1055,491)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 14,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:17.557 +0530",
+				"message": "Extracted Text: i: S515.50",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-18 10:42:17.613 +0530",
+				"message": "Balance Value: S515.50",
+				"scriptName": "Application_handlers.script",
+				"handlerLine": 48,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-18 10:42:17.628 +0530",
+				"message": "Available Value: S515.50",
+				"scriptName": "Application_handlers.script",
+				"handlerLine": 49,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-18 10:42:17.653 +0530",
+				"message": "PASS: Balance and Available amounts are equal.",
+				"scriptName": "Application_handlers.script",
+				"handlerLine": 53,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:19.298 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (680, 402)",
+				"image": "(TEXT:\"Open New Account\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:19.501 +0530",
+				"message": "at (680, 402)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:19.509 +0530",
+				"message": "PASS: Clicked successfully - Open New Account",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:21.620 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (844, 438)",
+				"image": "(TEXT:\"CHECKING\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:21.808 +0530",
+				"message": "at (844, 438)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:21.809 +0530",
+				"message": "PASS: Clicked successfully - CHECKING",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:25.941 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (838, 484)",
+				"image": "(TEXT:\"SAVINGS\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:26.143 +0530",
+				"message": "at (838, 484)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:26.148 +0530",
+				"message": "PASS: Clicked successfully - SAVINGS",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-18 10:42:26.176 +0530",
+				"message": "TEXTSTYLE = {caseSensitive:\"True\"}",
+				"scriptName": "Application_handlers.script",
+				"handlerLine": 7,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:28.244 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (876, 563)",
+				"image": "(TEXT:\"OPEN NEW ACCOUNT\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:28.440 +0530",
+				"message": "at (876, 563)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:28.440 +0530",
+				"message": "PASS: Clicked successfully - OPEN NEW ACCOUNT",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-18 10:42:28.477 +0530",
+				"message": "TEXTSTYLE = []",
+				"scriptName": "Application_handlers.script",
+				"handlerLine": 9,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:42:33.253 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (931, 410)",
+				"image": "(TEXT:\"Congratulations, your account is now open.\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatetext",
+				"timestamp": "2026-11-18 10:42:33.332 +0530",
+				"message": "PASS: Text found - Congratulations, your account is now open.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-18 10:42:33.643 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "(480,0,1440,1080)",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/New_AccountNumber.png",
+				"handlerLine": 9,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-18 10:42:33.665 +0530",
+				"message": "Screenshot captured: New_AccountNumber",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:35.043 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at [808,433,973,443]",
+				"image": "(TEXT:\"Your new account number:\")",
+				"handlerLine": 5,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:35.254 +0530",
+				"message": "(808,428,1058,458)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 14,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readtextrelativetotext",
+				"timestamp": "2026-11-18 10:42:35.328 +0530",
+				"message": "Extracted Text: Your new account number: 52638",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-18 10:42:35.391 +0530",
+				"message": "52638",
+				"scriptName": "Application_handlers.script",
+				"handlerLine": 20,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testdata",
+				"timestamp": "2026-11-18 10:42:35.461 +0530",
+				"message": "{Amount:\"200\", ExpectedAmount:\"$200.00\", ExpectedDestinationBalance:\"$200.00\", ExpectedSourceBalance:\"$315.50\", ExpectedTotalBalance:\"$515.50\"}",
+				"scriptName": "ReadTestData.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:36.936 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (668, 449)",
+				"image": "(TEXT:\"Transfer Funds\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:37.143 +0530",
+				"message": "at (668, 449)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:37.154 +0530",
+				"message": "PASS: Clicked successfully - Transfer Funds",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:39.267 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (833, 410)",
+				"image": "(TEXT:\"Amount:\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:39.470 +0530",
+				"message": "at (933, 410)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:39.470 +0530",
+				"message": "PASS: Clicked successfully - Amount:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:42:40.235 +0530",
+				"message": "200",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-18 10:42:40.243 +0530",
+				"message": "PASS: Amount: field entered successfully.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "function_searchrectanglerelativetotext",
+				"timestamp": "2026-11-18 10:42:42.174 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at [129,15,205,24]",
+				"image": "(TEXT:\"Transfer Funds\")",
+				"handlerLine": 5,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:54.526 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "Unable To Find Image \"(TEXT:\"to account #\")\". Text not found.",
+				"image": "(TEXT:\"to account #\")",
+				"handlerLine": 4,
+				"identifier": "Exception"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:54.629 +0530",
+				"message": "FAIL: Unable to click - to account #",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 14,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:54.659 +0530",
+				"message": "Image Not Found",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 15,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:54.674 +0530",
+				"message": "ImageLocation Error - Unable To Find Image \"(TEXT:\"to account #\")\". Text not found.  Restricted Search Rectangle ((119,15),(629,265))\\n",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 16,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-18 10:42:54.690 +0530",
+				"message": "Image Not Found - ImageLocation Error - Unable To Find Image \"(TEXT:\"to account #\")\". Text not found.  Restricted Search Rectangle ((119,15),(629,265))\\n",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 17,
+				"identifier": "Throw"
+			},
+		{
+				"handlerName": "on_main_script",
+				"timestamp": "2026-11-18 10:42:54.734 +0530",
+				"message": "TEST EXECUTION STOPPED.",
+				"scriptName": "Main_Script.script",
+				"handlerLine": 41,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_main_script",
+				"timestamp": "2026-11-18 10:42:54.740 +0530",
+				"message": "Image Not Found",
+				"scriptName": "Main_Script.script",
+				"handlerLine": 42,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_main_script",
+				"timestamp": "2026-11-18 10:42:54.765 +0530",
+				"message": "ImageLocation Error - Unable To Find Image \"(TEXT:\"to account #\")\". Text not found.  Restricted Search Rectangle ((119,15),(629,265))\\n",
+				"scriptName": "Main_Script.script",
+				"handlerLine": 43,
+				"identifier": "LogError"
+			},
+		{
+				"message": "(Duration:\"166.174\", Errors:\"6\", Exceptions:\"2\", StartTime:\"2026-11-18 10:40:08 +0530\", Successes:\"48\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-18 10:42:54.814 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Script Error: Number of Errors logged: 6 -- Execution Time 0:02:46 Main_Script.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-18 10:42:54.998 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-18 10:40:08.640 +0530"
+}

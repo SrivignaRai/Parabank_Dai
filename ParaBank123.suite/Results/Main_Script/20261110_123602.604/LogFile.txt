@@ -1,0 +1,68 @@
+﻿2026-11-10 12:36:02.615 +0530	START		Running Main_Script.script
+2026-11-10 12:36:02.811 +0530	typetext		[windowsKey]r	2	on_application_launch	Application_Launch.script
+2026-11-10 12:36:05.065 +0530	typetext		chrome --incognito https://parabank.parasoft.com/[returnKey]	3	on_application_launch	Application_Launch.script
+2026-11-10 12:36:16.582 +0530	ImageFound	(TEXT:"Customer Login")	found at (673, 354)	6	on_application_launch	Application_Launch.script
+2026-11-10 12:36:16.588 +0530	LogSuccess		Assertion Succeeded: login page not found.(true: ImageFound(text:"Customer Login", waitfor:10, IgnoreNewlines:On))	6	on_application_launch	Application_Launch.script
+2026-11-10 12:36:16.833 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png		8	on_application_launch	Application_Launch.script
+2026-11-10 12:36:18.942 +0530	click	(TEXT:"Register")	at (636, 526)	6	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:21.676 +0530	ImageLocation	(TEXT:"First Name:")	at (898, 465)	9	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:21.890 +0530	click		at (998, 465)	10	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:22.686 +0530	typetext		Rai	11	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:25.405 +0530	ImageLocation	(TEXT:"Last Name:")	at (898, 489)	13	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:25.602 +0530	click		at (998, 489)	14	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:26.577 +0530	typetext		Srivigna	15	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:29.210 +0530	ImageLocation	(TEXT:"Address:")	at (905, 513)	17	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:29.457 +0530	click		at (1005, 513)	18	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:30.405 +0530	typetext		Ghanpur	19	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:33.681 +0530	ImageLocation	(TEXT:"City:")	at (919, 538)	21	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:33.903 +0530	click		at (969, 538)	22	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:34.899 +0530	typetext		Warangal	23	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:37.901 +0530	ImageLocation	(TEXT:"State:")	at (916, 561)	25	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:38.113 +0530	click		at (1016, 561)	26	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:39.120 +0530	typetext		Telangana	27	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:41.925 +0530	ImageLocation	(TEXT:"Zip Code:")	at (903, 586)	29	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:42.130 +0530	click		at (1003, 586)	30	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:43.030 +0530	typetext		506143	31	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:45.961 +0530	ImageLocation	(TEXT:"Phone #:")	at (906, 609)	33	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:46.182 +0530	click		at (1006, 609)	34	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:47.206 +0530	typetext		8927492701	35	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:50.143 +0530	ImageLocation	(TEXT:"SSN:")	at (919, 633)	37	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:50.343 +0530	click		at (969, 633)	38	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:51.200 +0530	typetext		13413	39	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:53.915 +0530	ImageLocation	(TEXT:"Username:")	at (900, 681)	49	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:54.113 +0530	click		at (1000, 681)	50	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:55.254 +0530	typetext		srivigna658342	51	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:58.062 +0530	ImageLocation	(TEXT:"Password:")	at (900, 705)	53	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:58.259 +0530	click		at (1000, 705)	54	on_customer_registration	Customer_registration.script
+2026-11-10 12:36:59.319 +0530	typetext		Srivigna@47	55	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:02.475 +0530	ImageLocation	(TEXT:"Confirm:")	at (906, 729)	57	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:02.683 +0530	click		at (1006, 729)	58	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:03.766 +0530	typetext		Srivigna@47	59	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:06.744 +0530	click	(TEXT:"REGISTER")	at (980, 754)	61	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:13.149 +0530	ImageFound	(TEXT:"Your account was created successfully. You are now logged in.")	found at (986, 410)	63	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:13.154 +0530	LogSuccess		Assertion Succeeded: Registration failed(true: ImageFound(Text:"Your account was created successfully. You are now logged in.", WaitFor:10))	63	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:20.309 +0530	ImageFound	(TEXT:"Never")	Unable to Find Image (TEXT:"Never"). Text not found.	68	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:20.323 +0530	Log		Never popup did not appear. Continuing...	72	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:26.967 +0530	ImageFound	(TEXT:"No, thanks")	Unable to Find Image (TEXT:"No, thanks"). Text not found.	78	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:26.982 +0530	Log		No, thanks popup did not appear. Continuing...	82	on_customer_registration	Customer_registration.script
+2026-11-10 12:37:28.774 +0530	click	(TEXT:"Log Out")	at (647, 570)	5	on_login	Login.script
+2026-11-10 12:37:31.496 +0530	ImageLocation	(TEXT:"Username")	at (644, 380)	8	on_login	Login.script
+2026-11-10 12:37:31.691 +0530	click		at (644, 400)	9	on_login	Login.script
+2026-11-10 12:37:32.809 +0530	typetext		srivigna658342	10	on_login	Login.script
+2026-11-10 12:37:35.134 +0530	ImageLocation	(TEXT:"Password")	at (643, 428)	12	on_login	Login.script
+2026-11-10 12:37:35.220 +0530	Log		[643,428]	13	on_login	Login.script
+2026-11-10 12:37:35.351 +0530	click		at (643, 448)	14	on_login	Login.script
+2026-11-10 12:37:36.402 +0530	typetext		Srivigna@47	15	on_login	Login.script
+2026-11-10 12:37:42.148 +0530	click	(TEXT:"LOG IN")	at (645, 477)	17	on_login	Login.script
+2026-11-10 12:37:49.130 +0530	ImageFound	(TEXT:"Accounts Overview")	found at (179, 19)	20	on_login	Login.script
+2026-11-10 12:37:49.130 +0530	LogSuccess		Assertion Succeeded: Accounts overview page not displayed(true: ImageFound(text:"Accounts Overview", WaitFor:10))	20	on_login	Login.script
+2026-11-10 12:37:50.655 +0530	ImageFound	(TEXT:"Welcome Rai Srivigna")	found at (662, 347)	24	on_login	Login.script
+2026-11-10 12:37:50.655 +0530	LogSuccess		Assertion Succeeded: customer not logged(true: ImageFound(Text:"Welcome Rai Srivigna", WaitFor:10))	24	on_login	Login.script
+2026-11-10 12:37:54.669 +0530	EveryImageLocation	(TEXT:"Accounts Overview")	found 3 images	6	on_account_overview	Account_overview.script
+2026-11-10 12:37:54.831 +0530	click		at (679, 425)	7	on_account_overview	Account_overview.script
+2026-11-10 12:37:54.999 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png	(812,439,851,449)	10	on_account_overview	Account_overview.script
+2026-11-10 12:37:55.748 +0530	readtext		(812,439,851,449)	14	on_account_overview	Account_overview.script
+2026-11-10 12:37:55.762 +0530	Log		15675	15	on_account_overview	Account_overview.script
+2026-11-10 12:38:24.423 +0530	Exception	(TEXT:"15675")	No Text Found On Screen: "(TEXT:"15675")". Text not found.	17	on_account_overview	Account_overview.script
+2026-11-10 12:38:24.519 +0530	EndTestCase		(Duration:"141.898", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 12:36:02 +0530", Successes:"4", TestCase:"Main_Script.script", Warnings:"0")
+2026-11-10 12:38:24.717 +0530	FAILURE	Screen_Error.png	Image Not Found: click Error - No Text Found On Screen: "(TEXT:"15675")". Text not found. -- Execution Time 0:02:21 Main_Script.script

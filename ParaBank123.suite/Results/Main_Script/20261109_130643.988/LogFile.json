@@ -1,0 +1,255 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-09 13:06:43.998 +0530"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-09 13:06:44.193 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 2,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-09 13:06:46.112 +0530",
+				"message": "chrome https://parabank.parasoft.com/[returnKey]",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-09 13:06:58.114 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "found at (673, 354)",
+				"image": "(TEXT:\"Customer Login\")",
+				"handlerLine": 6,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-09 13:06:58.119 +0530",
+				"message": "Assertion Succeeded: login page not found.(true: ImageFound(text:\"Customer Login\", waitfor:10, IgnoreNewlines:On))",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-09 13:06:58.419 +0530",
+				"scriptName": "Application_Launch.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png",
+				"handlerLine": 8,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:00.518 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (636, 526)",
+				"image": "(TEXT:\"Register\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:02.831 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (898, 465)",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 5,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:03.047 +0530",
+				"message": "at (998, 465)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 6,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:03.856 +0530",
+				"message": "Rai",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 7,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:06.696 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (899, 489)",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 9,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:06.915 +0530",
+				"message": "at (999, 489)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:07.868 +0530",
+				"message": "Srivigna",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:10.451 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (905, 513)",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 13,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:10.688 +0530",
+				"message": "at (1005, 513)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:11.636 +0530",
+				"message": "Ghanpur",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:14.206 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (919, 538)",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 17,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:14.407 +0530",
+				"message": "at (1019, 538)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 18,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:15.373 +0530",
+				"message": "Warangal",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:17.915 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (916, 561)",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 21,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:18.119 +0530",
+				"message": "at (1016, 561)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 22,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:19.113 +0530",
+				"message": "Telangana",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 23,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:21.794 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (903, 586)",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 25,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:22.013 +0530",
+				"message": "at (1003, 586)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 26,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:22.910 +0530",
+				"message": "506143",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 27,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:25.507 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (906, 609)",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 29,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:25.758 +0530",
+				"message": "at (1006, 609)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 30,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:26.784 +0530",
+				"message": "8927492701",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 31,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-09 13:07:59.852 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "Unable To Find Image \"(TEXT:\"S SN:\")\". Text not found.",
+				"image": "(TEXT:\"S SN:\")",
+				"handlerLine": 33,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"76.265\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-09 13:06:44 +0530\", Successes:\"1\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-09 13:08:00.273 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Image Not Found: ImageLocation Error - Unable To Find Image \"(TEXT:\"S SN:\")\". Text not found. -- Execution Time 0:01:16 Main_Script.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-09 13:08:01.043 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-09 13:06:44.002 +0530"
+}

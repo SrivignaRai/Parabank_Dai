@@ -1,0 +1,3 @@
+﻿2026-11-18 18:12:25.179 +0530	START		Running ReadTestData.script
+2026-11-18 18:12:25.181 +0530	EndTestCase		(Duration:"0", Errors:"0", Exceptions:"0", StartTime:"2026-11-18 18:12:25 +0530", Successes:"1", TestCase:"ReadTestData.script", Warnings:"0")
+2026-11-18 18:12:25.301 +0530	SUCCESS		Execution Time 0:00:00 ReadTestData.script

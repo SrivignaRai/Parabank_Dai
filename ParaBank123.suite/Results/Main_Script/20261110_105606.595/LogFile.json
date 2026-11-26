@@ -1,0 +1,567 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 10:56:06.605 +0530"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-10 10:56:06.754 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 2,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-10 10:56:09.073 +0530",
+				"message": "chrome --incognito https://parabank.parasoft.com/[returnKey]",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-10 10:56:19.177 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "found at (673, 354)",
+				"image": "(TEXT:\"Customer Login\")",
+				"handlerLine": 6,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-10 10:56:19.184 +0530",
+				"message": "Assertion Succeeded: login page not found.(true: ImageFound(text:\"Customer Login\", waitfor:10, IgnoreNewlines:On))",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-10 10:56:19.481 +0530",
+				"scriptName": "Application_Launch.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png",
+				"handlerLine": 8,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:21.283 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (636, 526)",
+				"image": "(TEXT:\"Register\")",
+				"handlerLine": 6,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:28.490 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (898, 465)",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 9,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:28.702 +0530",
+				"message": "at (998, 465)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:29.499 +0530",
+				"message": "Rai",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:31.763 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (898, 489)",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 13,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:31.953 +0530",
+				"message": "at (998, 489)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:32.873 +0530",
+				"message": "Srivigna",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:35.223 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (905, 513)",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 17,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:35.421 +0530",
+				"message": "at (1005, 513)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 18,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:36.311 +0530",
+				"message": "Ghanpur",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:38.857 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (919, 538)",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 21,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:39.077 +0530",
+				"message": "at (969, 538)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 22,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:39.998 +0530",
+				"message": "Warangal",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 23,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:42.309 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (916, 561)",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 25,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:42.515 +0530",
+				"message": "at (1016, 561)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 26,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:43.467 +0530",
+				"message": "Telangana",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 27,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:45.940 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (903, 586)",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 29,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:46.140 +0530",
+				"message": "at (1003, 586)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 30,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:46.998 +0530",
+				"message": "506143",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 31,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:49.391 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (906, 609)",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 33,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:49.581 +0530",
+				"message": "at (1006, 609)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 34,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:50.592 +0530",
+				"message": "8927492701",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 35,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:53.096 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (919, 633)",
+				"image": "(TEXT:\"SSN:\")",
+				"handlerLine": 37,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:53.288 +0530",
+				"message": "at (969, 633)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 38,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:54.124 +0530",
+				"message": "13413",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 39,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:56.465 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (900, 681)",
+				"image": "(TEXT:\"Username:\")",
+				"handlerLine": 49,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:56.661 +0530",
+				"message": "at (1000, 681)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 50,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:56:57.782 +0530",
+				"message": "srivigna359761",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 51,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:00.059 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (900, 705)",
+				"image": "(TEXT:\"Password:\")",
+				"handlerLine": 53,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:00.251 +0530",
+				"message": "at (1000, 705)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 54,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:01.277 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 55,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:03.687 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (906, 729)",
+				"image": "(TEXT:\"Confirm:\")",
+				"handlerLine": 57,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:03.888 +0530",
+				"message": "at (1006, 729)",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 58,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:04.904 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 59,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:07.383 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "at (980, 754)",
+				"image": "(TEXT:\"REGISTER\")",
+				"handlerLine": 61,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:12.616 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "found at (986, 410)",
+				"image": "(TEXT:\"Your account was created successfully. You are now logged in.\")",
+				"handlerLine": 63,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:12.618 +0530",
+				"message": "Assertion Succeeded: Registration failed(true: ImageFound(Text:\"Your account was created successfully. You are now logged in.\", WaitFor:10))",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 63,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:18.559 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "Unable to Find Image (TEXT:\"Never\"). Text not found.",
+				"image": "(TEXT:\"Never\")",
+				"handlerLine": 68,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:18.573 +0530",
+				"message": "Never popup did not appear. Continuing...",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 72,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:24.444 +0530",
+				"scriptName": "Customer_registration.script",
+				"message": "Unable to Find Image (TEXT:\"No, thanks\"). Text not found.",
+				"image": "(TEXT:\"No, thanks\")",
+				"handlerLine": 78,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_customer_registration",
+				"timestamp": "2026-11-10 10:57:24.444 +0530",
+				"message": "No, thanks popup did not appear. Continuing...",
+				"scriptName": "Customer_registration.script",
+				"handlerLine": 82,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:25.930 +0530",
+				"scriptName": "Login.script",
+				"message": "at (647, 570)",
+				"image": "(TEXT:\"Log Out\")",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:28.234 +0530",
+				"scriptName": "Login.script",
+				"message": "at (644, 380)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 8,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:28.434 +0530",
+				"message": "at (644, 400)",
+				"scriptName": "Login.script",
+				"handlerLine": 9,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:29.561 +0530",
+				"message": "srivigna359761",
+				"scriptName": "Login.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:31.706 +0530",
+				"scriptName": "Login.script",
+				"message": "at (643, 428)",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 12,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:31.794 +0530",
+				"message": "[643,428]",
+				"scriptName": "Login.script",
+				"handlerLine": 13,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:31.933 +0530",
+				"message": "at (643, 448)",
+				"scriptName": "Login.script",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:32.966 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "Login.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:38.061 +0530",
+				"scriptName": "Login.script",
+				"message": "at (645, 477)",
+				"image": "(TEXT:\"LOG IN\")",
+				"handlerLine": 17,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:43.926 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (179, 19)",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 20,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:43.935 +0530",
+				"message": "Assertion Succeeded: Accounts overview page not displayed(true: ImageFound(text:\"Accounts Overview\", WaitFor:10))",
+				"scriptName": "Login.script",
+				"handlerLine": 20,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:45.356 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (662, 347)",
+				"image": "(TEXT:\"Welcome Rai Srivigna\")",
+				"handlerLine": 24,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 10:57:45.356 +0530",
+				"message": "Assertion Succeeded: customer not logged(true: ImageFound(Text:\"Welcome Rai Srivigna\", WaitFor:10))",
+				"scriptName": "Login.script",
+				"handlerLine": 24,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_account_overview",
+				"timestamp": "2026-11-10 10:57:48.610 +0530",
+				"scriptName": "Account_overview.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 6,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_account_overview",
+				"timestamp": "2026-11-10 10:57:48.794 +0530",
+				"message": "at (679, 425)",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_account_overview",
+				"timestamp": "2026-11-10 10:57:48.931 +0530",
+				"scriptName": "Account_overview.script",
+				"message": "(812,439,851,449)",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png",
+				"handlerLine": 10,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_account_overview",
+				"timestamp": "2026-11-10 10:57:49.583 +0530",
+				"message": "(780,420,1100,465)",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 14,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_account_overview",
+				"timestamp": "2026-11-10 10:57:49.609 +0530",
+				"message": "24666\\n$515.50\\n$515.5(",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 15,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_account_overview",
+				"timestamp": "2026-11-10 10:58:27.458 +0530",
+				"scriptName": "Account_overview.script",
+				"message": "No Text Found On Screen: \"(TEXT:\"24666\\n$515.50\\n$515.5(\")\". Text not found.",
+				"image": "(TEXT:\"24666\\n$515.50\\n$515.5(\")",
+				"handlerLine": 17,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"140.937\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-10 10:56:06 +0530\", Successes:\"4\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 10:58:27.551 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Image Not Found: click Error - No Text Found On Screen: \"(TEXT:\"24666\\n$515.50\\n$515.5(\")\". Text not found. -- Execution Time 0:02:20 Main_Script.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-10 10:58:27.732 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 10:56:06.612 +0530"
+}

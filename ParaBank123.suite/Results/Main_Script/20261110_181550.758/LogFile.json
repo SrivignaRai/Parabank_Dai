@@ -1,0 +1,45 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 18:15:50.780 +0530"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-10 18:15:51.038 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 2,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-10 18:15:53.924 +0530",
+				"message": "chrome --incognito https://parabank.parasoft.com/[returnKey]",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-10 18:16:43.108 +0530",
+				"message": "Retrieving Frame Buffer:Unable to sync with connection thread\\nDemo_SUT\\n",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 6,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"52.415\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-10 18:15:50 +0530\", Successes:\"0\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 18:16:43.216 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "No Remote Connection: ImageFound Error - Retrieving Frame Buffer:Unable to sync with connection thread\\nDemo_SUT\\n -- Execution Time 0:00:52 Main_Script.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-10 18:16:44.806 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 18:15:50.794 +0530"
+}

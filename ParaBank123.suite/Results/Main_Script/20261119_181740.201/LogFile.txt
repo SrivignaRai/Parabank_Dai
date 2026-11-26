@@ -1,0 +1,16 @@
+﻿2026-11-19 18:17:40.214 +0530	START		Running Main_Script.script
+2026-11-19 18:17:40.503 +0530	Log		{Address:"Ghanpur", Amount:"200", City:"Warangal", ExpectedAmount:"$200.00", ExpectedDestinationBalance:"$200.00", ExpectedSourceBalance:"$315.50", ExpectedTotalBalance:"$515.50", FirstName:"Rai", LastName:"Srivigna", Password:"Srivigna#123", Phone:"8927492701", SSN:"13413", State:"Telangana", UpdatedAddress:"25 Test Street", UpdatedCity:"Adhilabad", UpdatedFirstName:"Kondra", UpdatedLastName:"Anjali", UpdatedPhone:"9876543210", UpdatedZipCode:"500081", UsernamePrefix:"srivigna", ZipCode:"506143"}	5	on_testdata	ReadTestData.script
+2026-11-19 18:17:40.873 +0530	typetext		[windowsAltKey][F4]	5	on_launch	CommonHandlers.script
+2026-11-19 18:17:42.953 +0530	typetext		[windowsKey]r	8	on_launch	CommonHandlers.script
+2026-11-19 18:17:53.221 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	10	on_launch	CommonHandlers.script
+2026-11-19 18:17:53.319 +0530	LogSuccess		PASS: Run window opened successfully.	11	on_launch	CommonHandlers.script
+2026-11-19 18:17:55.012 +0530	typetext		chrome --incognito   https://parabank.parasoft.com/[return]	17	on_launch	CommonHandlers.script
+2026-11-19 18:18:18.405 +0530	ImageFound	(TEXT:"Customer Login")	Unable to Find Image (TEXT:"Customer Login"). Text not found.	19	on_launch	CommonHandlers.script
+2026-11-19 18:18:18.415 +0530	LogError		FAIL: Application page not displayed - Customer Login	23	on_launch	CommonHandlers.script
+2026-11-19 18:18:18.427 +0530	Throw		ApplicationLaunchError - Application page was not displayed.	24	on_launch	CommonHandlers.script
+2026-11-19 18:18:18.446 +0530	LogError		FAIL: Application launch process failed.	28	on_launch	CommonHandlers.script
+2026-11-19 18:18:18.453 +0530	LogError		ApplicationLaunchError	29	on_launch	CommonHandlers.script
+2026-11-19 18:18:18.464 +0530	LogError		Application page was not displayed.	30	on_launch	CommonHandlers.script
+2026-11-19 18:18:18.477 +0530	Throw		ApplicationLaunchError - Application page was not displayed.	31	on_launch	CommonHandlers.script
+2026-11-19 18:18:18.509 +0530	EndTestCase		(Duration:"38.288", Errors:"5", Exceptions:"2", StartTime:"2026-11-19 18:17:40 +0530", Successes:"1", TestCase:"Main_Script.script", Warnings:"0")
+2026-11-19 18:18:19.041 +0530	FAILURE	Screen_Error.png	ApplicationLaunchError: Application page was not displayed. -- Execution Time 0:00:38 Main_Script.script

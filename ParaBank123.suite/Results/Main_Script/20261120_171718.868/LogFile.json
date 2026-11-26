@@ -1,0 +1,144 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-20 17:17:18.884 +0530"
+			},
+		{
+				"handlerName": "on_testdata",
+				"timestamp": "2026-11-20 17:17:19.077 +0530",
+				"message": "{Address:\"Ghanpur\", Amount:\"200\", City:\"Warangal\", ExpectedAmount:\"$200.00\", ExpectedDestinationBalance:\"$200.00\", ExpectedSourceBalance:\"$315.50\", ExpectedTotalBalance:\"$515.50\", FirstName:\"Rai\", LastName:\"Srivigna\", Password:\"Srivigna#123\", Phone:\"8927492701\", SSN:\"13413\", State:\"Telangana\", UpdatedAddress:\"25 Test Street\", UpdatedCity:\"Adhilabad\", UpdatedFirstName:\"Kondra\", UpdatedLastName:\"Anjali\", UpdatedPhone:\"9876543210\", UpdatedZipCode:\"500081\", UsernamePrefix:\"srivigna\", ZipCode:\"506143\"}",
+				"scriptName": "ReadTestData.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-20 17:17:19.192 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-20 17:17:21.252 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-20 17:17:27.747 +0530",
+				"scriptName": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script",
+				"message": "found at (54, 830)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 10,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-20 17:17:27.865 +0530",
+				"message": "PASS: Run window opened successfully.",
+				"scriptName": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script",
+				"handlerLine": 11,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-20 17:17:29.543 +0530",
+				"message": "chrome --incognito   https://parabank.parasoft.com/[return]",
+				"scriptName": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script",
+				"handlerLine": 17,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-20 17:17:39.153 +0530",
+				"scriptName": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script",
+				"message": "found at (673, 354)",
+				"image": "(TEXT:\"Customer Login\")",
+				"handlerLine": 19,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launch",
+				"timestamp": "2026-11-20 17:17:39.232 +0530",
+				"message": "PASS: Customer Login page displayed.",
+				"scriptName": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script",
+				"handlerLine": 20,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-20 17:17:39.532 +0530",
+				"scriptName": "CommonHandlers.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png",
+				"handlerLine": 6,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_capturescreenshot",
+				"timestamp": "2026-11-20 17:17:39.538 +0530",
+				"message": "Screenshot captured: LoginScreen",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 8,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-20 17:17:44.682 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (612, 520)",
+				"image": "(TEXT:\"Register\")",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_clickontext",
+				"timestamp": "2026-11-20 17:17:44.689 +0530",
+				"message": "PASS: Clicked successfully - Register",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 10,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-20 17:17:45.523 +0530",
+				"message": "Searching For Image: Bad value for <Unknown Context>.  Looking for a point, got 'hotspot'.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "Exception"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-20 17:17:45.554 +0530",
+				"message": "FAIL: Unable to enter value in First Name:",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 16,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_enterfieldvalue",
+				"timestamp": "2026-11-20 17:17:45.563 +0530",
+				"message": "Image Search Error - click Error - Searching For Image: Bad value for <Unknown Context>.  Looking for a point, got 'hotspot'.",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 17,
+				"identifier": "Throw"
+			},
+		{
+				"message": "(Duration:\"26.765\", Errors:\"2\", Exceptions:\"2\", StartTime:\"2026-11-20 17:17:18 +0530\", Successes:\"3\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-20 17:17:45.653 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Image Search Error: click Error - Searching For Image: Bad value for <Unknown Context>.  Looking for a point, got 'hotspot'. -- Execution Time 0:00:26 Main_Script.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-20 17:17:45.988 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-20 17:17:18.886 +0530"
+}

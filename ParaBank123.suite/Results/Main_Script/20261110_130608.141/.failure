@@ -1,0 +1,1 @@
+2026-11-10 13:06:08.141 +0530,Failure,0:02:46,1,0,0,20261110_130608.141/LogFile.txt,"","AssertionFailed -- Source account number mismatch(false: ImageFound(Text:accountNumber, WaitFor:10))",7

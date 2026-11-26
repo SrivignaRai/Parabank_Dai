@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-11 15:49:27.876 +0530"
+ tests="1"  failures="1" errors="0" time="136.535000">
+  <properties>
+   <property name="RunDate" value="2026-11-11 15:49:27.876 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="11" status="failure"  time="136.521">
+    <failure type="FAILURE" message="AssertionFailed: Accounts overview page not displayed(false: ImageFound(text:&quot;Accounts Overview&quot;, WaitFor:10)) -- Execution Time 0:02:16 Main_Script.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

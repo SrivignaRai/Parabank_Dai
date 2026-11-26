@@ -1,0 +1,1 @@
+2026-11-09 15:57:14.739 +0530,Failure,0:01:31,1,0,0,20261109_155714.739/LogFile.txt,"","AssertionFailed -- Registration failed(false: ImageFound(Text:""Your account was created successfully. You are now logged in."", WaitFor:10))",1

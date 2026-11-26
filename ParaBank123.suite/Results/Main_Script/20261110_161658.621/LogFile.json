@@ -1,0 +1,1156 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 16:16:58.628 +0530"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-10 16:16:58.781 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 2,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-10 16:17:01.057 +0530",
+				"message": "chrome --incognito https://parabank.parasoft.com/[returnKey]",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-10 16:17:13.113 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "found at (673, 354)",
+				"image": "(TEXT:\"Customer Login\")",
+				"handlerLine": 6,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-10 16:17:13.133 +0530",
+				"message": "Assertion Succeeded: login page not found.(true: ImageFound(text:\"Customer Login\", waitfor:10, IgnoreNewlines:On))",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-10 16:17:13.575 +0530",
+				"scriptName": "Application_Launch.script",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png",
+				"handlerLine": 8,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:15.975 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (636, 526)",
+				"image": "(TEXT:\"Register\")",
+				"handlerLine": 6,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:24.503 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (898, 465)",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 9,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:24.709 +0530",
+				"message": "at (998, 465)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:25.530 +0530",
+				"message": "Rai",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:28.077 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (898, 489)",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 13,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:28.302 +0530",
+				"message": "at (998, 489)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:29.271 +0530",
+				"message": "Srivigna",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:32.052 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (905, 513)",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 17,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:32.262 +0530",
+				"message": "at (1005, 513)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 18,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:33.206 +0530",
+				"message": "Ghanpur",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:36.119 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (919, 538)",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 21,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:36.337 +0530",
+				"message": "at (969, 538)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 22,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:37.303 +0530",
+				"message": "Warangal",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 23,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:39.791 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (916, 561)",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 25,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:39.989 +0530",
+				"message": "at (1016, 561)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 26,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:40.998 +0530",
+				"message": "Telangana",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 27,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:43.840 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (903, 586)",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 29,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:44.076 +0530",
+				"message": "at (1003, 586)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 30,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:44.972 +0530",
+				"message": "506143",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 31,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:47.598 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (906, 609)",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 33,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:47.803 +0530",
+				"message": "at (1006, 609)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 34,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:48.816 +0530",
+				"message": "8927492701",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 35,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:51.785 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (919, 633)",
+				"image": "(TEXT:\"SSN:\")",
+				"handlerLine": 37,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:52.014 +0530",
+				"message": "at (969, 633)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 38,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:52.871 +0530",
+				"message": "13413",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 39,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:55.403 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (900, 681)",
+				"image": "(TEXT:\"Username:\")",
+				"handlerLine": 49,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:55.627 +0530",
+				"message": "at (1000, 681)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 50,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:56.774 +0530",
+				"message": "srivigna172049",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 51,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:59.494 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (900, 705)",
+				"image": "(TEXT:\"Password:\")",
+				"handlerLine": 53,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:17:59.719 +0530",
+				"message": "at (1000, 705)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 54,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:00.806 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 55,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:03.307 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (906, 729)",
+				"image": "(TEXT:\"Confirm:\")",
+				"handlerLine": 57,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:03.523 +0530",
+				"message": "at (1006, 729)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 58,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:04.598 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 59,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:07.340 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (980, 754)",
+				"image": "(TEXT:\"REGISTER\")",
+				"handlerLine": 61,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:13.685 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "found at (986, 410)",
+				"image": "(TEXT:\"Your account was created successfully. You are now logged in.\")",
+				"handlerLine": 63,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:13.689 +0530",
+				"message": "Assertion Succeeded: Registration failed(true: ImageFound(Text:\"Your account was created successfully. You are now logged in.\", WaitFor:10))",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 63,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:20.312 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "Unable to Find Image (TEXT:\"Never\"). Text not found.",
+				"image": "(TEXT:\"Never\")",
+				"handlerLine": 68,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:20.329 +0530",
+				"message": "Never popup did not appear. Continuing...",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 72,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:26.980 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "Unable to Find Image (TEXT:\"No, thanks\"). Text not found.",
+				"image": "(TEXT:\"No, thanks\")",
+				"handlerLine": 78,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_customerregistration",
+				"timestamp": "2026-11-10 16:18:26.995 +0530",
+				"message": "No, thanks popup did not appear. Continuing...",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 82,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:28.764 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (647, 570)",
+				"image": "(TEXT:\"Log Out\")",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:31.478 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (644, 380)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 8,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:31.693 +0530",
+				"message": "at (644, 400)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 9,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:32.841 +0530",
+				"message": "srivigna172049",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:35.260 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (643, 428)",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 12,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:35.350 +0530",
+				"message": "[643,428]",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 13,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:35.468 +0530",
+				"message": "at (643, 448)",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:36.535 +0530",
+				"message": "Srivigna@47",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:42.333 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "at (645, 477)",
+				"image": "(TEXT:\"LOG IN\")",
+				"handlerLine": 17,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:49.305 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "found at (179, 19)",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 20,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:49.309 +0530",
+				"message": "Assertion Succeeded: Accounts overview page not displayed(true: ImageFound(text:\"Accounts Overview\", WaitFor:10))",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 20,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:50.834 +0530",
+				"scriptName": "Application_Launch.script",
+				"message": "found at (662, 347)",
+				"image": "(TEXT:\"Welcome Rai Srivigna\")",
+				"handlerLine": 24,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_loginpage",
+				"timestamp": "2026-11-10 16:18:50.838 +0530",
+				"message": "Assertion Succeeded: customer not logged(true: ImageFound(Text:\"Welcome Rai Srivigna\", WaitFor:10))",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 24,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:18:54.604 +0530",
+				"scriptName": "Account_overview.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 6,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:18:54.805 +0530",
+				"message": "at (679, 425)",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:18:55.008 +0530",
+				"scriptName": "Account_overview.script",
+				"message": "(812,439,851,449)",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png",
+				"handlerLine": 10,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:18:57.079 +0530",
+				"message": "(809,437,852,449)",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 14,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:18:57.145 +0530",
+				"message": "14010",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 15,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:18:59.200 +0530",
+				"scriptName": "Account_overview.script",
+				"message": "at (830, 442)",
+				"image": "(TEXT:\"14010\")",
+				"handlerLine": 17,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:04.848 +0530",
+				"scriptName": "Account_overview.script",
+				"message": "found at (948, 435)",
+				"image": "(TEXT:\"CHECKING\")",
+				"handlerLine": 19,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:04.942 +0530",
+				"message": "Account Type: CHECKING",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 20,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:04.955 +0530",
+				"message": "Account Type Verification: PASS",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 21,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:05.043 +0530",
+				"message": "(850,440,1250,520)",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 34,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:05.090 +0530",
+				"message": "Balance: S515.50\\nAvailable: S515.50",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 35,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:05.127 +0530",
+				"message": "Balance Amount:",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 43,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:05.140 +0530",
+				"message": "S515.50",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 44,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:05.155 +0530",
+				"message": "Available Amount:",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 46,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:05.168 +0530",
+				"message": "S515.50",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 47,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_accountoverview",
+				"timestamp": "2026-11-10 16:19:05.190 +0530",
+				"message": "PASS: Balance and Available amounts are equal",
+				"scriptName": "Account_overview.script",
+				"handlerLine": 50,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:07.124 +0530",
+				"scriptName": "open_new_Account.script",
+				"message": "at (680, 402)",
+				"image": "(TEXT:\"Open New Account\")",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:09.809 +0530",
+				"scriptName": "open_new_Account.script",
+				"message": "at (844, 438)",
+				"image": "(TEXT:\"CHECKING\")",
+				"handlerLine": 6,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:14.609 +0530",
+				"scriptName": "open_new_Account.script",
+				"message": "at (838, 484)",
+				"image": "(TEXT:\"SAVINGS\")",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:17.170 +0530",
+				"scriptName": "open_new_Account.script",
+				"message": "at (876, 563)",
+				"image": "(TEXT:\"OPEN NEW ACCOUNT\")",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:22.727 +0530",
+				"scriptName": "open_new_Account.script",
+				"message": "found at (931, 410)",
+				"image": "(TEXT:\"Congratulations, your account is now open.\")",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:22.732 +0530",
+				"message": "Assertion Succeeded: opening new account failed(true: ImageFound(Text:\"Congratulations, your account is now open.\", WaitFor:10))",
+				"scriptName": "open_new_Account.script",
+				"handlerLine": 9,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:22.915 +0530",
+				"scriptName": "open_new_Account.script",
+				"message": "(805,428,1022,451)",
+				"image": "C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/New_AccountNumber.png",
+				"handlerLine": 10,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:23.045 +0530",
+				"message": "(974,431,1020,445)",
+				"scriptName": "open_new_Account.script",
+				"handlerLine": 13,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_newaccount",
+				"timestamp": "2026-11-10 16:19:23.128 +0530",
+				"message": "14565",
+				"scriptName": "open_new_Account.script",
+				"handlerLine": 15,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:24.996 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "at (668, 449)",
+				"image": "(TEXT:\"Transfer Funds\")",
+				"handlerLine": 6,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:27.810 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "at (833, 410)",
+				"image": "(TEXT:\"Amount:\")",
+				"handlerLine": 8,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:28.012 +0530",
+				"message": "at (883, 410)",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 9,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:28.820 +0530",
+				"message": "200",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:33.256 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"account\")",
+				"handlerLine": 13,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:33.569 +0530",
+				"message": "at (1132, 440)",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 15,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:36.189 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "at (1141, 486)",
+				"image": "(TEXT:\"14565\")",
+				"handlerLine": 16,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:38.944 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "at (850, 479)",
+				"image": "(TEXT:\"TRANSFER\")",
+				"handlerLine": 18,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:44.795 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "found at (889, 375)",
+				"image": "(TEXT:\"Transfer Complete!\")",
+				"handlerLine": 21,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:44.801 +0530",
+				"message": "Assertion Succeeded: Fund transfer failed(true: ImageFound(Text:\"Transfer Complete!\", WaitFor:10))",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 21,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:44.972 +0530",
+				"message": "(800,400,1250,500)",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 24,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:45.027 +0530",
+				"message": "Transfer Confirmation Details:",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 26,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:45.044 +0530",
+				"message": "$200.00 has been transferred from account #14010 to account #14565.\\nSee Account Activity for more details.",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 27,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:46.603 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "found at (830, 409)",
+				"image": "(TEXT:\"$200.00\")",
+				"handlerLine": 30,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:46.607 +0530",
+				"message": "Assertion Succeeded: Transfer amount mismatch(true: ImageFound(Text:\"$200.00\", WaitFor:10))",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 30,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:48.330 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "found at (1085, 409)",
+				"image": "(TEXT:\"14010\")",
+				"handlerLine": 33,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:48.335 +0530",
+				"message": "Assertion Succeeded: Source account number mismatch(true: ImageFound(Text:accountNumber, WaitFor:10,ignoreSpaces:Yes))",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 33,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:49.983 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "found at (1196, 409)",
+				"image": "(TEXT:\"14565\")",
+				"handlerLine": 35,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:49.989 +0530",
+				"message": "Assertion Succeeded: Destination account number mismatch(true: ImageFound(Text:newAccountNumber, WaitFor:10))",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 35,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:50.085 +0530",
+				"message": "Transfer Confirmation Verification: PASS",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 37,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:53.722 +0530",
+				"scriptName": "Fund_transfer.script",
+				"message": "found 1 images",
+				"image": "(TEXT:\"Accounts Overview\")",
+				"handlerLine": 42,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:53.930 +0530",
+				"message": "at current mouse point (850, 479)",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 43,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:54.799 +0530",
+				"message": "(750,380,1300,600)",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 45,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:54.812 +0530",
+				"message": "$200.00 has been transferred from account #14010 to account #14565.\\nSee Account Activity for more details.",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 47,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:54.863 +0530",
+				"scriptName": "Fund_transfer.script",
+				"identifier": "Log",
+				"handlerLine": 51
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:54.876 +0530",
+				"scriptName": "Fund_transfer.script",
+				"identifier": "Log",
+				"handlerLine": 52
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:54.897 +0530",
+				"scriptName": "Fund_transfer.script",
+				"identifier": "Log",
+				"handlerLine": 53
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.125 +0530",
+				"message": "Source Account Balance Verification: FAIL - Mismatch",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 104,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.137 +0530",
+				"message": "Expected: $315.50",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 105,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.155 +0530",
+				"message": "Actual: ",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 106,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.226 +0530",
+				"message": "Destination Account Balance Verification: FAIL - Mismatch",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 104,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.237 +0530",
+				"message": "Expected: $200.00",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 105,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.247 +0530",
+				"message": "Actual: ",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 106,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.311 +0530",
+				"message": "Total Balance Verification: FAIL - Mismatch",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 104,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.326 +0530",
+				"message": "Expected: $515.50",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 105,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_fundtransfer",
+				"timestamp": "2026-11-10 16:19:55.342 +0530",
+				"message": "Actual: ",
+				"scriptName": "Fund_transfer.script",
+				"handlerLine": 106,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:19:57.078 +0530",
+				"scriptName": "Transaction_verification.script",
+				"message": "at (675, 497)",
+				"image": "(TEXT:\"Find Transactions\")",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:19:59.863 +0530",
+				"scriptName": "Transaction_verification.script",
+				"message": "at (864, 409)",
+				"image": "(TEXT:\"Select an account:\")",
+				"handlerLine": 13,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:00.068 +0530",
+				"message": "at (964, 409)",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:03.057 +0530",
+				"scriptName": "Transaction_verification.script",
+				"message": "at (947, 409)",
+				"image": "(TEXT:\"14010\")",
+				"handlerLine": 15,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:05.928 +0530",
+				"scriptName": "Transaction_verification.script",
+				"message": "at (832, 696)",
+				"image": "(TEXT:\"Between\")",
+				"handlerLine": 17,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:06.029 +0530",
+				"message": "[832,696]",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 18,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:06.147 +0530",
+				"message": "at (897, 696)",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 20,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:07.169 +0530",
+				"message": "11-10-2026",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 21,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:07.992 +0530",
+				"message": "at (1072, 696)",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 23,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:09.000 +0530",
+				"message": "11-10-2026",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 24,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:09.011 +0530",
+				"message": "SEARCHRECTANGLE = [799,658,1296,760]",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 27,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:10.032 +0530",
+				"scriptName": "Transaction_verification.script",
+				"message": "at (876, 735)",
+				"image": "(TEXT:\"FIND TRANSACTIONS\")",
+				"handlerLine": 28,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:10.235 +0530",
+				"message": "at (876, 735)",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 29,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:15.137 +0530",
+				"scriptName": "Transaction_verification.script",
+				"message": "found 0 images",
+				"image": "(TEXT:\"Funds Transfer Sent\")",
+				"handlerLine": 33,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:15.266 +0530",
+				"message": "at current mouse point (876, 735)",
+				"scriptName": "Transaction_verification.script",
+				"handlerLine": 34,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_transactionverification",
+				"timestamp": "2026-11-10 16:20:20.847 +0530",
+				"scriptName": "Transaction_verification.script",
+				"message": "Unable to Find Image (TEXT:\"$200.00\"). Text not found.",
+				"image": "(TEXT:\"$200.00\")",
+				"handlerLine": 36,
+				"identifier": "ImageFound"
+			},
+		{
+				"message": "(Duration:\"202.255\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-10 16:16:58 +0530\", Successes:\"9\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 16:20:20.890 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "AssertionFailed: Transaction amount mismatch(false: ImageFound(Text:\"$200.00\", WaitFor:5)) -- Execution Time 0:03:22 Main_Script.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-10 16:20:21.076 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 16:16:58.632 +0530"
+}

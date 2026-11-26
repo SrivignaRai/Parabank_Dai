@@ -1,0 +1,27 @@
+
+{
+  "TC_Parabank": {
+      "FirstName": "Rai",
+      "LastName": "Srivigna",
+      "Address": "Ghanpur",
+      "City": "Warangal",
+      "State": "Telangana",
+      "ZipCode": "506143",
+      "Phone": "8927492701",
+      "SSN": "13413",
+      "Password": "Srivigna#123",
+      "UsernamePrefix": "srivigna",
+      "UpdatedFirstName": "Kondra",
+      "UpdatedLastName": "Anjali",
+      "UpdatedAddress": "25 Test Street",
+      "UpdatedCity": "Adhilabad",
+      "UpdatedZipCode": "500081",
+      "UpdatedPhone": "9876543210",
+      "Amount": "200",
+      "ExpectedAmount": "$200.00",
+      "ExpectedSourceBalance": "$315.50",
+      "ExpectedDestinationBalance": "$200.00",
+      "ExpectedTotalBalance": "$515.50"
+    }
+  }
+}

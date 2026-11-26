@@ -1,0 +1,12 @@
+﻿2026-11-19 15:15:58.983 +0530	START		Running Main_Script.script
+2026-11-19 15:15:59.094 +0530	Log		{Address:"Ghanpur", Amount:"200", City:"Warangal", ExpectedAmount:"$200.00", ExpectedDestinationBalance:"$200.00", ExpectedSourceBalance:"$315.50", ExpectedTotalBalance:"$515.50", FirstName:"Rai", LastName:"Srivigna", Password:"Srivigna#123", Phone:"8927492701", SSN:"13413", State:"Telangana", UpdatedAddress:"25 Test Street", UpdatedCity:"Adhilabad", UpdatedFirstName:"Kondra", UpdatedLastName:"Anjali", UpdatedPhone:"9876543210", UpdatedZipCode:"500081", UsernamePrefix:"srivigna", ZipCode:"506143"}	5	on_testdata	ReadTestData.script
+2026-11-19 15:15:59.221 +0530	typetext		[windowsAltKey][F4]	5	on_launch	CommonHandlers.script
+2026-11-19 15:16:08.643 +0530	ImageFound	(TEXT:"Recycle Bin")	Unable to Find Image (TEXT:"Recycle Bin"). Text not found.	8	on_launch	CommonHandlers.script
+2026-11-19 15:16:08.655 +0530	LogError		FAIL: Desktop text not detected.	11	on_launch	CommonHandlers.script
+2026-11-19 15:16:08.666 +0530	Throw		DesktopValidationError - Unable to detect Windows desktop.	12	on_launch	CommonHandlers.script
+2026-11-19 15:16:08.693 +0530	LogError		FAIL: Application launch process failed.	36	on_launch	CommonHandlers.script
+2026-11-19 15:16:08.705 +0530	LogError		DesktopValidationError	37	on_launch	CommonHandlers.script
+2026-11-19 15:16:08.723 +0530	LogError		Unable to detect Windows desktop.	38	on_launch	CommonHandlers.script
+2026-11-19 15:16:08.752 +0530	Throw		DesktopValidationError - Unable to detect Windows desktop.	39	on_launch	CommonHandlers.script
+2026-11-19 15:16:08.821 +0530	EndTestCase		(Duration:"9.836", Errors:"5", Exceptions:"2", StartTime:"2026-11-19 15:15:58 +0530", Successes:"0", TestCase:"Main_Script.script", Warnings:"0")
+2026-11-19 15:16:09.001 +0530	FAILURE	Screen_Error.png	DesktopValidationError: Unable to detect Windows desktop. -- Execution Time 0:00:09 Main_Script.script

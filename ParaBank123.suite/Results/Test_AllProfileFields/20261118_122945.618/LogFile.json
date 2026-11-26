@@ -1,0 +1,211 @@
+{
+	"entries": [
+		{
+				"message": "Running Test_AllProfileFields.script",
+				"identifier": "START",
+				"timestamp": "2026-11-18 12:29:45.637 +0530"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:29:45.844 +0530",
+				"message": "SEARCHRECTANGLE = [[480,0],[1440,1080]]",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 3,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:47.195 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [861,412,930,422]",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:47.413 +0530",
+				"message": "(935,407,1230,437)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:47.472 +0530",
+				"message": "First Name: = kondra",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:48.628 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [862,436,930,446]",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:48.877 +0530",
+				"message": "(935,431,1230,461)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:48.929 +0530",
+				"message": "Last Name: = Anjali",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:50.078 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [875,460,930,470]",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:50.299 +0530",
+				"message": "(935,455,1230,485)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:50.378 +0530",
+				"message": "Address: = 25 Test Street",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:51.461 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [903,484,930,497]",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:51.766 +0530",
+				"message": "(935,479,1230,512)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:51.815 +0530",
+				"message": "City: = Adhilabad",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:53.192 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [896,508,930,518]",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:53.397 +0530",
+				"message": "(935,503,1230,533)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:53.462 +0530",
+				"message": "State: = Telangana",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:54.959 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [871,532,930,545]",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:55.142 +0530",
+				"message": "(935,527,1230,560)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:55.217 +0530",
+				"message": "Zip Code: = 500081",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:56.416 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [877,556,930,566]",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:56.662 +0530",
+				"message": "(935,551,1230,581)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:29:56.745 +0530",
+				"message": "Phone #: = 9876543210",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 12,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:29:56.818 +0530",
+				"message": "SEARCHRECTANGLE = []",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 13,
+				"identifier": "set"
+			},
+		{
+				"message": "(Duration:\"11.321\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-18 12:29:45 +0530\", Successes:\"1\", TestCase:\"Test_AllProfileFields.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-18 12:29:56.958 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:11 Test_AllProfileFields.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-18 12:29:57.059 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-18 12:29:45.637 +0530"
+}

@@ -1,0 +1,139 @@
+﻿2026-11-10 15:15:24.166 +0530	START		Running Main_Script.script
+2026-11-10 15:15:24.313 +0530	typetext		[windowsKey]r	2	on_applicationlaunch	Application_Launch.script
+2026-11-10 15:15:26.592 +0530	typetext		chrome --incognito https://parabank.parasoft.com/[returnKey]	3	on_applicationlaunch	Application_Launch.script
+2026-11-10 15:15:40.159 +0530	ImageFound	(TEXT:"Customer Login")	found at (673, 354)	6	on_applicationlaunch	Application_Launch.script
+2026-11-10 15:15:40.166 +0530	LogSuccess		Assertion Succeeded: login page not found.(true: ImageFound(text:"Customer Login", waitfor:10, IgnoreNewlines:On))	6	on_applicationlaunch	Application_Launch.script
+2026-11-10 15:15:40.499 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png		8	on_applicationlaunch	Application_Launch.script
+2026-11-10 15:15:42.862 +0530	click	(TEXT:"Register")	at (636, 526)	6	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:46.046 +0530	ImageLocation	(TEXT:"First Name:")	at (898, 465)	9	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:46.251 +0530	click		at (998, 465)	10	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:47.061 +0530	typetext		Rai	11	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:49.656 +0530	ImageLocation	(TEXT:"Last Name:")	at (898, 489)	13	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:52.661 +0530	click		at (998, 489)	14	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:53.607 +0530	typetext		Srivigna	15	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:56.201 +0530	ImageLocation	(TEXT:"Address:")	at (905, 513)	17	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:56.438 +0530	click		at (1005, 513)	18	on_customerregistration	Customer_registration.script
+2026-11-10 15:15:57.374 +0530	typetext		Ghanpur	19	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:00.187 +0530	ImageLocation	(TEXT:"City:")	at (919, 538)	21	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:00.387 +0530	click		at (969, 538)	22	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:01.363 +0530	typetext		Warangal	23	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:03.922 +0530	ImageLocation	(TEXT:"State:")	at (916, 561)	25	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:04.162 +0530	click		at (1016, 561)	26	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:05.161 +0530	typetext		Telangana	27	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:07.856 +0530	ImageLocation	(TEXT:"Zip Code:")	at (903, 586)	29	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:08.091 +0530	click		at (1003, 586)	30	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:08.965 +0530	typetext		506143	31	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:11.664 +0530	ImageLocation	(TEXT:"Phone #:")	at (906, 609)	33	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:11.881 +0530	click		at (1006, 609)	34	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:12.892 +0530	typetext		8927492701	35	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:15.682 +0530	ImageLocation	(TEXT:"SSN:")	at (919, 633)	37	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:15.899 +0530	click		at (969, 633)	38	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:16.754 +0530	typetext		13413	39	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:19.590 +0530	ImageLocation	(TEXT:"Username:")	at (900, 681)	49	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:19.797 +0530	click		at (1000, 681)	50	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:20.945 +0530	typetext		srivigna815333	51	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:23.597 +0530	ImageLocation	(TEXT:"Password:")	at (900, 705)	53	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:23.796 +0530	click		at (1000, 705)	54	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:24.869 +0530	typetext		Srivigna@47	55	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:27.547 +0530	ImageLocation	(TEXT:"Confirm:")	at (906, 729)	57	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:27.780 +0530	click		at (1006, 729)	58	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:28.868 +0530	typetext		Srivigna@47	59	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:31.492 +0530	click	(TEXT:"REGISTER")	at (980, 754)	61	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:37.535 +0530	ImageFound	(TEXT:"Your account was created successfully. You are now logged in.")	found at (986, 410)	63	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:37.540 +0530	LogSuccess		Assertion Succeeded: Registration failed(true: ImageFound(Text:"Your account was created successfully. You are now logged in.", WaitFor:10))	63	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:44.299 +0530	ImageFound	(TEXT:"Never")	Unable to Find Image (TEXT:"Never"). Text not found.	68	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:44.313 +0530	Log		Never popup did not appear. Continuing...	72	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:51.268 +0530	ImageFound	(TEXT:"No, thanks")	Unable to Find Image (TEXT:"No, thanks"). Text not found.	78	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:51.283 +0530	Log		No, thanks popup did not appear. Continuing...	82	on_customerregistration	Customer_registration.script
+2026-11-10 15:16:52.934 +0530	click	(TEXT:"Log Out")	at (647, 570)	5	on_loginpage	Login.script
+2026-11-10 15:16:55.597 +0530	ImageLocation	(TEXT:"Username")	at (644, 380)	8	on_loginpage	Login.script
+2026-11-10 15:16:55.817 +0530	click		at (644, 400)	9	on_loginpage	Login.script
+2026-11-10 15:16:56.955 +0530	typetext		srivigna815333	10	on_loginpage	Login.script
+2026-11-10 15:16:59.514 +0530	ImageLocation	(TEXT:"Password")	at (643, 428)	12	on_loginpage	Login.script
+2026-11-10 15:16:59.643 +0530	Log		[643,428]	13	on_loginpage	Login.script
+2026-11-10 15:16:59.765 +0530	click		at (643, 448)	14	on_loginpage	Login.script
+2026-11-10 15:17:00.835 +0530	typetext		Srivigna@47	15	on_loginpage	Login.script
+2026-11-10 15:17:06.750 +0530	click	(TEXT:"LOG IN")	at (645, 477)	17	on_loginpage	Login.script
+2026-11-10 15:17:13.734 +0530	ImageFound	(TEXT:"Accounts Overview")	found at (179, 19)	20	on_loginpage	Login.script
+2026-11-10 15:17:13.737 +0530	LogSuccess		Assertion Succeeded: Accounts overview page not displayed(true: ImageFound(text:"Accounts Overview", WaitFor:10))	20	on_loginpage	Login.script
+2026-11-10 15:17:15.380 +0530	ImageFound	(TEXT:"Welcome Rai Srivigna")	found at (662, 347)	24	on_loginpage	Login.script
+2026-11-10 15:17:15.385 +0530	LogSuccess		Assertion Succeeded: customer not logged(true: ImageFound(Text:"Welcome Rai Srivigna", WaitFor:10))	24	on_loginpage	Login.script
+2026-11-10 15:17:19.006 +0530	EveryImageLocation	(TEXT:"Accounts Overview")	found 3 images	6	on_accountoverview	Account_overview.script
+2026-11-10 15:17:19.195 +0530	click		at (679, 425)	7	on_accountoverview	Account_overview.script
+2026-11-10 15:17:19.415 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png	(812,439,851,449)	10	on_accountoverview	Account_overview.script
+2026-11-10 15:17:21.481 +0530	readtext		(809,437,852,449)	14	on_accountoverview	Account_overview.script
+2026-11-10 15:17:21.559 +0530	Log		20226	15	on_accountoverview	Account_overview.script
+2026-11-10 15:17:23.478 +0530	click	(TEXT:"20226")	at (830, 442)	17	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.294 +0530	ImageFound	(TEXT:"CHECKING")	found at (948, 435)	19	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.396 +0530	Log		Account Type: CHECKING	20	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.409 +0530	Log		Account Type Verification: PASS	21	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.499 +0530	readtext		(850,440,1250,520)	34	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.544 +0530	Log		Balance: S515.50\nAvailable: S515.50	35	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.576 +0530	Log		Balance Amount:	43	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.583 +0530	Log		S515.50	44	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.597 +0530	Log		Available Amount:	46	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.610 +0530	Log		S515.50	47	on_accountoverview	Account_overview.script
+2026-11-10 15:17:29.647 +0530	Log		PASS: Balance and Available amounts are equal	50	on_accountoverview	Account_overview.script
+2026-11-10 15:17:31.826 +0530	click	(TEXT:"Open New Account")	at (680, 402)	5	on_newaccount	open_new_Account.script
+2026-11-10 15:17:34.426 +0530	click	(TEXT:"CHECKING")	at (844, 438)	6	on_newaccount	open_new_Account.script
+2026-11-10 15:17:39.200 +0530	click	(TEXT:"SAVINGS")	at (838, 484)	7	on_newaccount	open_new_Account.script
+2026-11-10 15:17:41.780 +0530	click	(TEXT:"OPEN NEW ACCOUNT")	at (876, 563)	8	on_newaccount	open_new_Account.script
+2026-11-10 15:17:47.618 +0530	ImageFound	(TEXT:"Congratulations, your account is now open.")	found at (931, 410)	9	on_newaccount	open_new_Account.script
+2026-11-10 15:17:47.623 +0530	LogSuccess		Assertion Succeeded: opening new account failed(true: ImageFound(Text:"Congratulations, your account is now open.", WaitFor:10))	9	on_newaccount	open_new_Account.script
+2026-11-10 15:17:47.930 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/New_AccountNumber.png	(805,428,1022,451)	10	on_newaccount	open_new_Account.script
+2026-11-10 15:17:47.977 +0530	readtext		(974,431,1020,445)	13	on_newaccount	open_new_Account.script
+2026-11-10 15:17:48.086 +0530	Log		21003	15	on_newaccount	open_new_Account.script
+2026-11-10 15:17:49.913 +0530	click	(TEXT:"Transfer Funds")	at (668, 449)	6	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:17:52.550 +0530	ImageLocation	(TEXT:"Amount:")	at (833, 410)	8	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:17:52.764 +0530	click		at (883, 410)	9	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:17:53.571 +0530	typetext		200	10	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:17:57.876 +0530	EveryImageLocation	(TEXT:"account")	found 2 images	13	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:17:58.093 +0530	click		at (1132, 440)	15	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:00.526 +0530	click	(TEXT:"21003")	at (1141, 486)	16	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:03.101 +0530	click	(TEXT:"TRANSFER")	at (850, 479)	18	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:08.708 +0530	ImageFound	(TEXT:"Transfer Complete!")	found at (889, 375)	21	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:08.713 +0530	LogSuccess		Assertion Succeeded: Fund transfer failed(true: ImageFound(Text:"Transfer Complete!", WaitFor:10))	21	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:08.867 +0530	readtext		(800,400,1250,500)	24	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:08.913 +0530	Log		Transfer Confirmation Details:	26	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:08.930 +0530	Log		$200.00 has been transferred from account #20226 to account #21003.\nSee Account Activity for more details.	27	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:10.524 +0530	ImageFound	(TEXT:"$200.00")	found at (830, 409)	30	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:10.528 +0530	LogSuccess		Assertion Succeeded: Transfer amount mismatch(true: ImageFound(Text:"$200.00", WaitFor:10))	30	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:12.149 +0530	ImageFound	(TEXT:"20226")	found at (1085, 409)	33	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:12.156 +0530	LogSuccess		Assertion Succeeded: Source account number mismatch(true: ImageFound(Text:accountNumber, WaitFor:10))	33	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:13.798 +0530	ImageFound	(TEXT:"21003")	found at (1196, 409)	35	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:13.803 +0530	LogSuccess		Assertion Succeeded: Destination account number mismatch(true: ImageFound(Text:newAccountNumber, WaitFor:10))	35	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:13.892 +0530	Log		Transfer Confirmation Verification: PASS	37	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:17.077 +0530	EveryImageLocation	(TEXT:"Accounts Overview")	found 1 images	42	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:17.280 +0530	click		at current mouse point (850, 479)	43	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.194 +0530	readtext		(750,380,1300,600)	45	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.207 +0530	Log		$200.00 has been transferred from account #20226 to account #21003.\nSee Account Activity for more details.	47	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.425 +0530	Log			51	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.445 +0530	Log			52	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.461 +0530	Log			53	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.522 +0530	Log		Source Account Balance Verification: FAIL - Mismatch	65	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.536 +0530	Log		Expected: $315.50	66	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.550 +0530	Log		Actual: 	67	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.585 +0530	Log		Destination Account Balance Verification: FAIL - Mismatch	74	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.597 +0530	Log		Expected: $200.00	75	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.617 +0530	Log		Actual: 	76	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.654 +0530	Log		Total Balance Verification: FAIL	83	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.669 +0530	Log		Expected: $515.50	84	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:18.683 +0530	Log		Actual: 	85	on_fundtransfer	Fund_transfer.script
+2026-11-10 15:18:20.379 +0530	click	(TEXT:"Find Transactions")	at (675, 497)	7	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:23.032 +0530	ImageLocation	(TEXT:"Select an account:")	at (864, 409)	13	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:23.243 +0530	click		at (964, 409)	14	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:25.997 +0530	click	(TEXT:"20226")	at (946, 409)	15	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:28.966 +0530	ImageLocation	(TEXT:"Between")	at (832, 696)	17	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:29.082 +0530	Log		[832,696]	18	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:29.210 +0530	click		at (897, 696)	20	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:30.225 +0530	typetext		11-10-2026	21	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:31.052 +0530	click		at (1072, 696)	23	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:32.078 +0530	typetext		11-10-2026	24	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:32.093 +0530	set		SEARCHRECTANGLE = [799,658,1296,760]	27	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:33.102 +0530	ImageLocation	(TEXT:"FIND TRANSACTIONS")	at (876, 735)	28	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:33.344 +0530	click		at (876, 735)	29	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:37.716 +0530	EveryImageLocation	(TEXT:"Funds Transfer Sent")	found 0 images	31	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:37.836 +0530	click		at current mouse point (876, 735)	32	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:43.170 +0530	ImageFound	(TEXT:"$200.00")	Unable to Find Image (TEXT:"$200.00"). Text not found.	34	on_transactionverification	Transaction_verification.script
+2026-11-10 15:18:43.208 +0530	EndTestCase		(Duration:"199.034", Errors:"1", Exceptions:"0", StartTime:"2026-11-10 15:15:24 +0530", Successes:"9", TestCase:"Main_Script.script", Warnings:"0")
+2026-11-10 15:18:43.413 +0530	FAILURE	Screen_Error.png	AssertionFailed: Transaction amount mismatch(false: ImageFound(Text:"$200.00", WaitFor:5)) -- Execution Time 0:03:19 Main_Script.script

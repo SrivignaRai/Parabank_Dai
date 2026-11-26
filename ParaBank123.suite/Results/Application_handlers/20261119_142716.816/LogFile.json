@@ -1,0 +1,20 @@
+{
+	"entries": [
+		{
+				"message": "Running Application_handlers.script",
+				"identifier": "START",
+				"timestamp": "2026-11-19 14:27:16.829 +0530"
+			},
+		{
+				"message": "(Duration:\"0.124\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-19 14:27:16 +0530\", Successes:\"1\", TestCase:\"Application_handlers.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-19 14:27:16.955 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 Application_handlers.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-19 14:27:17.029 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-19 14:27:16.831 +0530"
+}

@@ -1,0 +1,197 @@
+﻿to handle EnterFieldValue fieldLabel, fieldValue, fieldHotspot:[100,0], waitTime:10
+	try
+		CommonHandlers.ClickOnText fieldLabel, waitTime, fieldHotspot
+		
+		TypeText ControlKey, "a"
+		TypeText fieldValue
+		
+		LogSuccess "PASS: " & fieldLabel & " field entered successfully."
+	catch fieldError
+		LogError "FAIL: Unable to enter value in " & fieldLabel
+		throw fieldError
+	end try
+end EnterFieldValue
+-----------------------------------------------------------------------------
+
+to handle CaptureScreenshot screenshotName
+	
+	try
+		put suiteInfo().path & slash & "Screenshots" & slash & screenshotName into screenshotPath
+		
+		CaptureScreen (Name:screenshotPath)
+		
+		Log "Screenshot captured: " & screenshotName
+		
+	catch screenshotError
+		LogError "FAIL: Unable to capture screenshot - " & screenshotName
+		throw screenshotError
+	end try
+	
+end CaptureScreenshot
+
+-----------------------------------------------------------------------------
+
+to handle OptionalPopups popupText, waitTime:3
+	
+	try
+		if ImageFound(Text:popupText, WaitFor:waitTime) then
+			CommonHandlers.ClickOnText popupText, waitTime
+			Log popupText & " popup appeared and handled."
+		else
+			Log popupText & " popup did not appear."
+		end if
+		
+	catch popupError
+		LogError "FAIL: Error while handling popup - " & popupText
+		throw popupError
+	end try
+	
+end OptionalPopups
+
+-----------------------------------------------------------------------------
+(*
+to handle ClickOnText targetText, waitTime:10, hotspot:[0,0], searchRectangle:[]
+	try
+		Click text:targetText, waitfor:waitTime, hotspot: hotspot, SearchRectangle:searchRectangle
+		LogSuccess "PASS: Clicked successfully - " & targetText
+	catch clickError
+	LogError "FAIL: Unable to click - " & targetText
+	throw clickError
+end try
+end ClickOnText*)
+
+
+to handle ClickOnText targetText, waitTime:10, hotspot:[], searchRectangle:[]
+	try
+		if hotspot is empty and searchRectangle is empty then
+			Click text:targetText, waitfor:waitTime
+			
+		else if searchRectangle is empty then
+			Click text:targetText, waitfor:waitTime, hotspot:hotspot
+			
+		else if hotspot is empty then
+			Click text:targetText, waitfor:waitTime, SearchRectangle:searchRectangle
+			
+		else
+			Click text:targetText, waitfor:waitTime, hotspot:hotspot, SearchRectangle:searchRectangle
+		end if
+		
+		LogSuccess "PASS: Clicked successfully - " & targetText
+		
+	catch clickError
+		LogError "FAIL: Unable to click - " & targetText
+		throw clickError
+	end try
+end ClickOnText
+-----------------------------------------------------------------------------
+
+to handle EnterText fieldValue
+
+	try
+		TypeText fieldValue
+		LogSuccess "PASS: Text entered successfully."
+		
+	catch textError
+		LogError "FAIL: Unable to enter text."
+		throw textError
+	end try
+	
+end EnterText
+
+-----------------------------------------------------------------------------
+
+to handle ValidateText expectedText, waitTime:10, searchRectangle:[]
+	
+	try
+		WaitFor waitTime, (text:expectedText, SearchRectangle:searchRectangle)
+		
+		LogSuccess "PASS: Text found - " & expectedText
+		
+	catch validationError
+		LogError "FAIL: Text not found - " & expectedText
+		throw validationError
+	end try
+	
+end ValidateText
+
+-----------------------------------------------------------------------------
+
+to handle ReadTextRelativeToText referenceText, leftOffset, topOffset, rightOffset, bottomOffset, waitTime:5,  searchRectangle:[]
+
+	try
+		put ImageRectangle(Text:referenceText, WaitFor:waitTime, SearchRectangle:searchRectangle) into referenceRect
+		
+		put referenceRect.left + leftOffset into readLeft
+		put referenceRect.top + topOffset into readTop
+		put referenceRect.left + rightOffset into readRight
+		put referenceRect.top + bottomOffset into readBottom
+		
+		put ReadText(readLeft, readTop, readRight, readBottom) into extractedText
+		
+		Log "Extracted Text: " & extractedText
+		
+		return extractedText
+		
+	catch readError
+		LogError "FAIL: Unable to read text relative to - " & referenceText
+		throw readError
+	end try
+	
+end ReadTextRelativeToText
+
+-----------------------------------------------------------------------------
+
+function ScreenPart Portion
+	
+	try
+		set screenPortions to {
+			TopHalf: ((0,0),(1,.5)),
+			BottomHalf: ((0,.5),(1,1)),
+			LeftHalf: ((0,0),(.5,1)),
+			RightHalf: ((.5,0),(1,1)),
+			HorizontalMiddle: ((0,.25),(1,.75)),
+			VerticalMiddle: ((.25,0),(.75,1)),
+			TopLeftQuadrant: ((0,0),(.5,.5)),
+			TopRightQuadrant: ((.5,0),(1,.5)),
+			BottomLeftQuadrant: ((0,.5),(.5,1)),
+			BottomRightQuadrant: ((.5,.5),(1,1)),
+			Center: ((.25,.25),(.75,.75))
+		}
+		
+		set multiplier to screenPortions.(Portion)
+		
+		if multiplier is empty then
+			throw "Parameter error", Portion && "is not a recognized screen portion."
+		end if
+		
+		return (the remoteScreenSize, the remoteScreenSize) * multiplier
+		
+	catch screenError
+		LogError "FAIL: Unable to calculate screen portion - " & Portion
+		throw screenError
+	end try
+	
+end ScreenPart
+
+-----------------------------------------------------------------------------
+
+function SearchRectangleRelativeToText referenceText, leftOffset, topOffset, rightOffset, bottomOffset, waitTime:5
+	
+	try
+		put ImageRectangle(Text:referenceText, WaitFor:waitTime) into referenceRect
+		
+		put referenceRect.left + leftOffset into searchLeft
+		put referenceRect.top + topOffset into searchTop
+		put referenceRect.left + rightOffset into searchRight
+		put referenceRect.top + bottomOffset into searchBottom
+		
+		return [searchLeft, searchTop, searchRight, searchBottom]
+		
+	catch rectangleError
+		LogError "FAIL: Unable to calculate search rectangle relative to - " & referenceText
+		throw rectangleError
+	end try
+	
+end SearchRectangleRelativeToText
+
+-----------------------------------------------------------------

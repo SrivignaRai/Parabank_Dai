@@ -1,0 +1,20 @@
+{
+	"entries": [
+		{
+				"message": "Running ReadTestData.script",
+				"identifier": "START",
+				"timestamp": "2026-11-18 18:12:25.179 +0530"
+			},
+		{
+				"message": "(Duration:\"0\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-18 18:12:25 +0530\", Successes:\"1\", TestCase:\"ReadTestData.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-18 18:12:25.181 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 ReadTestData.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-18 18:12:25.301 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-18 18:12:25.181 +0530"
+}

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-12 14:45:26.919 +0530"
+ tests="1"  failures="0" errors="0" time="258.346000">
+  <properties>
+   <property name="RunDate" value="2026-11-12 14:45:26.919 +0530"/>
+   <property name="Status" value="Success"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="22" status="success"  time="258.329">
+  </testcase>
+ </testsuite>
+</testsuites>

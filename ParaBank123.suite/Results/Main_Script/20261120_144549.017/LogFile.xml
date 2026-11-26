@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-20 14:45:49.017 +0530"
+ tests="1"  failures="3" errors="3" time="167.555000">
+  <properties>
+   <property name="RunDate" value="2026-11-20 14:45:49.017 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="48" status="error"  time="167.538">
+    <failure type="LogError" message="FAIL: Unable to click - Amount:" />
+    <failure type="LogError" message="FAIL: Unable to enter value in Amount:" />
+    <failure type="FAILURE" message="Image Search Error: click Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass -- Execution Time 0:02:47 Main_Script.script" />
+    <error type="Throw" message="Image Search Error - click Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass" />
+  </testcase>
+ </testsuite>
+</testsuites>

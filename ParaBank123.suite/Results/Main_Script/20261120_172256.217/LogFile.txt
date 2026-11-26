@@ -1,0 +1,20 @@
+﻿2026-11-20 17:22:56.217 +0530	START		Running Main_Script.script
+2026-11-20 17:22:56.406 +0530	Log		{Address:"Ghanpur", Amount:"200", City:"Warangal", ExpectedAmount:"$200.00", ExpectedDestinationBalance:"$200.00", ExpectedSourceBalance:"$315.50", ExpectedTotalBalance:"$515.50", FirstName:"Rai", LastName:"Srivigna", Password:"Srivigna#123", Phone:"8927492701", SSN:"13413", State:"Telangana", UpdatedAddress:"25 Test Street", UpdatedCity:"Adhilabad", UpdatedFirstName:"Kondra", UpdatedLastName:"Anjali", UpdatedPhone:"9876543210", UpdatedZipCode:"500081", UsernamePrefix:"srivigna", ZipCode:"506143"}	5	on_testdata	ReadTestData.script
+2026-11-20 17:22:56.523 +0530	typetext		[windowsAltKey][F4]	5	on_launch	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script
+2026-11-20 17:22:58.585 +0530	typetext		[windowsKey]r	8	on_launch	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script
+2026-11-20 17:23:04.992 +0530	ImageFound	(TEXT:"Run")	found at (54, 830)	10	on_launch	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script
+2026-11-20 17:23:05.082 +0530	LogSuccess		PASS: Run window opened successfully.	11	on_launch	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script
+2026-11-20 17:23:06.859 +0530	typetext		chrome --incognito   https://parabank.parasoft.com/[return]	17	on_launch	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script
+2026-11-20 17:23:16.888 +0530	ImageFound	(TEXT:"Customer Login")	found at (673, 354)	19	on_launch	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script
+2026-11-20 17:23:16.968 +0530	LogSuccess		PASS: Customer Login page displayed.	20	on_launch	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/browser_helper_suites.suite/Scripts/Browser_handler.script
+2026-11-20 17:23:17.250 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png		6	on_capturescreenshot	CommonHandlers.script
+2026-11-20 17:23:17.257 +0530	Log		Screenshot captured: LoginScreen	8	on_capturescreenshot	CommonHandlers.script
+2026-11-20 17:23:22.508 +0530	click	(TEXT:"Register")	at (612, 520)	3	on_clickontext	CommonHandlers.script
+2026-11-20 17:23:22.517 +0530	LogSuccess		PASS: Clicked successfully - Register	4	on_clickontext	CommonHandlers.script
+2026-11-20 17:23:49.744 +0530	Exception	(TEXT:"First Name:")	No Text Found On Screen: "(TEXT:"First Name:")". Text not found.	3	on_clickontext	CommonHandlers.script
+2026-11-20 17:23:49.828 +0530	LogError		FAIL: Unable to click - First Name:	6	on_clickontext	CommonHandlers.script
+2026-11-20 17:23:49.848 +0530	Throw		Image Not Found - click Error - No Text Found On Screen: "(TEXT:"First Name:")". Text not found.	7	on_clickontext	CommonHandlers.script
+2026-11-20 17:23:49.964 +0530	LogError		FAIL: Unable to enter value in First Name:	10	on_enterfieldvalue	CommonHandlers.script
+2026-11-20 17:23:49.970 +0530	Throw		Image Not Found - click Error - No Text Found On Screen: "(TEXT:"First Name:")". Text not found.	11	on_enterfieldvalue	CommonHandlers.script
+2026-11-20 17:23:50.092 +0530	EndTestCase		(Duration:"53.86", Errors:"3", Exceptions:"3", StartTime:"2026-11-20 17:22:56 +0530", Successes:"3", TestCase:"Main_Script.script", Warnings:"0")
+2026-11-20 17:23:50.313 +0530	FAILURE	Screen_Error.png	Image Not Found: click Error - No Text Found On Screen: "(TEXT:"First Name:")". Text not found. -- Execution Time 0:00:53 Main_Script.script

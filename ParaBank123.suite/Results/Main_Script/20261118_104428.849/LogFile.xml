@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-18 10:44:28.849 +0530"
+ tests="1"  failures="7" errors="2" time="159.629000">
+  <properties>
+   <property name="RunDate" value="2026-11-18 10:44:28.849 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="54" status="error"  time="159.625">
+    <failure type="LogError" message="FAIL: Unable to click - to account #" />
+    <failure type="LogError" message="Image Not Found" />
+    <failure type="LogError" message="ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;to account #&quot;)&quot;. Text not found.  Restricted Search Rectangle ((119,5),(479,115))\n" />
+    <failure type="LogError" message="TEST EXECUTION STOPPED." />
+    <failure type="LogError" message="Image Not Found" />
+    <failure type="LogError" message="ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;to account #&quot;)&quot;. Text not found.  Restricted Search Rectangle ((119,5),(479,115))\n" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 6 -- Execution Time 0:02:39 Main_Script.script" />
+    <error type="Throw" message="Image Not Found - ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;to account #&quot;)&quot;. Text not found.  Restricted Search Rectangle ((119,5),(479,115))\n" />
+  </testcase>
+ </testsuite>
+</testsuites>

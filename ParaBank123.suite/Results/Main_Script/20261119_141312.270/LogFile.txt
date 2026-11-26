@@ -1,0 +1,155 @@
+﻿2026-11-19 14:13:12.286 +0530	START		Running Main_Script.script
+2026-11-19 14:13:12.380 +0530	Log		{Address:"Ghanpur", Amount:"200", City:"Warangal", ExpectedAmount:"$200.00", ExpectedDestinationBalance:"$200.00", ExpectedSourceBalance:"$315.50", ExpectedTotalBalance:"$515.50", FirstName:"Rai", LastName:"Srivigna", Password:"Srivigna#123", Phone:"8927492701", SSN:"13413", State:"Telangana", UpdatedAddress:"25 Test Street", UpdatedCity:"Adhilabad", UpdatedFirstName:"Kondra", UpdatedLastName:"Anjali", UpdatedPhone:"9876543210", UpdatedZipCode:"500081", UsernamePrefix:"srivigna", ZipCode:"506143"}	5	on_testdata	ReadTestData.script
+2026-11-19 14:13:12.506 +0530	typetext		[windowsKey]r	5	on_launch	CommonHandlers.script
+2026-11-19 14:13:17.158 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	7	on_launch	CommonHandlers.script
+2026-11-19 14:13:17.160 +0530	LogSuccess		PASS: Run window opened successfully.	8	on_launch	CommonHandlers.script
+2026-11-19 14:13:18.841 +0530	typetext		chrome --incognito   https://parabank.parasoft.com/[return]	14	on_launch	CommonHandlers.script
+2026-11-19 14:13:29.490 +0530	ImageFound	(TEXT:"Customer Login")	found at (673, 354)	16	on_launch	CommonHandlers.script
+2026-11-19 14:13:29.579 +0530	LogSuccess		PASS: Customer Login page displayed.	17	on_launch	CommonHandlers.script
+2026-11-19 14:13:29.846 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png		6	on_capturescreenshot	CommonHandlers.script
+2026-11-19 14:13:29.856 +0530	Log		Screenshot captured: LoginScreen	8	on_capturescreenshot	CommonHandlers.script
+2026-11-19 14:13:32.050 +0530	click	(TEXT:"Register")	at (613, 520)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:32.061 +0530	LogSuccess		PASS: Clicked successfully - Register	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:34.595 +0530	click	(TEXT:"First Name:")	at (963, 460)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:34.601 +0530	LogSuccess		PASS: Clicked successfully - First Name:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:35.351 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:36.148 +0530	typetext		Rai	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:36.154 +0530	LogSuccess		PASS: First Name: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:38.568 +0530	click	(TEXT:"Last Name:")	at (965, 484)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:38.568 +0530	LogSuccess		PASS: Clicked successfully - Last Name:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:39.319 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:40.239 +0530	typetext		Srivigna	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:40.240 +0530	LogSuccess		PASS: Last Name: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:42.650 +0530	click	(TEXT:"Address:")	at (978, 508)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:42.656 +0530	LogSuccess		PASS: Clicked successfully - Address:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:43.414 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:44.301 +0530	typetext		Ghanpur	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:44.302 +0530	LogSuccess		PASS: Address: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:46.615 +0530	click	(TEXT:"City:")	at (955, 532)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:46.621 +0530	LogSuccess		PASS: Clicked successfully - City:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:47.367 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:48.301 +0530	typetext		Warangal	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:48.303 +0530	LogSuccess		PASS: City: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:50.765 +0530	click	(TEXT:"State:")	at (999, 556)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:50.780 +0530	LogSuccess		PASS: Clicked successfully - State:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:51.523 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:52.520 +0530	typetext		Telangana	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:52.525 +0530	LogSuccess		PASS: State: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:54.994 +0530	click	(TEXT:"Zip Code:")	at (974, 580)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:55.000 +0530	LogSuccess		PASS: Clicked successfully - Zip Code:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:55.757 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:56.614 +0530	typetext		506143	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:56.620 +0530	LogSuccess		PASS: Zip Code: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:13:59.175 +0530	click	(TEXT:"Phone #:")	at (980, 604)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:59.185 +0530	LogSuccess		PASS: Clicked successfully - Phone #:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:13:59.930 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:00.927 +0530	typetext		8927492701	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:00.935 +0530	LogSuccess		PASS: Phone #: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:03.519 +0530	click	(TEXT:"SSN:")	at (955, 628)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:03.526 +0530	LogSuccess		PASS: Clicked successfully - SSN:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:04.274 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:05.100 +0530	typetext		13413	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:05.106 +0530	LogSuccess		PASS: SSN: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:07.600 +0530	click	(TEXT:"Username:")	at (968, 676)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:07.607 +0530	LogSuccess		PASS: Clicked successfully - Username:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:08.350 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:09.458 +0530	typetext		srivigna357592	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:09.463 +0530	LogSuccess		PASS: Username: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:11.868 +0530	click	(TEXT:"Password:")	at (969, 700)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:11.868 +0530	LogSuccess		PASS: Clicked successfully - Password:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:12.630 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:13.677 +0530	typetext		Srivigna#123	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:13.683 +0530	LogSuccess		PASS: Password: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:16.143 +0530	click	(TEXT:"Confirm:")	at (980, 724)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:16.150 +0530	LogSuccess		PASS: Clicked successfully - Confirm:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:16.898 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:17.958 +0530	typetext		Srivigna#123	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:17.965 +0530	LogSuccess		PASS: Confirm: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:14:17.994 +0530	set		TEXTSTYLE = {caseSensitive:"True"}	21	on_customerregistration	CommonWorkFlows.script
+2026-11-19 14:14:20.410 +0530	click	(TEXT:"REGISTER")	at (955, 751)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:20.419 +0530	LogSuccess		PASS: Clicked successfully - REGISTER	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:20.455 +0530	set		TEXTSTYLE = []	23	on_customerregistration	CommonWorkFlows.script
+2026-11-19 14:14:23.020 +0530	waitfor	(TEXT:"Your account was created successfully. You are now logged in.")	found at (986, 410)	4	on_validatetext	CommonHandlers.script
+2026-11-19 14:14:23.117 +0530	LogSuccess		PASS: Text found - Your account was created successfully. You are now logged in.	6	on_validatetext	CommonHandlers.script
+2026-11-19 14:14:29.456 +0530	ImageFound	(TEXT:"Never")	Unable to Find Image (TEXT:"Never"). Text not found.	4	on_optionalpopups	CommonHandlers.script
+2026-11-19 14:14:29.458 +0530	Log		Never popup did not appear.	8	on_optionalpopups	CommonHandlers.script
+2026-11-19 14:14:36.180 +0530	ImageFound	(TEXT:"No, thanks")	Unable to Find Image (TEXT:"No, thanks"). Text not found.	4	on_optionalpopups	CommonHandlers.script
+2026-11-19 14:14:36.197 +0530	Log		No, thanks popup did not appear.	8	on_optionalpopups	CommonHandlers.script
+2026-11-19 14:14:37.878 +0530	click	(TEXT:"Log Out")	at (625, 564)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:37.887 +0530	LogSuccess		PASS: Clicked successfully - Log Out	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:40.089 +0530	waitfor	(TEXT:"ATM Services")	found at (1043, 381)	4	on_validatetext	CommonHandlers.script
+2026-11-19 14:14:40.181 +0530	LogSuccess		PASS: Text found - ATM Services	6	on_validatetext	CommonHandlers.script
+2026-11-19 14:14:41.831 +0530	click	(TEXT:"Username")	at (613, 395)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:41.839 +0530	LogSuccess		PASS: Clicked successfully - Username	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:42.942 +0530	typetext		srivigna357592	4	on_entertext	CommonHandlers.script
+2026-11-19 14:14:43.015 +0530	LogSuccess		PASS: Text entered successfully.	5	on_entertext	CommonHandlers.script
+2026-11-19 14:14:43.043 +0530	set		TEXTSTYLE = {caseSensitive:"No", TextDifference:2}	12	on_loginpage	CommonWorkFlows.script
+2026-11-19 14:14:45.281 +0530	click	(TEXT:"Password:")	at (613, 443)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:45.285 +0530	LogSuccess		PASS: Clicked successfully - Password:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:45.321 +0530	set		TEXTSTYLE = []	14	on_loginpage	CommonWorkFlows.script
+2026-11-19 14:14:46.332 +0530	typetext		Srivigna#123	4	on_entertext	CommonHandlers.script
+2026-11-19 14:14:46.332 +0530	LogSuccess		PASS: Text entered successfully.	5	on_entertext	CommonHandlers.script
+2026-11-19 14:14:46.367 +0530	set		TEXTSTYLE = {caseSensitive:"True"}	17	on_loginpage	CommonWorkFlows.script
+2026-11-19 14:14:51.925 +0530	click	(TEXT:"LOG IN")	at (629, 474)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:51.936 +0530	LogSuccess		PASS: Clicked successfully - LOG IN	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:51.979 +0530	set		TEXTSTYLE = []	19	on_loginpage	CommonWorkFlows.script
+2026-11-19 14:14:55.961 +0530	waitfor	(TEXT:"Accounts Overview")	found at (890, 373)	4	on_validatetext	CommonHandlers.script
+2026-11-19 14:14:56.041 +0530	LogSuccess		PASS: Text found - Accounts Overview	6	on_validatetext	CommonHandlers.script
+2026-11-19 14:14:56.842 +0530	waitfor	(TEXT:"Welcome Rai Srivigna")	found at (662, 347)	4	on_validatetext	CommonHandlers.script
+2026-11-19 14:14:56.921 +0530	LogSuccess		PASS: Text found - Welcome Rai Srivigna	6	on_validatetext	CommonHandlers.script
+2026-11-19 14:14:57.221 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/Login_Success.png		6	on_capturescreenshot	CommonHandlers.script
+2026-11-19 14:14:57.249 +0530	Log		Screenshot captured: Login_Success	8	on_capturescreenshot	CommonHandlers.script
+2026-11-19 14:14:58.271 +0530	click	(TEXT:"Accounts Overview")	at (129, 15)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:58.289 +0530	LogSuccess		PASS: Clicked successfully - Accounts Overview	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:14:58.603 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png		6	on_capturescreenshot	CommonHandlers.script
+2026-11-19 14:14:58.615 +0530	Log		Screenshot captured: AccountNumbers	8	on_capturescreenshot	CommonHandlers.script
+2026-11-19 14:15:02.027 +0530	imagerectangle	(TEXT:"Balance*")	at [931,409,983,419]	4	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:02.181 +0530	readtext		(801,434,856,454)	11	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:02.260 +0530	Log		Extracted Text: 18339	13	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:02.301 +0530	set		TEXTSTYLE = {ignoreSpaces:"Yes"}	10	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:03.957 +0530	click	(TEXT:"18339")	at (813, 438)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:03.966 +0530	LogSuccess		PASS: Clicked successfully - 18339	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:03.999 +0530	set		TEXTSTYLE = []	12	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:09.125 +0530	ImageFound	(TEXT:"CHECKING")	found at (948, 435)	14	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:09.220 +0530	Log		Account type CHECKING found	15	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:10.939 +0530	imagerectangle	(TEXT:"Balance")	at [861,453,906,463]	4	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:11.113 +0530	readtext		(921,448,1061,468)	11	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:11.182 +0530	Log		Extracted Text: 515.50	13	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:12.954 +0530	imagerectangle	(TEXT:"Available")	at [855,476,906,486]	4	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:13.177 +0530	readtext		(906,471,1055,491)	11	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:13.240 +0530	Log		Extracted Text: i: S515.50	13	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:13.303 +0530	Log		Balance Value: 515.50	30	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:13.303 +0530	Log		Available Value: S515.50	31	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:13.335 +0530	LogError		FAIL: Balance and Available amounts are not equal.	37	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:13.351 +0530	Log		Balance: 515.50	38	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:13.362 +0530	Log		Available: S515.50	39	on_accountoverview	Application_handlers.script
+2026-11-19 14:15:15.052 +0530	click	(TEXT:"Open New Account")	at (625, 396)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:15.062 +0530	LogSuccess		PASS: Clicked successfully - Open New Account	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:17.276 +0530	click	(TEXT:"CHECKING")	at (813, 434)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:17.280 +0530	LogSuccess		PASS: Clicked successfully - CHECKING	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:21.972 +0530	click	(TEXT:"SAVINGS")	at (813, 480)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:21.985 +0530	LogSuccess		PASS: Clicked successfully - SAVINGS	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:22.020 +0530	set		TEXTSTYLE = {caseSensitive:"True"}	7	on_newaccount	Application_handlers.script
+2026-11-19 14:15:24.270 +0530	click	(TEXT:"OPEN NEW ACCOUNT")	at (823, 560)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:24.282 +0530	LogSuccess		PASS: Clicked successfully - OPEN NEW ACCOUNT	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:24.313 +0530	set		TEXTSTYLE = []	9	on_newaccount	Application_handlers.script
+2026-11-19 14:15:26.507 +0530	waitfor	(TEXT:"Congratulations, your account is now open.")	found at (931, 411)	4	on_validatetext	CommonHandlers.script
+2026-11-19 14:15:26.607 +0530	LogSuccess		PASS: Text found - Congratulations, your account is now open.	6	on_validatetext	CommonHandlers.script
+2026-11-19 14:15:26.873 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/New_AccountNumber.png		6	on_capturescreenshot	CommonHandlers.script
+2026-11-19 14:15:26.873 +0530	Log		Screenshot captured: New_AccountNumber	8	on_capturescreenshot	CommonHandlers.script
+2026-11-19 14:15:28.470 +0530	imagerectangle	(TEXT:"Your new account number:")	at [808,433,973,443]	4	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:28.634 +0530	readtext		(808,428,1058,458)	11	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:28.719 +0530	Log		Extracted Text: Your new account number: 18450	13	function_readtextrelativetotext	CommonHandlers.script
+2026-11-19 14:15:28.781 +0530	Log		18450	18	on_newaccount	Application_handlers.script
+2026-11-19 14:15:30.503 +0530	click	(TEXT:"Transfer Funds")	at (625, 444)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:30.531 +0530	LogSuccess		PASS: Clicked successfully - Transfer Funds	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:32.878 +0530	click	(TEXT:"Amount:")	at (907, 405)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:32.901 +0530	LogSuccess		PASS: Clicked successfully - Amount:	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:33.633 +0530	typetext		[controlKey]a	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:15:34.401 +0530	typetext		200	7	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:15:34.401 +0530	LogSuccess		PASS: Amount: field entered successfully.	9	on_enterfieldvalue	CommonHandlers.script
+2026-11-19 14:15:57.958 +0530	OCRUpdateWarning	(TEXT:"to account #")	Found Text -- Using IgnoreSpaces:YES
+2026-11-19 14:15:59.754 +0530	click	(TEXT:"to account #")	at (1095, 435)	4	on_clickontext	CommonHandlers.script
+2026-11-19 14:15:59.769 +0530	LogSuccess		PASS: Clicked successfully - to account #	5	on_clickontext	CommonHandlers.script
+2026-11-19 14:16:34.000 +0530	EndTestCase		(Duration:"201.714", Errors:"2", Exceptions:"0", StartTime:"2026-11-19 14:13:12 +0530", Successes:"47", TestCase:"Main_Script.script", Warnings:"0")
+2026-11-19 14:16:34.016 +0530	ABORTED		Execution Time 0:03:21 Main_Script.script

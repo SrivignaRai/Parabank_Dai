@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-19 14:13:12.270 +0530"
+ tests="1"  failures="1" errors="0" time="201.730000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 14:13:12.270 +0530"/>
+   <property name="Status" value="Aborted"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="49" status="failure"  time="201.714">
+    <failure type="LogError" message="FAIL: Balance and Available amounts are not equal." />
+  </testcase>
+ </testsuite>
+</testsuites>

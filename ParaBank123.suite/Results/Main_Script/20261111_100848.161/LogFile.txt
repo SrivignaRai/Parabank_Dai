@@ -1,0 +1,6 @@
+﻿2026-11-11 10:08:48.167 +0530	START		Running Main_Script.script
+2026-11-11 10:08:48.301 +0530	typetext		[windowsKey]r	2	on_applicationlaunch	Application_Launch.script
+2026-11-11 10:08:50.586 +0530	typetext		chrome --incognito https://parabank.parasoft.com/[returnKey]	3	on_applicationlaunch	Application_Launch.script
+2026-11-11 10:08:54.182 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	6	on_applicationlaunch	Application_Launch.script
+2026-11-11 10:08:54.206 +0530	EndTestCase		(Duration:"6.035", Errors:"1", Exceptions:"1", StartTime:"2026-11-11 10:08:48 +0530", Successes:"0", TestCase:"Main_Script.script", Warnings:"0")
+2026-11-11 10:08:54.220 +0530	ABORTED		Execution Time 0:00:06 Main_Script.script

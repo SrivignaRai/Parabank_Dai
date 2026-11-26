@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-17 11:58:17.762 +0530"
+ tests="1"  failures="4" errors="1" time="0.366000">
+  <properties>
+   <property name="RunDate" value="2026-11-17 11:58:17.762 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="3" status="error"  time="0.343">
+    <failure type="LogError" message="TEST EXECUTION STOPPED." />
+    <failure type="LogError" message="File Not Found" />
+    <failure type="LogError" message="ImageFound Error - Could Not Open Image: Chrome" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 3 -- Execution Time 0:00:00 Main_Script.script" />
+    <error type="Exception" message="Could Not Open Image: Chrome" />
+  </testcase>
+ </testsuite>
+</testsuites>

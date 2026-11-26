@@ -1,0 +1,1 @@
+2026-11-10 18:02:25.390 +0530,Failure,0:03:00,1,0,0,20261110_180225.390/LogFile.txt,"","SenseTalk Runtime Exception -- Invalid operands for addition: expected numbers, dates and/or lists; got '[100,0]' and ''",9

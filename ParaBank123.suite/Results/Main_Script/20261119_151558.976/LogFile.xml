@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-19 15:15:58.976 +0530"
+ tests="1"  failures="5" errors="2" time="9.845000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 15:15:58.976 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="5" status="error"  time="9.836">
+    <failure type="LogError" message="FAIL: Desktop text not detected." />
+    <failure type="LogError" message="FAIL: Application launch process failed." />
+    <failure type="LogError" message="DesktopValidationError" />
+    <failure type="LogError" message="Unable to detect Windows desktop." />
+    <failure type="FAILURE" message="DesktopValidationError: Unable to detect Windows desktop. -- Execution Time 0:00:09 Main_Script.script" />
+    <error type="Throw" message="DesktopValidationError - Unable to detect Windows desktop." />
+  </testcase>
+ </testsuite>
+</testsuites>

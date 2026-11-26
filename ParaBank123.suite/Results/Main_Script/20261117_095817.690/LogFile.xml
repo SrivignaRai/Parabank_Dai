@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-17 09:58:17.690 +0530"
+ tests="1"  failures="4" errors="0" time="118.426000">
+  <properties>
+   <property name="RunDate" value="2026-11-17 09:58:17.690 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="28" status="failure"  time="118.414">
+    <failure type="LogError" message="TEST EXECUTION STOPPED." />
+    <failure type="LogError" message="STUnknownMessage" />
+    <failure type="LogError" message="ERROR: No Such Function: &apos;readtextrelativetotext&apos;" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 3 -- Execution Time 0:01:58 Main_Script.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

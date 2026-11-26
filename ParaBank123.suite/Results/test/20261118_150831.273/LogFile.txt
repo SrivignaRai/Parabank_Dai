@@ -1,0 +1,5 @@
+﻿2026-11-18 15:08:31.284 +0530	START		Running test.script
+2026-11-18 15:08:31.480 +0530	typetext		[windowsKey]r	1	on_test	test.script
+2026-11-18 15:08:32.405 +0530	typetext		chrome[return]	2	on_test	test.script
+2026-11-18 15:08:32.430 +0530	EndTestCase		(Duration:"1.139", Errors:"0", Exceptions:"0", StartTime:"2026-11-18 15:08:31 +0530", Successes:"1", TestCase:"test.script", Warnings:"0")
+2026-11-18 15:08:32.527 +0530	SUCCESS		Execution Time 0:00:01 test.script

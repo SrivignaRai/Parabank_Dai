@@ -1,0 +1,154 @@
+﻿2026-11-12 09:41:34.963 +0530	START		Running Main_Script.script
+2026-11-12 09:41:35.594 +0530	typetext		[windowsKey]r	3	on_launch	CommonHandlers.script
+2026-11-12 09:41:38.036 +0530	typetext		chrome --incognito   https://parabank.parasoft.com/[return]	4	on_launch	CommonHandlers.script
+2026-11-12 09:41:57.685 +0530	ImageFound	(TEXT:"Customer Login")	found at (673, 354)	6	on_launch	CommonHandlers.script
+2026-11-12 09:41:57.802 +0530	Log		PASS: Customer Login page displayed.	7	on_launch	CommonHandlers.script
+2026-11-12 09:41:58.091 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png		8	on_launch	CommonHandlers.script
+2026-11-12 09:41:58.266 +0530	Log		{Login:{Password:"Srivigna@47", UsernamePrefix:"srivigna"}, Registration:{Address:"Ghanpur", City:"Warangal", FirstName:"Rai", LastName:"Srivigna", Password:"Srivigna@47", Phone:"8927492701", SSN:"13413", State:"Telangana", ZipCode:"506143"}}	5	on_testdata	ReadTestData.script
+2026-11-12 09:41:58.372 +0530	Log		Registration and Login test data loaded successfully.	22	on_testdata	ReadTestData.script
+2026-11-12 09:41:58.389 +0530	Log		Rai	23	on_testdata	ReadTestData.script
+2026-11-12 09:41:58.402 +0530	Log		srivigna	24	on_testdata	ReadTestData.script
+2026-11-12 09:42:00.723 +0530	click	(TEXT:"Register")	at (636, 526)	3	on_customerregistration	E2E.script
+2026-11-12 09:42:08.852 +0530	ImageFound	(TEXT:"First Name:")	found at (898, 465)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:11.056 +0530	click	(TEXT:"First Name:")	at (963, 460)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:11.855 +0530	typetext		Rai	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:11.863 +0530	LogSuccess		PASS: First Name: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:14.792 +0530	ImageFound	(TEXT:"Last Name:")	found at (898, 489)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:17.884 +0530	click	(TEXT:"Last Name:")	at (965, 484)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:18.824 +0530	typetext		Srivigna	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:18.831 +0530	LogSuccess		PASS: Last Name: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:21.382 +0530	ImageFound	(TEXT:"Address:")	found at (905, 513)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:23.885 +0530	click	(TEXT:"Address:")	at (978, 508)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:24.761 +0530	typetext		Ghanpur	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:24.771 +0530	LogSuccess		PASS: Address: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:27.604 +0530	ImageFound	(TEXT:"City:")	found at (919, 538)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:30.777 +0530	click	(TEXT:"City:")	at (955, 532)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:31.682 +0530	typetext		Warangal	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:31.688 +0530	LogSuccess		PASS: City: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:33.641 +0530	ImageFound	(TEXT:"State:")	found at (916, 561)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:35.829 +0530	click	(TEXT:"State:")	at (999, 556)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:36.823 +0530	typetext		Telangana	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:36.828 +0530	LogSuccess		PASS: State: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:39.088 +0530	ImageFound	(TEXT:"Zip Code:")	found at (903, 586)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:41.341 +0530	click	(TEXT:"Zip Code:")	at (974, 580)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:42.198 +0530	typetext		506143	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:42.204 +0530	LogSuccess		PASS: Zip Code: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:44.420 +0530	ImageFound	(TEXT:"Phone #:")	found at (906, 609)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:46.715 +0530	click	(TEXT:"Phone #:")	at (980, 604)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:47.699 +0530	typetext		8927492701	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:47.718 +0530	LogSuccess		PASS: Phone #: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:49.801 +0530	ImageFound	(TEXT:"SSN:")	found at (918, 633)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:51.839 +0530	click	(TEXT:"SSN:")	at (954, 628)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:52.667 +0530	typetext		13413	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:52.674 +0530	LogSuccess		PASS: SSN: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-12 09:42:55.776 +0530	click	(TEXT:"Username:")	at (968, 676)	20	on_customerregistration	E2E.script
+2026-11-12 09:42:56.885 +0530	typetext		srivigna850202	21	on_customerregistration	E2E.script
+2026-11-12 09:42:59.580 +0530	click	(TEXT:"Password:")	at (969, 700)	23	on_customerregistration	E2E.script
+2026-11-12 09:43:00.635 +0530	typetext		Srivigna@47	24	on_customerregistration	E2E.script
+2026-11-12 09:43:03.292 +0530	click	(TEXT:"Confirm:")	at (980, 724)	26	on_customerregistration	E2E.script
+2026-11-12 09:43:04.322 +0530	typetext		Srivigna@47	27	on_customerregistration	E2E.script
+2026-11-12 09:43:07.337 +0530	click	(TEXT:"REGISTER")	at (980, 754)	29	on_customerregistration	E2E.script
+2026-11-12 09:43:13.833 +0530	ImageFound	(TEXT:"Your account was created successfully. You are now logged in.")	found at (986, 410)	31	on_customerregistration	E2E.script
+2026-11-12 09:43:13.835 +0530	LogSuccess		Assertion Succeeded: Registration failed(true: ImageFound(Text:"Your account was created successfully. You are now logged in.", WaitFor:10))	31	on_customerregistration	E2E.script
+2026-11-12 09:43:21.103 +0530	ImageFound	(TEXT:"Never")	Unable to Find Image (TEXT:"Never"). Text not found.	3	on_optionalpopups	CommonHandlers.script
+2026-11-12 09:43:21.105 +0530	Log		Never popup did not appear.	7	on_optionalpopups	CommonHandlers.script
+2026-11-12 09:43:27.921 +0530	ImageFound	(TEXT:"No, thanks")	Unable to Find Image (TEXT:"No, thanks"). Text not found.	3	on_optionalpopups	CommonHandlers.script
+2026-11-12 09:43:27.926 +0530	Log		No, thanks popup did not appear.	7	on_optionalpopups	CommonHandlers.script
+2026-11-12 09:43:28.064 +0530	Log		{Login:{Password:"Srivigna@47", UsernamePrefix:"srivigna"}, Registration:{Address:"Ghanpur", City:"Warangal", FirstName:"Rai", LastName:"Srivigna", Password:"Srivigna@47", Phone:"8927492701", SSN:"13413", State:"Telangana", ZipCode:"506143"}}	5	on_testdata	ReadTestData.script
+2026-11-12 09:43:28.238 +0530	Log		Registration and Login test data loaded successfully.	22	on_testdata	ReadTestData.script
+2026-11-12 09:43:28.254 +0530	Log		Rai	23	on_testdata	ReadTestData.script
+2026-11-12 09:43:28.270 +0530	Log		srivigna	24	on_testdata	ReadTestData.script
+2026-11-12 09:43:29.869 +0530	click	(TEXT:"Log Out")	at (647, 570)	4	on_loginpage	E2E.script
+2026-11-12 09:43:35.260 +0530	ImageFound	(TEXT:"ATM Services")	found at (1043, 381)	6	on_loginpage	E2E.script
+2026-11-12 09:43:35.264 +0530	LogSuccess		Assertion Succeeded: user has not be logged out(true: ImageFound(Text:"ATM Services", WaitFor:10))	6	on_loginpage	E2E.script
+2026-11-12 09:43:37.134 +0530	click	(TEXT:"Username")	at (613, 395)	8	on_loginpage	E2E.script
+2026-11-12 09:43:38.245 +0530	typetext		srivigna850202	9	on_loginpage	E2E.script
+2026-11-12 09:43:41.212 +0530	click	(TEXT:"Password:")	at (613, 443)	11	on_loginpage	E2E.script
+2026-11-12 09:43:42.230 +0530	typetext		Srivigna@47	12	on_loginpage	E2E.script
+2026-11-12 09:43:47.833 +0530	click	(TEXT:"LOG IN")	at (645, 477)	14	on_loginpage	E2E.script
+2026-11-12 09:43:59.125 +0530	ImageFound	(TEXT:"Accounts Overview")	found at (179, 19)	44	on_loginpage	E2E.script
+2026-11-12 09:43:59.125 +0530	LogSuccess		Assertion Succeeded: Accounts overview page not displayed(true: ImageFound(text:"Accounts Overview", WaitFor:10))	44	on_loginpage	E2E.script
+2026-11-12 09:44:00.678 +0530	ImageFound	(TEXT:"Welcome Rai Srivigna")	found at (662, 347)	47	on_loginpage	E2E.script
+2026-11-12 09:44:00.689 +0530	LogSuccess		Assertion Succeeded: customer not logged(true: ImageFound(Text:"Welcome Rai Srivigna", WaitFor:10))	47	on_loginpage	E2E.script
+2026-11-12 09:44:04.224 +0530	EveryImageLocation	(TEXT:"Accounts Overview")	found 3 images	3	on_navigatetoaccountsoverview	CommonHandlers.script
+2026-11-12 09:44:04.400 +0530	click		at (679, 425)	4	on_navigatetoaccountsoverview	CommonHandlers.script
+2026-11-12 09:44:04.664 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png	(480,270,1440,810)	8	on_accountoverview	E2E.script
+2026-11-12 09:44:08.244 +0530	imagerectangle	(TEXT:"Balance*")	at [931,409,983,419]	13	on_accountoverview	E2E.script
+2026-11-12 09:44:08.379 +0530	readtext		(801,434,856,454)	14	on_accountoverview	E2E.script
+2026-11-12 09:44:10.085 +0530	click	(TEXT:"14676")	at (830, 442)	15	on_accountoverview	E2E.script
+2026-11-12 09:44:15.731 +0530	ImageFound	(TEXT:"CHECKING")	found at (948, 435)	18	on_accountoverview	E2E.script
+2026-11-12 09:44:15.863 +0530	Log		Account Type: CHECKING	19	on_accountoverview	E2E.script
+2026-11-12 09:44:15.887 +0530	Log		Account Type Verification: PASS	20	on_accountoverview	E2E.script
+2026-11-12 09:44:17.800 +0530	imagerectangle	(TEXT:"Balance")	at [861,453,906,463]	32	on_accountoverview	E2E.script
+2026-11-12 09:44:19.970 +0530	imagerectangle	(TEXT:"Available")	at [855,476,906,486]	33	on_accountoverview	E2E.script
+2026-11-12 09:44:20.408 +0530	readtext		(906,448,1061,468)	35	on_accountoverview	E2E.script
+2026-11-12 09:44:20.519 +0530	readtext		(906,471,1055,491)	38	on_accountoverview	E2E.script
+2026-11-12 09:44:20.695 +0530	Log		Balance Value: S515.50	43	on_accountoverview	E2E.script
+2026-11-12 09:44:20.732 +0530	Log		Available Value: S515.50	44	on_accountoverview	E2E.script
+2026-11-12 09:44:20.784 +0530	LogSuccess		PASS: Balance and Available amounts are equal.	48	on_accountoverview	E2E.script
+2026-11-12 09:44:24.125 +0530	click	(TEXT:"Open New Account")	at (680, 402)	3	on_newaccount	E2E.script
+2026-11-12 09:44:26.905 +0530	click	(TEXT:"CHECKING")	at (844, 438)	4	on_newaccount	E2E.script
+2026-11-12 09:44:32.025 +0530	click	(TEXT:"SAVINGS")	at (838, 484)	5	on_newaccount	E2E.script
+2026-11-12 09:44:35.025 +0530	click	(TEXT:"OPEN NEW ACCOUNT")	at (876, 563)	6	on_newaccount	E2E.script
+2026-11-12 09:44:44.497 +0530	ImageFound	(TEXT:"Congratulations, your account is now open.")	found at (931, 410)	7	on_newaccount	E2E.script
+2026-11-12 09:44:44.505 +0530	LogSuccess		Assertion Succeeded: opening new account failed(true: ImageFound(Text:"Congratulations, your account is now open.", WaitFor:10))	7	on_newaccount	E2E.script
+2026-11-12 09:44:44.992 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/New_AccountNumber.png	(480,0,1440,1080)	8	on_newaccount	E2E.script
+2026-11-12 09:44:48.101 +0530	imagerectangle	(TEXT:"Your new account number:")	at [808,433,973,443]	11	on_newaccount	E2E.script
+2026-11-12 09:44:48.375 +0530	readtext		(808,428,1058,458)	13	on_newaccount	E2E.script
+2026-11-12 09:44:48.559 +0530	Log		14787	16	on_newaccount	E2E.script
+2026-11-12 09:44:51.351 +0530	click	(TEXT:"Transfer Funds")	at (668, 449)	3	on_fundtransfer	E2E.script
+2026-11-12 09:44:54.338 +0530	click	(TEXT:"Amount:")	at (907, 405)	5	on_fundtransfer	E2E.script
+2026-11-12 09:44:55.104 +0530	typetext		200	6	on_fundtransfer	E2E.script
+2026-11-12 09:44:59.674 +0530	EveryImageLocation	(TEXT:"account")	found 2 images	9	on_fundtransfer	E2E.script
+2026-11-12 09:44:59.951 +0530	click		at (1132, 440)	11	on_fundtransfer	E2E.script
+2026-11-12 09:45:02.556 +0530	click	(TEXT:"14787")	at (1141, 486)	12	on_fundtransfer	E2E.script
+2026-11-12 09:45:05.040 +0530	click	(TEXT:"TRANSFER")	at (850, 479)	14	on_fundtransfer	E2E.script
+2026-11-12 09:45:10.240 +0530	ImageFound	(TEXT:"Transfer Complete!")	found at (889, 375)	17	on_fundtransfer	E2E.script
+2026-11-12 09:45:10.251 +0530	LogSuccess		Assertion Succeeded: Fund transfer failed(true: ImageFound(Text:"Transfer Complete!", WaitFor:10))	17	on_fundtransfer	E2E.script
+2026-11-12 09:45:10.399 +0530	readtext		(800,400,1250,500)	20	on_fundtransfer	E2E.script
+2026-11-12 09:45:10.433 +0530	Log		$200.00 has been transferred from account #14676 to account #14787.\nSee Account Activity for more details.	21	on_fundtransfer	E2E.script
+2026-11-12 09:45:11.777 +0530	ImageFound	(TEXT:"$200.00")	found at (830, 409)	24	on_fundtransfer	E2E.script
+2026-11-12 09:45:11.777 +0530	LogSuccess		Assertion Succeeded: Transfer amount mismatch(true: ImageFound(Text:"$200.00", WaitFor:10))	24	on_fundtransfer	E2E.script
+2026-11-12 09:45:13.296 +0530	ImageFound	(TEXT:"14676")	found at (1086, 409)	27	on_fundtransfer	E2E.script
+2026-11-12 09:45:13.296 +0530	LogSuccess		Assertion Succeeded: Source account number mismatch(true: ImageFound(Text:global accountNumber, WaitFor:10,ignoreSpaces:Yes))	27	on_fundtransfer	E2E.script
+2026-11-12 09:45:14.744 +0530	ImageFound	(TEXT:"14787")	found at (1196, 409)	29	on_fundtransfer	E2E.script
+2026-11-12 09:45:14.744 +0530	LogSuccess		Assertion Succeeded: Destination account number mismatch(true: ImageFound(Text:global newAccountNumber, WaitFor:10))	29	on_fundtransfer	E2E.script
+2026-11-12 09:45:17.952 +0530	EveryImageLocation	(TEXT:"Accounts Overview")	found 1 images	3	on_navigatetoaccountsoverview	CommonHandlers.script
+2026-11-12 09:45:18.157 +0530	click		at current mouse point (850, 479)	4	on_navigatetoaccountsoverview	CommonHandlers.script
+2026-11-12 09:45:19.010 +0530	readtext		(750,380,1300,600)	36	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.072 +0530	Log			40	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.089 +0530	Log			41	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.089 +0530	Log			42	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.392 +0530	Log		Source Account Balance Verification: FAIL - Mismatch	66	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.408 +0530	Log		Expected: $315.50	67	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.424 +0530	Log		Actual: 	68	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.647 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/FailureScreenshot.png		2	on_capturefailurescreenshot	CommonHandlers.script
+2026-11-12 09:45:19.669 +0530	Log		Failure screenshot captured.	3	on_capturefailurescreenshot	CommonHandlers.script
+2026-11-12 09:45:19.792 +0530	Log		Destination Account Balance Verification: FAIL - Mismatch	66	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.807 +0530	Log		Expected: $200.00	67	on_fundtransfer	E2E.script
+2026-11-12 09:45:19.823 +0530	Log		Actual: 	68	on_fundtransfer	E2E.script
+2026-11-12 09:45:20.097 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/FailureScreenshot.png		2	on_capturefailurescreenshot	CommonHandlers.script
+2026-11-12 09:45:20.159 +0530	Log		Failure screenshot captured.	3	on_capturefailurescreenshot	CommonHandlers.script
+2026-11-12 09:45:20.288 +0530	Log		Total Balance Verification: FAIL - Mismatch	66	on_fundtransfer	E2E.script
+2026-11-12 09:45:20.303 +0530	Log		Expected: $515.50	67	on_fundtransfer	E2E.script
+2026-11-12 09:45:20.319 +0530	Log		Actual: 	68	on_fundtransfer	E2E.script
+2026-11-12 09:45:20.590 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/FailureScreenshot.png		2	on_capturefailurescreenshot	CommonHandlers.script
+2026-11-12 09:45:20.594 +0530	Log		Failure screenshot captured.	3	on_capturefailurescreenshot	CommonHandlers.script
+2026-11-12 09:45:22.195 +0530	click	(TEXT:"Find Transactions")	at (675, 497)	4	on_transactionverification	E2E.script
+2026-11-12 09:45:24.857 +0530	click	(TEXT:"Select an account:")	at (909, 404)	7	on_transactionverification	E2E.script
+2026-11-12 09:45:27.436 +0530	click	(TEXT:"14676")	at (947, 409)	8	on_transactionverification	E2E.script
+2026-11-12 09:45:30.155 +0530	click	(TEXT:"Between")	at (873, 691)	10	on_transactionverification	E2E.script
+2026-11-12 09:45:31.166 +0530	typetext		11-11-2026	11	on_transactionverification	E2E.script
+2026-11-12 09:45:33.883 +0530	click	(TEXT:"Between")	at (1048, 691)	13	on_transactionverification	E2E.script
+2026-11-12 09:45:34.884 +0530	typetext		11-11-2026	14	on_transactionverification	E2E.script
+2026-11-12 09:45:34.884 +0530	set		SEARCHRECTANGLE = [799,658,1296,760]	17	on_transactionverification	E2E.script
+2026-11-12 09:45:35.859 +0530	ImageLocation	(TEXT:"FIND TRANSACTIONS")	at (876, 735)	18	on_transactionverification	E2E.script
+2026-11-12 09:45:36.072 +0530	click		at (876, 735)	19	on_transactionverification	E2E.script
+2026-11-12 09:45:36.078 +0530	set		SEARCHRECTANGLE = []	21	on_transactionverification	E2E.script
+2026-11-12 09:47:39.598 +0530	ImageFound	(TEXT:"Funds Transfer Sent")	Unable to Find Image (TEXT:"Funds Transfer Sent"). Text not found.	24	on_transactionverification	E2E.script
+2026-11-12 09:47:39.616 +0530	LogWarning		Expected transaction details not found within specified time	27	on_transactionverification	E2E.script
+2026-11-12 09:48:06.581 +0530	EveryImageLocation	(TEXT:"Funds Transfer Sent")	found 0 images	32	on_transactionverification	E2E.script
+2026-11-12 09:48:06.727 +0530	click		at current mouse point (876, 735)	33	on_transactionverification	E2E.script
+2026-11-12 09:48:17.458 +0530	ImageFound	(TEXT:"$200.00")	Unable to Find Image (TEXT:"$200.00"). Text not found.	35	on_transactionverification	E2E.script
+2026-11-12 09:48:17.515 +0530	EndTestCase		(Duration:"402.546", Errors:"1", Exceptions:"0", StartTime:"2026-11-12 09:41:34 +0530", Successes:"18", TestCase:"Main_Script.script", Warnings:"1")
+2026-11-12 09:48:17.683 +0530	FAILURE	Screen_Error.png	AssertionFailed: Transaction amount mismatch(false: ImageFound(Text:"$200.00", WaitFor:5)) -- Execution Time 0:06:42 Main_Script.script

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-09 15:57:14.739 +0530"
+ tests="1"  failures="1" errors="0" time="91.494000">
+  <properties>
+   <property name="RunDate" value="2026-11-09 15:57:14.739 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="2" status="failure"  time="91.476">
+    <failure type="FAILURE" message="AssertionFailed: Registration failed(false: ImageFound(Text:&quot;Your account was created successfully. You are now logged in.&quot;, WaitFor:10)) -- Execution Time 0:01:31 Main_Script.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-10 18:15:50.758 +0530"
+ tests="1"  failures="1" errors="1" time="52.451000">
+  <properties>
+   <property name="RunDate" value="2026-11-10 18:15:50.758 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="1" status="error"  time="52.415">
+    <failure type="FAILURE" message="No Remote Connection: ImageFound Error - Retrieving Frame Buffer:Unable to sync with connection thread\nDemo_SUT\n -- Execution Time 0:00:52 Main_Script.script" />
+    <error type="Exception" message="Retrieving Frame Buffer:Unable to sync with connection thread\nDemo_SUT\n" />
+  </testcase>
+ </testsuite>
+</testsuites>

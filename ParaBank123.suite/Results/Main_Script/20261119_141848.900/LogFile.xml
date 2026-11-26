@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-19 14:18:48.900 +0530"
+ tests="1"  failures="5" errors="2" time="177.436000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 14:18:48.900 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="52" status="error"  time="177.423">
+    <failure type="LogError" message="FAIL: Balance and Available amounts are not equal." />
+    <failure type="LogError" message="FAIL: Unable to click - 18894" />
+    <failure type="LogError" message="Image Not Found" />
+    <failure type="LogError" message="click Error - No Text Found On Screen: &quot;(TEXT:&quot;18894&quot;)&quot;. Text not found." />
+    <failure type="FAILURE" message="Image Not Found: click Error - No Text Found On Screen: &quot;(TEXT:&quot;18894&quot;)&quot;. Text not found. -- Execution Time 0:02:57 Main_Script.script" />
+    <error type="Throw" message="Image Not Found - click Error - No Text Found On Screen: &quot;(TEXT:&quot;18894&quot;)&quot;. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

@@ -1,0 +1,5 @@
+﻿2026-11-17 17:35:06.718 +0530	START		Running Test_ValidateText.script
+2026-11-17 17:35:08.711 +0530	waitfor	(TEXT:"Customer Login")	found at (673, 354)	5	on_validatetext	CommonHandlers.script
+2026-11-17 17:35:08.839 +0530	LogSuccess		PASS: Text found - Customer Login	7	on_validatetext	CommonHandlers.script
+2026-11-17 17:35:08.888 +0530	EndTestCase		(Duration:"2.165", Errors:"0", Exceptions:"0", StartTime:"2026-11-17 17:35:06 +0530", Successes:"1", TestCase:"Test_ValidateText.script", Warnings:"0")
+2026-11-17 17:35:08.985 +0530	SUCCESS		Execution Time 0:00:02 Test_ValidateText.script

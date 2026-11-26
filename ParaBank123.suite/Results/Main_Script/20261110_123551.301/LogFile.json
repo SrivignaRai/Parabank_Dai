@@ -1,0 +1,36 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 12:35:51.311 +0530"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-10 12:35:51.475 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 2,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_application_launch",
+				"timestamp": "2026-11-10 12:35:53.764 +0530",
+				"message": "chrome --incognito https://parabank.parasoft.com/[returnKey]",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"message": "(Duration:\"2.708\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-10 12:35:51 +0530\", Successes:\"0\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 12:35:54.025 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:02 Main_Script.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-10 12:35:54.035 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 12:35:51.315 +0530"
+}

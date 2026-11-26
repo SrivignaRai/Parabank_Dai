@@ -1,0 +1,62 @@
+﻿2026-11-11 15:45:51.114 +0530	START		Running Main_Script.script
+2026-11-11 15:45:51.358 +0530	typetext		[windowsKey]r	3	on_launch	CommonHandlers.script
+2026-11-11 15:45:53.688 +0530	typetext		chrome --incognito   https://parabank.parasoft.com/[return]	4	on_launch	CommonHandlers.script
+2026-11-11 15:46:04.273 +0530	waitfor	(TEXT:"Customer Login")	found at (673, 354)	5	on_launch	CommonHandlers.script
+2026-11-11 15:46:04.675 +0530	capturescreen	C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/LoginScreen.png		6	on_launch	CommonHandlers.script
+2026-11-11 15:46:07.036 +0530	click	(TEXT:"Register")	at (636, 526)	3	on_customerregistration	E2E.script
+2026-11-11 15:46:15.031 +0530	ImageFound	(TEXT:"First Name:")	found at (898, 465)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:16.969 +0530	click	(TEXT:"First Name:")	at (963, 460)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:17.780 +0530	typetext		Rai	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:17.787 +0530	LogSuccess		PASS: First Name: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:19.647 +0530	ImageFound	(TEXT:"Last Name:")	found at (898, 489)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:21.559 +0530	click	(TEXT:"Last Name:")	at (965, 484)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:22.537 +0530	typetext		Srivigna	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:22.546 +0530	LogSuccess		PASS: Last Name: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:24.741 +0530	ImageFound	(TEXT:"Address:")	found at (905, 513)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:27.031 +0530	click	(TEXT:"Address:")	at (978, 508)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:27.965 +0530	typetext		Ghanpur	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:27.974 +0530	LogSuccess		PASS: Address: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:30.288 +0530	ImageFound	(TEXT:"City:")	found at (919, 538)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:32.666 +0530	click	(TEXT:"City:")	at (955, 532)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:33.617 +0530	typetext		Warangal	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:33.630 +0530	LogSuccess		PASS: City: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:35.619 +0530	ImageFound	(TEXT:"State:")	found at (916, 561)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:37.901 +0530	click	(TEXT:"State:")	at (999, 556)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:38.899 +0530	typetext		Telangana	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:38.912 +0530	LogSuccess		PASS: State: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:41.271 +0530	ImageFound	(TEXT:"Zip Code:")	found at (903, 586)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:43.289 +0530	click	(TEXT:"Zip Code:")	at (974, 580)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:44.189 +0530	typetext		506143	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:44.204 +0530	LogSuccess		PASS: Zip Code: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:46.187 +0530	ImageFound	(TEXT:"Phone #:")	found at (906, 609)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:48.528 +0530	click	(TEXT:"Phone #:")	at (980, 604)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:49.539 +0530	typetext		8927492701	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:49.550 +0530	LogSuccess		PASS: Phone #: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:51.920 +0530	ImageFound	(TEXT:"SSN:")	found at (919, 633)	3	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:54.478 +0530	click	(TEXT:"SSN:")	at (955, 628)	4	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:55.334 +0530	typetext		13413	5	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:55.349 +0530	LogSuccess		PASS: SSN: field entered successfully.	6	on_enterfieldvalue	CommonHandlers.script
+2026-11-11 15:46:58.005 +0530	click	(TEXT:"Username:")	at (968, 676)	20	on_customerregistration	E2E.script
+2026-11-11 15:46:59.139 +0530	typetext		srivigna657994	21	on_customerregistration	E2E.script
+2026-11-11 15:47:01.821 +0530	click	(TEXT:"Password:")	at (969, 700)	23	on_customerregistration	E2E.script
+2026-11-11 15:47:02.893 +0530	typetext		Srivigna@47	24	on_customerregistration	E2E.script
+2026-11-11 15:47:05.557 +0530	click	(TEXT:"Confirm:")	at (980, 724)	26	on_customerregistration	E2E.script
+2026-11-11 15:47:06.633 +0530	typetext		Srivigna@47	27	on_customerregistration	E2E.script
+2026-11-11 15:47:09.291 +0530	click	(TEXT:"REGISTER")	at (980, 754)	29	on_customerregistration	E2E.script
+2026-11-11 15:47:15.650 +0530	ImageFound	(TEXT:"Your account was created successfully. You are now logged in.")	found at (986, 410)	31	on_customerregistration	E2E.script
+2026-11-11 15:47:15.655 +0530	LogSuccess		Assertion Succeeded: Registration failed(true: ImageFound(Text:"Your account was created successfully. You are now logged in.", WaitFor:10))	31	on_customerregistration	E2E.script
+2026-11-11 15:47:22.546 +0530	ImageFound	(TEXT:"Never")	Unable to Find Image (TEXT:"Never"). Text not found.	3	on_optionalpopups	CommonHandlers.script
+2026-11-11 15:47:22.558 +0530	Log		Never popup did not appear.	7	on_optionalpopups	CommonHandlers.script
+2026-11-11 15:47:29.216 +0530	ImageFound	(TEXT:"No, thanks")	Unable to Find Image (TEXT:"No, thanks"). Text not found.	3	on_optionalpopups	CommonHandlers.script
+2026-11-11 15:47:29.232 +0530	Log		No, thanks popup did not appear.	7	on_optionalpopups	CommonHandlers.script
+2026-11-11 15:47:30.901 +0530	click	(TEXT:"Log Out")	at (647, 570)	3	on_loginpage	E2E.script
+2026-11-11 15:47:36.775 +0530	ImageFound	(TEXT:"ATM Services")	found at (1043, 381)	5	on_loginpage	E2E.script
+2026-11-11 15:47:36.779 +0530	LogSuccess		Assertion Succeeded: user has not be logged out(true: ImageFound(Text:"ATM Services", WaitFor:10))	5	on_loginpage	E2E.script
+2026-11-11 15:47:38.652 +0530	click	(TEXT:"Username")	at (613, 395)	7	on_loginpage	E2E.script
+2026-11-11 15:47:39.803 +0530	typetext		srivigna657994	8	on_loginpage	E2E.script
+2026-11-11 15:47:42.308 +0530	click	(TEXT:"Password:")	at (613, 443)	10	on_loginpage	E2E.script
+2026-11-11 15:47:43.394 +0530	typetext		Srivigna@47	11	on_loginpage	E2E.script
+2026-11-11 15:47:49.115 +0530	click	(TEXT:"LOG IN")	at (645, 477)	13	on_loginpage	E2E.script
+2026-11-11 15:48:04.542 +0530	ImageFound	(TEXT:"Accounts Overview")	Unable to Find Image (TEXT:"Accounts Overview"). Text not found.	16	on_loginpage	E2E.script
+2026-11-11 15:48:04.580 +0530	EndTestCase		(Duration:"133.461", Errors:"1", Exceptions:"0", StartTime:"2026-11-11 15:45:51 +0530", Successes:"10", TestCase:"Main_Script.script", Warnings:"0")
+2026-11-11 15:48:04.749 +0530	FAILURE	Screen_Error.png	AssertionFailed: Accounts overview page not displayed(false: ImageFound(text:"Accounts Overview", WaitFor:10)) -- Execution Time 0:02:13 Main_Script.script

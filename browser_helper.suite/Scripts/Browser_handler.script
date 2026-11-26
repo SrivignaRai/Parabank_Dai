@@ -1,0 +1,35 @@
+﻿to handle Launch browser, applicationURL, pageText, screenshotName, waitTime:10
+	
+	try
+		
+		Typetext altKey, F4
+		wait 3
+		
+		TypeText WindowsKey, "r"
+		Wait 5
+		if ImageFound(Text:"Run", WaitFor:15) then
+			LogSuccess "PASS: Run window opened successfully."
+		else
+			LogError "FAIL: Run window did not open."
+			throw "RunWindowError", "Run window did not open successfully."
+		end if
+		
+		
+		TypeText browser && " " && applicationURL, Return
+		
+		if ImageFound(Text:pageText, WaitFor:waitTime) then
+			LogSuccess "PASS: " & pageText & " page displayed."
+			CommonHandlers.CaptureScreenshot screenshotName
+		else
+			LogError "FAIL: Application page not displayed - " & pageText
+			throw "ApplicationLaunchError", "Application page was not displayed."
+		end if
+		
+	catch launchError
+		LogError "FAIL: Application launch process failed."
+		LogError launchError.name
+		LogError launchError.reason
+		throw launchError
+	end try
+	
+end Launch

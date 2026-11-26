@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-10 15:25:26.854 +0530"
+ tests="1"  failures="1" errors="0" time="186.983000">
+  <properties>
+   <property name="RunDate" value="2026-11-10 15:25:26.854 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="8" status="failure"  time="186.958">
+    <failure type="FAILURE" message="AssertionFailed: Source account number mismatch(false: ImageFound(Text:accountNumber, WaitFor:10)) -- Execution Time 0:03:06 Main_Script.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

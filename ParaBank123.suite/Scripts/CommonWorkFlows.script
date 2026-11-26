@@ -1,0 +1,105 @@
+﻿-- Step 1 – Application launch
+
+to handle ApplicationLaunch 
+	params testCaseName
+	ReadTestData.TestData testCaseName
+	Browser_handler.Launch "chrome --incognito", "https://parabank.parasoft.com/", "Customer Login", "LoginScreen"
+	
+end ApplicationLaunch
+
+
+
+--Step 2 – Customer registration
+--registration details
+to handle CustomerRegistration
+	CommonHandlers.ClickOnText "Register"
+	
+	CommonHandlers.EnterFieldValue "First Name:", global testData.FirstName
+	CommonHandlers.EnterFieldValue "Last Name:", global testData.LastName
+	CommonHandlers.EnterFieldValue "Address:", global testData.Address
+	CommonHandlers.EnterFieldValue "City:", global testData.City, [50,0]
+	CommonHandlers.EnterFieldValue "State:", global testData.State
+	CommonHandlers.EnterFieldValue "Zip Code:", global testData.ZipCode
+	CommonHandlers.EnterFieldValue "Phone #:", global testData.Phone
+	CommonHandlers.EnterFieldValue "SSN:", global testData.SSN, [50,0]
+
+	put random(100000,999999) into randomNumber
+	put global testData."UsernamePrefix" & randomNumber into global testUsername
+	
+	
+	CommonHandlers.EnterFieldValue "Username:", global testUsername
+	CommonHandlers.EnterFieldValue "Password:", global testData.Password
+	CommonHandlers.EnterFieldValue "Confirm:", global testData.Password
+	
+	set the TextStyle to {caseSensitive:true}
+	CommonHandlers.ClickOnText "REGISTER"
+	set the TextStyle to []
+
+	CommonHandlers.ValidateText "Your account was created successfully. You are now logged in.", , CommonHandlers.ScreenPart("Center")
+	
+	CommonHandlers.OptionalPopups "Never"	
+	CommonHandlers.OptionalPopups "No, thanks"
+	
+	--return [global testUsername, global testData.Password]
+	
+end CustomerRegistration
+
+
+--Step 3 – Login & Validate customer welcome message
+to handle loginPage
+	
+	CommonHandlers.ClickOnText "Log Out"
+	
+	CommonHandlers.ValidateText "ATM Services", , CommonHandlers.ScreenPart("Center")
+	
+	CommonHandlers.EnterFieldValue "Username", global testUsername, [0,20]
+	
+	set the TextStyle to {caseSensitive:no, TextDifference:2}
+	CommonHandlers.ClickOnText "Password:", , [0,20]
+	set the TextStyle to []
+	
+	CommonHandlers.EnterText global testData.Password
+	
+	set the TextStyle to {caseSensitive:true}
+	CommonHandlers.ClickOnText "LOG IN"
+	set the TextStyle to []
+	
+	CommonHandlers.ValidateText "Accounts Overview", , CommonHandlers.ScreenPart("Center")
+	
+	put "Welcome " & global testData.FirstName & " " & global testData.LastName into welcomeMessage
+	
+	CommonHandlers.ValidateText welcomeMessage, , CommonHandlers.ScreenPart("Center")
+	
+	CommonHandlers.CaptureScreenshot "Login_Success"
+	
+end loginPage
+
+
+
+(*to handle loginPage testUsername, testPassword
+
+	CommonHandlers.ClickOnText "Log Out"
+	
+	CommonHandlers.ValidateText "ATM Services", , CommonHandlers.ScreenPart("Center")
+	
+	CommonHandlers.EnterFieldValue "Username", testUsername, [0,20]
+
+	set the TextStyle to {caseSensitive:no, TextDifference:2}
+	CommonHandlers.ClickOnText "Password:", , [0,20]
+	set the TextStyle to []
+
+	CommonHandlers.EnterText testPassword
+	
+	set the TextStyle to {caseSensitive:true}
+	CommonHandlers.ClickOnText "LOG IN"
+	set the TextStyle to []
+
+	CommonHandlers.ValidateText "Accounts Overview", , CommonHandlers.ScreenPart("Center")
+	
+	put "Welcome " & global testData.FirstName & " " & global testData.LastName into welcomeMessage
+	
+	CommonHandlers.ValidateText welcomeMessage, , CommonHandlers.ScreenPart("Center")
+	
+	CommonHandlers.CaptureScreenshot "Login_Success"
+
+end loginPage*)

@@ -1,0 +1,26 @@
+﻿2026-11-18 12:29:45.637 +0530	START		Running Test_AllProfileFields.script
+2026-11-18 12:29:45.844 +0530	set		SEARCHRECTANGLE = [[480,0],[1440,1080]]	3	on_test_allprofilefields	Test_AllProfileFields.script
+2026-11-18 12:29:47.195 +0530	imagerectangle	(TEXT:"First Name:")	at [861,412,930,422]	3	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:47.413 +0530	readtext		(935,407,1230,437)	10	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:47.472 +0530	Log		First Name: = kondra	12	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:48.628 +0530	imagerectangle	(TEXT:"Last Name:")	at [862,436,930,446]	3	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:48.877 +0530	readtext		(935,431,1230,461)	10	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:48.929 +0530	Log		Last Name: = Anjali	12	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:50.078 +0530	imagerectangle	(TEXT:"Address:")	at [875,460,930,470]	3	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:50.299 +0530	readtext		(935,455,1230,485)	10	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:50.378 +0530	Log		Address: = 25 Test Street	12	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:51.461 +0530	imagerectangle	(TEXT:"City:")	at [903,484,930,497]	3	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:51.766 +0530	readtext		(935,479,1230,512)	10	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:51.815 +0530	Log		City: = Adhilabad	12	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:53.192 +0530	imagerectangle	(TEXT:"State:")	at [896,508,930,518]	3	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:53.397 +0530	readtext		(935,503,1230,533)	10	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:53.462 +0530	Log		State: = Telangana	12	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:54.959 +0530	imagerectangle	(TEXT:"Zip Code:")	at [871,532,930,545]	3	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:55.142 +0530	readtext		(935,527,1230,560)	10	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:55.217 +0530	Log		Zip Code: = 500081	12	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:56.416 +0530	imagerectangle	(TEXT:"Phone #:")	at [877,556,930,566]	3	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:56.662 +0530	readtext		(935,551,1230,581)	10	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:56.745 +0530	Log		Phone #: = 9876543210	12	function_readvalueafterlabel	Test_AllProfileFields.script
+2026-11-18 12:29:56.818 +0530	set		SEARCHRECTANGLE = []	13	on_test_allprofilefields	Test_AllProfileFields.script
+2026-11-18 12:29:56.958 +0530	EndTestCase		(Duration:"11.321", Errors:"0", Exceptions:"0", StartTime:"2026-11-18 12:29:45 +0530", Successes:"1", TestCase:"Test_AllProfileFields.script", Warnings:"0")
+2026-11-18 12:29:57.059 +0530	SUCCESS		Execution Time 0:00:11 Test_AllProfileFields.script

@@ -1,0 +1,1 @@
+2026-11-10 17:36:35.420 +0530,Failure,0:04:10,1,0,0,20261110_173635.420/LogFile.txt,"","AssertionFailed -- Profile not updated.(false: ImageFound(text:""Profile Updated"",waitfor:10))",12

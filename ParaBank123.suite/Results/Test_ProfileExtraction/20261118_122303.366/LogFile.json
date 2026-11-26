@@ -1,0 +1,20 @@
+{
+	"entries": [
+		{
+				"message": "Running Test_ProfileExtraction.script",
+				"identifier": "START",
+				"timestamp": "2026-11-18 12:23:03.395 +0530"
+			},
+		{
+				"message": "(Duration:\"0.172\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-18 12:23:03 +0530\", Successes:\"1\", TestCase:\"Test_ProfileExtraction.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-18 12:23:03.571 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 Test_ProfileExtraction.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-18 12:23:03.688 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-18 12:23:03.397 +0530"
+}

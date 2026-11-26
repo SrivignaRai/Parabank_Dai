@@ -1,0 +1,1 @@
+2026-11-10 16:06:38.976 +0530,Failure,0:03:15,1,0,0,20261110_160638.976/LogFile.txt,"","AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:""$200.00"", WaitFor:5))",9

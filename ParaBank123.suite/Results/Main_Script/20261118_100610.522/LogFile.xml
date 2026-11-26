@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-18 10:06:10.522 +0530"
+ tests="1"  failures="7" errors="2" time="85.334000">
+  <properties>
+   <property name="RunDate" value="2026-11-18 10:06:10.522 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="32" status="error"  time="85.323">
+    <failure type="LogError" message="FAIL: Text not found - Your account was created successfully. You are now logged in." />
+    <failure type="LogError" message="Image Not Found" />
+    <failure type="LogError" message="WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Your account was created successfully. You are now logged in.&quot;)&quot; within 10.00 seconds. Text not found." />
+    <failure type="LogError" message="TEST EXECUTION STOPPED." />
+    <failure type="LogError" message="Image Not Found" />
+    <failure type="LogError" message="WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Your account was created successfully. You are now logged in.&quot;)&quot; within 10.00 seconds. Text not found." />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 6 -- Execution Time 0:01:25 Main_Script.script" />
+    <error type="Throw" message="Image Not Found - WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Your account was created successfully. You are now logged in.&quot;)&quot; within 10.00 seconds. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

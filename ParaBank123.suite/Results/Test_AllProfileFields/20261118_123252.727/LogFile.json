@@ -1,0 +1,219 @@
+{
+	"entries": [
+		{
+				"message": "Running Test_AllProfileFields.script",
+				"identifier": "START",
+				"timestamp": "2026-11-18 12:32:52.739 +0530"
+			},
+		{
+				"handlerName": "on_testdata",
+				"timestamp": "2026-11-18 12:32:52.897 +0530",
+				"message": "{Address:\"25 Test Street\", City:\"Adhilabad\", FirstName:\"Kondra\", LastName:\"Anjali\", Phone:\"9876543210\", State:\"Telangana\", ZipCode:\"500081\"}",
+				"scriptName": "ReadTestData.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:32:53.008 +0530",
+				"message": "SEARCHRECTANGLE = [[480,0],[1440,1080]]",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 6,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:32:54.356 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [861,412,930,422]",
+				"image": "(TEXT:\"First Name:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:32:54.583 +0530",
+				"message": "(935,407,1230,437)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:32:55.865 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [862,436,930,446]",
+				"image": "(TEXT:\"Last Name:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:32:56.053 +0530",
+				"message": "(935,431,1230,461)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:32:57.301 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [875,460,930,470]",
+				"image": "(TEXT:\"Address:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:32:57.560 +0530",
+				"message": "(935,455,1230,485)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:32:58.723 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [903,484,930,497]",
+				"image": "(TEXT:\"City:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:32:59.041 +0530",
+				"message": "(935,479,1230,512)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:33:00.381 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [896,508,930,518]",
+				"image": "(TEXT:\"State:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:33:00.587 +0530",
+				"message": "(935,503,1230,533)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:33:01.901 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [871,532,930,545]",
+				"image": "(TEXT:\"Zip Code:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:33:02.083 +0530",
+				"message": "(935,527,1230,560)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:33:03.292 +0530",
+				"scriptName": "Test_AllProfileFields.script",
+				"message": "at [877,556,930,566]",
+				"image": "(TEXT:\"Phone #:\")",
+				"handlerLine": 3,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "function_readvalueafterlabel",
+				"timestamp": "2026-11-18 12:33:03.547 +0530",
+				"message": "(935,551,1230,581)",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 10,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:33:03.670 +0530",
+				"message": "SEARCHRECTANGLE = []",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 18,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:33:03.909 +0530",
+				"message": "First Name Verification: PASS",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 50,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:33:04.004 +0530",
+				"message": "Last Name Verification: PASS",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 50,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:33:04.099 +0530",
+				"message": "Address Verification: PASS",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 50,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:33:04.210 +0530",
+				"message": "City Verification: PASS",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 50,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:33:04.307 +0530",
+				"message": "State Verification: PASS",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 50,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:33:04.405 +0530",
+				"message": "ZIP Code Verification: PASS",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 50,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_test_allprofilefields",
+				"timestamp": "2026-11-18 12:33:04.612 +0530",
+				"message": "Phone Verification: PASS",
+				"scriptName": "Test_AllProfileFields.script",
+				"handlerLine": 50,
+				"identifier": "LogSuccess"
+			},
+		{
+				"message": "(Duration:\"11.927\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-18 12:32:52 +0530\", Successes:\"7\", TestCase:\"Test_AllProfileFields.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-18 12:33:04.674 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:11 Test_AllProfileFields.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-18 12:33:04.820 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-18 12:32:52.746 +0530"
+}

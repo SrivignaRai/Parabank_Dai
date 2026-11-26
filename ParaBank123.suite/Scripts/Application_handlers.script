@@ -1,0 +1,268 @@
+﻿
+--Step 4 – Account overview
+to handle AccountOverview
+
+	CommonHandlers.ClickOnText "Accounts Overview", , [0,0], CommonHandlers.ScreenPart("LeftHalf")
+
+	CommonHandlers.CaptureScreenshot "AccountNumbers"
+	
+	wait 2
+	put CommonHandlers.ReadTextRelativeToText("Balance*", -130, 25, -75, 45) into global accountNumber
+	
+	set the TextStyle to {ignoreSpaces:yes}
+	CommonHandlers.ClickOnText global accountNumber 
+	set the TextStyle to []
+
+	if ImageFound(Text:"CHECKING", WaitFor:3) then
+		log "Account type CHECKING found"
+	else if ImageFound(Text:"SAVINGS", WaitFor:3) then
+		log "Account type SAVINGS found"		
+	else
+		LogError "Account Type Verification: FAIL"
+	end if
+	
+	
+	put CommonHandlers.ReadTextRelativeToText("Balance", 60, -5, 200, 15, 5) into balanceAmount
+	
+	put CommonHandlers.ReadTextRelativeToText("Available", 66, -5, 200, 15, 5) into availableAmount	
+	
+	log "Balance amount: " & balanceAmount
+	log "Available amount: " & availableAmount
+	
+	
+	if balanceAmount is availableAmount then
+		LogSuccess "PASS: Balance and Available amounts are equal."
+	else
+		LogError "FAIL: Balance and Available amounts are not equal."
+		log "Balance: " & balanceAmount
+		log "Available: " & availableAmount
+	end if
+	
+end AccountOverview
+
+-----------------------------------------------------------------------------
+
+--Step 5 – Open new account
+to handle newAccount
+	
+	CommonHandlers.ClickOnText "Open New Account", 
+	CommonHandlers.ClickOnText "CHECKING" 
+	CommonHandlers.ClickOnText "SAVINGS" 
+	
+	set the TextStyle to {caseSensitive:true}
+	CommonHandlers.ClickOnText "OPEN NEW ACCOUNT"
+	set the TextStyle to []
+
+	
+	CommonHandlers.ValidateText "Congratulations, your account is now open.", , CommonHandlers.ScreenPart("Center")
+	CommonHandlers.CaptureScreenshot "New_AccountNumber"
+	
+	put CommonHandlers.ReadTextRelativeToText("Your new account number:", 170, -5, 250, 25, 10) into global newAccountNumber
+	log global newAccountNumber
+	
+	
+end newAccount
+
+-----------------------------------------------------------------------------
+
+--Step 6 – Fund transfer
+to handle FundTransfer
+
+	CommonHandlers.ClickOnText "Transfer Funds" 
+	
+	CommonHandlers.EnterFieldValue "Amount:", global testData.Amount, [100,0]
+
+	set the TextStyle to {ignoreSpaces:yes}
+	CommonHandlers.ClickOnText "to account #", , [80,0]
+	set the TextStyle to []
+	
+	wait 2
+	CommonHandlers.ClickOnText global newAccountNumber 
+	
+	set the TextStyle to {caseSensitive:true}
+	CommonHandlers.ClickOnText "TRANSFER" 
+	set the TextStyle to []
+	
+	set the TextStyle to {textDifference:1}
+	CommonHandlers.ValidateText "Transfer Complete!", , CommonHandlers.ScreenPart("Center")
+	set the TextStyle to []
+	
+	put CommonHandlers.ReadTextRelativeToText("Transfer Complete!", 0, 17, 560, 67, 5) into successText
+	
+	CommonHandlers.ValidateText global testData.ExpectedAmount
+	
+	CommonHandlers.ValidateText global accountNumber
+	
+	CommonHandlers.ValidateText global newAccountNumber
+	
+	
+	CommonHandlers.ClickOnText "Accounts Overview", , [0,0], CommonHandlers.ScreenPart("LeftHalf")
+
+	put CommonHandlers.ReadTextRelativeToText("Balance", -10, 10, 95, 40, 5) into sourceBalance
+	log "Source Balance: " & sourceBalance
+	
+	put CommonHandlers.ReadTextRelativeToText("Balance", -10, 40, 95, 70, 5) into destinationBalance
+	log "Destination Balance: " & destinationBalance
+	
+	put CommonHandlers.ReadTextRelativeToText("Total", 29, -5, 179, 30, 5) into totalBalance
+	log "Total Balance: " & totalBalance
+	
+	put global testData.ExpectedSourceBalance into expectedSourceBalance
+	put global testData.ExpectedDestinationBalance into expectedDestinationBalance
+	put global testData.ExpectedTotalBalance into expectedTotalBalance
+	
+	
+	put ["Source Account Balance", "Destination Account Balance", "Total Balance"] into balanceNames
+
+	put [sourceBalance, destinationBalance, totalBalance] into actualBalances
+
+	put [expectedSourceBalance, expectedDestinationBalance, expectedTotalBalance] into expectedBalances
+
+	repeat with i = 1 to 3
+		
+		put item i of balanceNames into currentBalanceName
+		put item i of actualBalances into actualAmount
+		put item i of expectedBalances into expectedAmount
+		
+		if actualAmount is expectedAmount then
+			log currentBalanceName & " Verification: PASS"
+		else
+			log currentBalanceName & " Verification: FAIL - Mismatch"
+			log "Expected: " & expectedAmount
+			log "Actual: " & actualAmount
+			
+		end if		
+	end repeat
+	
+	
+end FundTransfer
+
+
+
+--Step 7 – Transaction verification
+to handle TransactionVerification
+	
+	put formattedTime("%m-%d-%Y") into global currentSystemDate
+	
+	Log "Current System Date: " & global currentSystemDate
+	
+	CommonHandlers.ClickOnText "Find Transactions"
+	
+	CommonHandlers.ClickOnText "Select an account:", , [100,0]
+
+	set the TextStyle to {textDifference:1}
+	CommonHandlers.ClickOnText global accountNumber,
+	set the TextStyle to []
+
+	CommonHandlers.ClickOnText "Between", , [65,0]
+	CommonHandlers.EnterText global currentSystemDate
+	
+	CommonHandlers.ClickOnText "Between", , [240,0]
+	CommonHandlers.EnterText global currentSystemDate
+	
+	CommonHandlers.ClickOnText "FIND TRANSACTIONS", , [0,0], CommonHandlers.SearchRectangleRelativeToText("Find by Date Range", -10, 0, 300, 150)
+
+	if ImageFound(text:"Funds Transfer Sent", waitFor:120) then
+		LogSuccess "Trasaction details found."
+	else
+		LogWarning "Expected transaction details not found within specified time"
+		throw "TransactionNotFound", "Expected transaction was not found."
+		
+	end if
+	
+	CommonHandlers.ClickOnText "Funds Transfer Sent", , [0,0], CommonHandlers.SearchRectangleRelativeToText("Funds Transfer Sent", -20, 15, 450, 50)
+	
+	CommonHandlers.ValidateText global testData.ExpectedAmount
+	CommonHandlers.ValidateText "Funds Transfer Sent", , CommonHandlers.ScreenPart("Center")
+	CommonHandlers.ValidateText "Debit", , CommonHandlers.ScreenPart("Center")
+	
+	
+end TransactionVerification
+
+
+--Step 8 – Update profile and logout
+to handle Update_Logout
+
+	CommonHandlers.ClickOnText "Update Contact Info"
+	
+	
+	CommonHandlers.EnterFieldValue "First Name:", global testData.UpdatedFirstName, [100,0]
+
+	CommonHandlers.EnterFieldValue "Last Name:", global testData.UpdatedLastName, [100,0]
+
+	CommonHandlers.EnterFieldValue "Address:", global testData.UpdatedAddress, [100,0]
+
+	CommonHandlers.EnterFieldValue "City:", global testData.UpdatedCity, [100,0]
+
+	CommonHandlers.EnterFieldValue "State:", global testData.State, [100,0]
+
+	CommonHandlers.EnterFieldValue "Zip Code:", global testData.UpdatedZipCode, [100,0]
+
+	CommonHandlers.EnterFieldValue "Phone #:", global testData.UpdatedPhone, [100,0]
+	
+	set the textstyle to {textDifference:1}
+	CommonHandlers.ClickOnText "UPDATE PROFILE", , [0,0], CommonHandlers.ScreenPart("BottomRightQuadrant")
+	set the textstyle to []
+	
+	CommonHandlers.ValidateText "Profile Updated", , CommonHandlers.ScreenPart("Center")
+	
+	CommonHandlers.ClickOnText "Update Contact Info"
+	
+	
+	set the SearchRectangle to CommonHandlers.ScreenPart("VerticalMiddle")
+	
+	put CommonHandlers.ReadTextRelativeToText("First Name:", 74, -5, 369, 25) into global savedFirstName
+	put CommonHandlers.ReadTextRelativeToText("Last Name:", 73, -5, 368, 25) into global savedLastName
+	put CommonHandlers.ReadTextRelativeToText("Address:", 60, -5, 355, 25) into global savedAddress
+	put CommonHandlers.ReadTextRelativeToText("City:", 32, -5, 327, 25) into global savedCity
+	put CommonHandlers.ReadTextRelativeToText("State:", 35, -5, 330, 25) into global savedState
+	put CommonHandlers.ReadTextRelativeToText("Zip Code:", 59, -5, 354, 28) into global savedZipCode
+	put CommonHandlers.ReadTextRelativeToText("Phone #:", 58, -5, 353, 25) into global savedPhone
+	
+	set the SearchRectangle to []
+
+	put ["First Name", "Last Name", "Address", "City", "State", "ZIP Code", "Phone"] into profileFieldNames
+
+	put [
+		global savedFirstName,
+		global savedLastName,
+		global savedAddress,
+		global savedCity,
+		global savedState,
+		global savedZipCode,
+		global savedPhone
+	] into actualProfileValues
+	
+	put [
+		global testData.UpdatedFirstName,
+		global testData.UpdatedLastName,
+		global testData.UpdatedAddress,
+		global testData.UpdatedCity,
+		global testData.State,
+		global testData.UpdatedZipCode,
+		global testData.UpdatedPhone
+	] into expectedProfileValues
+	
+	repeat with i = 1 to 7
+		
+		put item i of profileFieldNames into currentField
+		put item i of actualProfileValues into actualValue
+		put item i of expectedProfileValues into expectedValue
+		
+		if actualValue is expectedValue then
+			LogSuccess currentField & " Verification: PASS"
+		else
+			LogWarning currentField & " Verification: FAIL"
+			Log "Expected: " & expectedValue
+			Log "Actual: " & actualValue
+		end if
+		
+	end repeat
+	
+	CommonHandlers.ClickOnText "Log Out" 
+	
+	CommonHandlers.ValidateText "Customer Login", , CommonHandlers.ScreenPart("Center")
+	
+	
+end Update_Logout
+

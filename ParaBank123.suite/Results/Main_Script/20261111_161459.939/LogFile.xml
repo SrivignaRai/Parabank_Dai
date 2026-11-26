@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-11 16:14:59.939 +0530"
+ tests="1"  failures="1" errors="0" time="395.041000">
+  <properties>
+   <property name="RunDate" value="2026-11-11 16:14:59.939 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="18" status="failure"  time="395.023">
+    <failure type="FAILURE" message="AssertionFailed: Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5)) -- Execution Time 0:06:35 Main_Script.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

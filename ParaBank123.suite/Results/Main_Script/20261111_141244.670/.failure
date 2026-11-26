@@ -1,0 +1,1 @@
+2026-11-11 14:12:44.670 +0530,Failure,0:01:39,1,0,0,20261111_141244.670/LogFile.txt,"","AssertionFailed -- user has not be logged out(false: ImageFound(Text:""LATEST NEWS"", WaitFor:10))",2

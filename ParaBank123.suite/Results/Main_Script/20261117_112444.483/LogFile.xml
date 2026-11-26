@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-17 11:24:44.483 +0530"
+ tests="1"  failures="4" errors="0" time="173.526000">
+  <properties>
+   <property name="RunDate" value="2026-11-17 11:24:44.483 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="45" status="failure"  time="173.513">
+    <failure type="LogError" message="TEST EXECUTION STOPPED." />
+    <failure type="LogError" message="STUnknownMessage" />
+    <failure type="LogError" message="ERROR: No Such Command: &apos;capturefailurescreenshot&apos;" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 3 -- Execution Time 0:02:53 Main_Script.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

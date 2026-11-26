@@ -1,0 +1,1728 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<runHistory script="Main_Script">
+ <run>
+  <RunDate>2026-11-09 12:50:21.707 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>34.204000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261109_125021.707/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-09 12:59:04.583 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>30.380000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261109_125904.583/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-09 13:01:04.228 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>26.292000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261109_130104.228/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-09 13:06:43.988 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>76.279000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261109_130643.988/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;S SN:&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-09 14:03:39.738 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>61.426000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261109_140339.738/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-09 15:57:14.739 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>91.494000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261109_155714.739/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Registration failed(false: ImageFound(Text:&quot;Your account was created successfully. You are now logged in.&quot;, WaitFor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 09:43:39.257 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>168.445000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>4</Successes>
+  <LogFile>20261110_094339.257/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;16119&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 10:24:28.108 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>182.908000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>5</Successes>
+  <LogFile>20261110_102428.108/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;Your new account number: 21891&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 10:56:06.595 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>140.954000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>4</Successes>
+  <LogFile>20261110_105606.595/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;24666
+$515.50
+$515.5(&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 12:35:51.301 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>2.722000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261110_123551.301/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 12:36:02.604 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>141.915000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>4</Successes>
+  <LogFile>20261110_123602.604/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;15675&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 12:51:24.982 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>136.747000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>4</Successes>
+  <LogFile>20261110_125124.982/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;&#x27;Balam&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 13:06:08.141 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>166.676000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>7</Successes>
+  <LogFile>20261110_130608.141/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Source account number mismatch(false: ImageFound(Text:accountNumber, WaitFor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 14:03:49.885 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>197.523000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_140349.885/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;AND TRANSACTIONS&quot;)&quot;. Text not found.  Restricted Search Rectangle ((799,658),(1296,760))
+</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 14:14:19.964 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>186.294000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_141419.964/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 15:15:24.158 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>199.047000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_151524.158/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 15:25:26.854 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>186.983000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>7</Successes>
+  <LogFile>20261110_152526.854/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Source account number mismatch(false: ImageFound(Text:accountNumber, WaitFor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 15:31:55.913 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>215.474000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_153155.913/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 15:38:40.894 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>198.009000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_153840.894/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 15:43:11.224 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>211.331000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_154311.224/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;1 3788&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 16:06:38.976 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>195.108000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_160638.976/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 16:16:58.621 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>202.267000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_161658.621/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 16:25:10.859 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>277.915000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>12</Successes>
+  <LogFile>20261110_162510.859/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Profile not updated.(false: ImageFound(text:&quot;Profile Updated&quot;,waitfor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 16:56:50.910 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>197.562000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_165650.910/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;1 5564&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 17:36:35.420 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>250.421000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>12</Successes>
+  <LogFile>20261110_173635.420/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Profile not updated.(false: ImageFound(text:&quot;Profile Updated&quot;,waitfor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 17:43:07.309 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>245.041000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>12</Successes>
+  <LogFile>20261110_174307.309/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Profile not updated.(false: ImageFound(text:&quot;Profile Updated&quot;,waitfor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 18:02:25.390 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>180.909000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261110_180225.390/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>SenseTalk Runtime Exception -- Invalid operands for addition: expected numbers, dates and/or lists; got &#x27;[100,0]&#x27; and &#x27;&#x27;</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 18:06:13.470 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>450.486000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>12</Successes>
+  <LogFile>20261110_180613.470/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 18:15:19.608 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.157000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261110_181519.608/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>No Remote Connection -- typetext Error - Remote Connection Unavailable</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-10 18:15:50.758 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>52.451000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261110_181550.758/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>No Remote Connection -- ImageFound Error - Retrieving Frame Buffer:Unable to sync with connection thread
+Demo_SUT
+</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 09:39:39.121 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>213.371000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261111_093939.121/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 10:08:48.161 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>6.044000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261111_100848.161/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 10:09:28.405 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>72.649000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>4</Successes>
+  <LogFile>20261111_100928.405/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>STUnknownMessage -- ERROR: No Such Command: &#x27;navigatetoaccountsoverview&#x27;</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 10:13:27.493 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>188.353000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261111_101327.493/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 10:31:46.005 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>194.430000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261111_103146.005/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 12:44:28.912 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>210.357000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>9</Successes>
+  <LogFile>20261111_124428.912/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 14:12:44.670 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>99.304000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>2</Successes>
+  <LogFile>20261111_141244.670/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- user has not be logged out(false: ImageFound(Text:&quot;LATEST NEWS&quot;, WaitFor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 15:45:51.107 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>133.472000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>10</Successes>
+  <LogFile>20261111_154551.107/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Accounts overview page not displayed(false: ImageFound(text:&quot;Accounts Overview&quot;, WaitFor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 15:49:27.876 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>136.535000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>10</Successes>
+  <LogFile>20261111_154927.876/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Accounts overview page not displayed(false: ImageFound(text:&quot;Accounts Overview&quot;, WaitFor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 15:58:05.547 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>194.074000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>10</Successes>
+  <LogFile>20261111_155805.547/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Can&#x27;t Save File -- Unable to save file C:/Users/srivigna.rai/OneDrive - Ideabytes/Documents/Eggplant/ParaBank.suite/Screenshots/AccountNumbers.png</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 16:14:59.939 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>395.041000</Duration>
+  <Errors>1</Errors>
+  <Warnings>1</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>17</Successes>
+  <LogFile>20261111_161459.939/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 09:40:24.319 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>43.199000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261112_094024.319/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 09:41:34.951 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>402.564000</Duration>
+  <Errors>1</Errors>
+  <Warnings>1</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>18</Successes>
+  <LogFile>20261112_094134.951/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Transaction amount mismatch(false: ImageFound(Text:&quot;$200.00&quot;, WaitFor:5))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 09:55:51.332 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>240.306000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>18</Successes>
+  <LogFile>20261112_095551.332/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;1 5675&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 11:01:04.949 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>141.193000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>10</Successes>
+  <LogFile>20261112_110104.949/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>AssertionFailed -- Accounts overview page not displayed(false: ImageFound(text:&quot;Accounts Overview&quot;, WaitFor:10))</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 11:04:13.330 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>216.853000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>18</Successes>
+  <LogFile>20261112_110413.330/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- ImageRectangle Error - Unable To Find Image &quot;(TEXT:&quot;Balance&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 11:19:21.549 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>230.387000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>18</Successes>
+  <LogFile>20261112_111921.549/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 12:23:39.306 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>234.954000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>18</Successes>
+  <LogFile>20261112_122339.306/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;FIND TRANSACTIONS&quot;)&quot;. Text not found.  Restricted Search Rectangle ((798,675),(1228,775))
+</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 12:31:04.542 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>3.041000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261112_123104.542/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 14:00:10.138 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>305.286000</Duration>
+  <Errors>0</Errors>
+  <Warnings>1</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>22</Successes>
+  <LogFile>20261112_140010.138/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 14:20:39.240 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>264.898000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>21</Successes>
+  <LogFile>20261112_142039.240/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;UPDATE PROFILE&quot;)&quot;. Text not found.  Restricted Search Rectangle ((960,540),(1920,1080))
+</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 14:38:40.846 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>257.181000</Duration>
+  <Errors>0</Errors>
+  <Warnings>6</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>22</Successes>
+  <LogFile>20261112_143840.846/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-12 14:45:26.919 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>258.346000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>22</Successes>
+  <LogFile>20261112_144526.919/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-16 09:57:11.674 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>244.062000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>19</Successes>
+  <LogFile>20261116_095711.674/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-16 10:17:57.882 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>258.968000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>23</Successes>
+  <LogFile>20261116_101757.882/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-16 12:34:14.979 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>313.729000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>36</Successes>
+  <LogFile>20261116_123414.979/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-16 12:54:14.155 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>322.495000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>36</Successes>
+  <LogFile>20261116_125414.155/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-16 14:10:38.381 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>286.441000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>37</Successes>
+  <LogFile>20261116_141038.381/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-16 14:32:57.931 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>300.073000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>48</Successes>
+  <LogFile>20261116_143257.931/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-16 14:53:22.386 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>299.178000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>48</Successes>
+  <LogFile>20261116_145322.386/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-16 18:14:03.634 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>325.967000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>64</Successes>
+  <LogFile>20261116_181403.634/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 09:58:17.690 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>118.426000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>25</Successes>
+  <LogFile>20261117_095817.690/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 3</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 10:01:24.355 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>125.657000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>25</Successes>
+  <LogFile>20261117_100124.355/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 3</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 10:34:45.300 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.350000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261117_103445.300/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 3</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 10:38:23.469 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>212.921000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>49</Successes>
+  <LogFile>20261117_103823.469/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 10:42:30.951 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>323.987000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>64</Successes>
+  <LogFile>20261117_104230.951/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 11:24:24.329 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>12.472000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261117_112424.329/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 11:24:44.483 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>173.526000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>42</Successes>
+  <LogFile>20261117_112444.483/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 3</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 11:58:17.762 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.366000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261117_115817.762/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 3</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 12:01:02.317 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>94.267000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261117_120102.317/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 12:04:26.504 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>253.810000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>64</Successes>
+  <LogFile>20261117_120426.504/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 12:13:16.471 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>248.653000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>64</Successes>
+  <LogFile>20261117_121316.471/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 12:34:44.178 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>116.626000</Duration>
+  <Errors>4</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>23</Successes>
+  <LogFile>20261117_123444.178/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 4</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 12:39:14.688 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>118.208000</Duration>
+  <Errors>4</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>23</Successes>
+  <LogFile>20261117_123914.688/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 4</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 12:45:26.831 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>155.724000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>23</Successes>
+  <LogFile>20261117_124526.831/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 14:00:22.461 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>287.739000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>63</Successes>
+  <LogFile>20261117_140022.461/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 14:26:45.801 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>81.429000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>16</Successes>
+  <LogFile>20261117_142645.801/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 3</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 14:30:37.602 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>267.651000</Duration>
+  <Errors>4</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>61</Successes>
+  <LogFile>20261117_143037.602/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 4</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 14:54:18.635 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>111.072000</Duration>
+  <Errors>4</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>51</Successes>
+  <LogFile>20261117_145418.635/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 4</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 15:04:43.336 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>112.194000</Duration>
+  <Errors>4</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>51</Successes>
+  <LogFile>20261117_150443.336/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 4</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 15:13:17.643 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>110.103000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>51</Successes>
+  <LogFile>20261117_151317.643/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 15:29:11.703 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>104.432000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>51</Successes>
+  <LogFile>20261117_152911.703/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 16:01:08.742 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>102.860000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>51</Successes>
+  <LogFile>20261117_160108.742/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 16:11:35.945 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>107.760000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>23</Successes>
+  <LogFile>20261117_161135.945/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 17:11:07.615 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>296.025000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>133</Successes>
+  <LogFile>20261117_171107.615/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 17:57:19.575 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>194.006000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>49</Successes>
+  <LogFile>20261117_175719.575/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-17 18:01:39.702 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>202.242000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>49</Successes>
+  <LogFile>20261117_180139.702/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 09:36:15.189 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>76.173000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261118_093615.189/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 09:37:43.996 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>206.635000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>49</Successes>
+  <LogFile>20261118_093743.996/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 09:43:38.481 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>201.348000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>49</Successes>
+  <LogFile>20261118_094338.481/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 09:50:49.396 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>180.206000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>49</Successes>
+  <LogFile>20261118_095049.396/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:04:21.477 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>91.187000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>26</Successes>
+  <LogFile>20261118_100421.477/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:06:10.522 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>85.334000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>26</Successes>
+  <LogFile>20261118_100610.522/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:10:01.615 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>186.375000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>44</Successes>
+  <LogFile>20261118_101001.615/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:16:03.368 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>78.744000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>25</Successes>
+  <LogFile>20261118_101603.368/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:20:14.023 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>171.682000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>49</Successes>
+  <LogFile>20261118_102014.023/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:25:20.480 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>235.569000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>64</Successes>
+  <LogFile>20261118_102520.480/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:30:37.982 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>200.210000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>48</Successes>
+  <LogFile>20261118_103037.982/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:40:08.618 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>166.196000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>48</Successes>
+  <LogFile>20261118_104008.618/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:44:28.849 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>159.629000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>48</Successes>
+  <LogFile>20261118_104428.849/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:48:15.212 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>174.485000</Duration>
+  <Errors>6</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>48</Successes>
+  <LogFile>20261118_104815.212/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 6</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 10:59:52.458 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>324.450000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>89</Successes>
+  <LogFile>20261118_105952.458/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 11:10:12.542 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>314.906000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>89</Successes>
+  <LogFile>20261118_111012.542/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 12:13:45.965 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>261.705000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>77</Successes>
+  <LogFile>20261118_121345.965/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 12:38:44.058 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>320.756000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>96</Successes>
+  <LogFile>20261118_123844.058/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-18 12:53:44.441 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>418.376000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>96</Successes>
+  <LogFile>20261118_125344.441/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 09:52:34.076 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>327.419000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_095234.076/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 10:05:41.533 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>309.683000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_100541.533/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 10:45:33.161 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>139.208000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>35</Successes>
+  <LogFile>20261119_104533.161/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Welcome firstName lastName&quot;)&quot; within 10.00 seconds. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 10:51:05.251 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>269.799000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_105105.251/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 10:59:30.962 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>287.155000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_105930.962/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 11:12:10.920 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>186.950000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>50</Successes>
+  <LogFile>20261119_111210.920/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Transfer Complete!&quot;)&quot; within 10.00 seconds. Text not found.  Restricted Search Rectangle ((480,270),(1440,810))
+</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 11:15:49.476 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>261.786000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_111549.476/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 12:17:07.362 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>68.701000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>21</Successes>
+  <LogFile>20261119_121707.362/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 12:19:10.977 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>316.043000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_121910.977/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 12:40:15.065 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>281.226000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_124015.065/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 12:47:32.804 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>293.810000</Duration>
+  <Errors>4</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>83</Successes>
+  <LogFile>20261119_124732.804/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;UPDATE PROFILE&quot;)&quot;. Text not found.  Restricted Search Rectangle ((867,571),(1177,616))
+</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 14:13:12.270 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>201.730000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>47</Successes>
+  <LogFile>20261119_141312.270/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 14:18:48.900 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>177.436000</Duration>
+  <Errors>5</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>47</Successes>
+  <LogFile>20261119_141848.900/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;18894&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 14:32:59.610 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>264.494000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>94</Successes>
+  <LogFile>20261119_143259.610/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 1</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 14:39:21.361 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>243.883000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>94</Successes>
+  <LogFile>20261119_143921.361/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Script Error -- Number of Errors logged: 1</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 14:44:32.249 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>251.774000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_144432.249/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 14:53:21.506 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>249.153000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_145321.506/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 15:04:25.863 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>11.476000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261119_150425.863/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 15:05:05.138 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>46.666000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261119_150505.138/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 15:08:24.206 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>107.547000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261119_150824.206/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 15:15:58.976 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>9.845000</Duration>
+  <Errors>5</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261119_151558.976/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>DesktopValidationError -- Unable to detect Windows desktop.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 15:17:29.654 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>246.172000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_151729.654/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 15:30:43.035 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>297.874000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_153043.035/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 15:36:38.107 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>259.228000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261119_153638.107/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-19 18:17:40.201 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>38.308000</Duration>
+  <Errors>5</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261119_181740.201/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>ApplicationLaunchError -- Application page was not displayed.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 09:33:26.938 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>316.360000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261120_093326.938/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 14:34:50.857 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>251.889000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261120_143450.857/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 14:45:49.017 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>167.555000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>3</Exceptions>
+  <Successes>45</Successes>
+  <LogFile>20261120_144549.017/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Search Error -- click Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 14:49:13.534 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>318.886000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>95</Successes>
+  <LogFile>20261120_144913.534/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 17:09:20.783 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>29.605000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261120_170920.783/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Error Running Script Command -- click Error - Invalid Rectangle: {SearchRectangle:[]}</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 17:14:37.436 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>26.827000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261120_171437.436/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Search Error -- click Error - Searching For Image: Bad value for &lt;Unknown Context&gt;.  Looking for a point, got &#x27;hotspot&#x27;.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 17:17:18.868 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>26.783000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261120_171718.868/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Search Error -- click Error - Searching For Image: Bad value for &lt;Unknown Context&gt;.  Looking for a point, got &#x27;hotspot&#x27;.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 17:19:22.471 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>61.270000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>3</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261120_171922.471/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;First Name:&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 17:22:56.217 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>53.873000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>3</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261120_172256.217/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;First Name:&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 17:28:21.127 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>73.911000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>3</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261120_172821.127/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;First Name:&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 17:31:44.305 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>63.788000</Duration>
+  <Errors>3</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>3</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261120_173144.305/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- click Error - No Text Found On Screen: &quot;(TEXT:&quot;First Name:&quot;)&quot;. Text not found.</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-20 17:39:07.631 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>523.347000</Duration>
+  <Errors>0</Errors>
+  <Warnings>1</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>94</Successes>
+  <LogFile>20261120_173907.631/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+</runHistory>

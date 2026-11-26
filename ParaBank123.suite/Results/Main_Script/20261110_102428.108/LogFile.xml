@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="Main_Script_script" package="ParaBank.suite" timestamp="2026-11-10 10:24:28.108 +0530"
+ tests="1"  failures="1" errors="1" time="182.908000">
+  <properties>
+   <property name="RunDate" value="2026-11-10 10:24:28.108 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="Main_Script.script" assertions="6" status="error"  time="182.896">
+    <failure type="FAILURE" message="Image Not Found: click Error - No Text Found On Screen: &quot;(TEXT:&quot;Your new account number: 21891&quot;)&quot;. Text not found. -- Execution Time 0:03:02 Main_Script.script" />
+    <error type="Exception" message="No Text Found On Screen: &quot;(TEXT:&quot;Your new account number: 21891&quot;)&quot;. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

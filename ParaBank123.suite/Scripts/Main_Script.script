@@ -1,0 +1,17 @@
+﻿-- Load testdata
+--ReadTestData.TestData "TC_Parabank"
+
+CommonWorkFlows.ApplicationLaunch
+CommonWorkFlows.CustomerRegistration
+CommonWorkFlows.loginPage global testUsername, global testData."Password"
+Application_handlers.AccountOverview
+Application_handlers.newAccount
+Application_handlers.FundTransfer
+Application_handlers.TransactionVerification
+Application_handlers.Update_Logout
+
+
+
+
+
+

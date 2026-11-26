@@ -1,0 +1,20 @@
+{
+	"entries": [
+		{
+				"message": "Running UpdateProfile_Logout.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 17:31:53.490 +0530"
+			},
+		{
+				"message": "(Duration:\"0\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-10 17:31:53 +0530\", Successes:\"1\", TestCase:\"UpdateProfile_Logout.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 17:31:53.497 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 UpdateProfile_Logout.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-10 17:31:53.571 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 17:31:53.494 +0530"
+}

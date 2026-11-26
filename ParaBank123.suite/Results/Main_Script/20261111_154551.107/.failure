@@ -1,0 +1,1 @@
+2026-11-11 15:45:51.107 +0530,Failure,0:02:13,1,0,0,20261111_154551.107/LogFile.txt,"","AssertionFailed -- Accounts overview page not displayed(false: ImageFound(text:""Accounts Overview"", WaitFor:10))",10

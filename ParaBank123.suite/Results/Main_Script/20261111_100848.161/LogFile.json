@@ -1,0 +1,44 @@
+{
+	"entries": [
+		{
+				"message": "Running Main_Script.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 10:08:48.167 +0530"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-11 10:08:48.301 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 2,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-11 10:08:50.586 +0530",
+				"message": "chrome --incognito https://parabank.parasoft.com/[returnKey]",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applicationlaunch",
+				"timestamp": "2026-11-11 10:08:54.182 +0530",
+				"message": "Searching For Image: OCR Error: Operation was aborted",
+				"scriptName": "Application_Launch.script",
+				"handlerLine": 6,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"6.035\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-11 10:08:48 +0530\", Successes:\"0\", TestCase:\"Main_Script.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 10:08:54.206 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:06 Main_Script.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-11 10:08:54.220 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 10:08:48.170 +0530"
+}

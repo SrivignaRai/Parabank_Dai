@@ -1,0 +1,7 @@
+﻿to handle TestData testCaseName
+
+	put file ResourcePath("TestData.json") into jsonData
+	put JSONValue(jsonData).(testCaseName) into global testData
+	log global TestData
+	
+end TestData
