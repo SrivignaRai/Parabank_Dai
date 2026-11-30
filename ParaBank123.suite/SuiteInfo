@@ -1,1 +1,1 @@
-﻿{Schedules = (); ScriptMetaData = {}; SuiteEncodedTextKey = "xqVlz[xPH&#_@;mv"; helpedSuitesInfo = (); helperSuitesInfo = ({filePath = "<Suite_Root>/browser_helper_suites.suite"; }); }
+﻿{Schedules = (); ScriptMetaData = {}; SuiteEncodedTextKey = "xqVlz[xPH&#_@;mv"; helpedSuitesInfo = (); helperSuitesInfo = ({filePath = "<Suite_Root>/browser_helper.suite"; }); }
