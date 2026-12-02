@@ -1,0 +1,19 @@
+
+name: Eggplant DAI Test Execution
+
+on:
+  workflow_dispatch:
+
+jobs:
+  run-dai-tests:
+    name: Run ParaBank Test Configuration
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Run Eggplant DAI Tests
+        uses: keysight-eggplant/eggplant-github-action@latest
+        with:
+          serverURL: ${{ secrets.DAI_SERVER_URL }}
+          testConfigID: ${{ secrets.DAI_TEST_CONFIG_ID }}
+          clientID: ${{ secrets.DAI_CLIENT_ID }}
+          clientSecret: ${{ secrets.DAI_CLIENT_SECRET }}
