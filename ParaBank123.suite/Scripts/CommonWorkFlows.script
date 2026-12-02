@@ -26,12 +26,14 @@ to handle CustomerRegistration
 	put random(100000,999999) into randomNumber
 	put global testData."UsernamePrefix" & randomNumber into global testUsername
 	
+	Log "Generated Random Number: " & randomNumber
+	Log "Generated Username: " & global testUsername
 	
 	CommonHandlers.EnterFieldValue "Username:", global testUsername
 	CommonHandlers.EnterFieldValue "Password:", global testData.Password
 	CommonHandlers.EnterFieldValue "Confirm:", global testData.Password
 	
-	set the TextStyle to {caseSensitive:true}
+	(*set the TextStyle to {caseSensitive:true}
 	CommonHandlers.ClickOnText "REGISTER"
 	set the TextStyle to []
 
@@ -40,7 +42,31 @@ to handle CustomerRegistration
 	CommonHandlers.OptionalPopups "Never"	
 	CommonHandlers.OptionalPopups "No, thanks"
 	
-	--return [global testUsername, global testData.Password]
+	--return [global testUsername, global testData.Password]*)
+	
+	
+	set the TextStyle to {caseSensitive:true}
+	CommonHandlers.ClickOnText "REGISTER"
+	set the TextStyle to []
+
+	if CommonHandlers.IsTextPresent("Your account was created successfully. You are now logged in.", 5) then
+		
+		put "CREATED" into global registrationStatus
+		LogSuccess "New customer registration successful."
+		
+		CommonHandlers.OptionalPopups "Never"
+		CommonHandlers.OptionalPopups "No, thanks"
+		
+	else if CommonHandlers.IsTextPresent("This username already exists", 5) then
+		
+		put "EXISTS" into global registrationStatus
+		LogWarning "Username already exists. Proceeding with customer login."
+		
+	else
+		
+		throw "RegistrationError", "Registration failed. Expected message not found."
+		
+	end if
 	
 end CustomerRegistration
 
@@ -48,14 +74,25 @@ end CustomerRegistration
 --Step 3 – Login & Validate customer welcome message
 to handle loginPage
 	
-	CommonHandlers.ClickOnText "Log Out"
-	
-	CommonHandlers.ValidateText "ATM Services", , CommonHandlers.ScreenPart("Center")
+	if global registrationStatus is "CREATED" then
+		
+		CommonHandlers.ClickOnText "Log Out"
+		CommonHandlers.ValidateText "ATM Services", , CommonHandlers.ScreenPart("Center")
+		
+	else if global registrationStatus is "EXISTS" then
+		
+		Log "Existing customer detected. Proceeding with login."
+		
+	else
+		
+		throw "LoginError", "Registration status is not identified."
+		
+	end if
 	
 	CommonHandlers.EnterFieldValue "Username", global testUsername, [0,20]
 	
 	set the TextStyle to {caseSensitive:no, TextDifference:2}
-	CommonHandlers.ClickOnText "Password:", , [0,20]
+CommonHandlers.ClickOnText "Password:", , [0,20]
 	set the TextStyle to []
 	
 	CommonHandlers.EnterText global testData.Password

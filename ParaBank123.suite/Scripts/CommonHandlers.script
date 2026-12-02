@@ -132,7 +132,7 @@ to handle ReadTextRelativeToText referenceText, leftOffset, topOffset, rightOffs
 		
 		return extractedText
 		
-	catch readError
+		catch readError
 		LogError "FAIL: Unable to read text relative to - " & referenceText
 		throw readError
 	end try
@@ -195,3 +195,11 @@ function SearchRectangleRelativeToText referenceText, leftOffset, topOffset, rig
 end SearchRectangleRelativeToText
 
 -----------------------------------------------------------------
+
+function IsTextPresent targetText, waitTime:5
+	if ImageFound(Text:targetText, WaitFor:waitTime) then
+		return true
+	else
+		return false
+	end if
+end IsTextPresent
