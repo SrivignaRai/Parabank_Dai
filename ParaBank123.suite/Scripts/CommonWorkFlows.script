@@ -27,8 +27,13 @@ to handle CustomerRegistration
 	put global testData."UsernamePrefix" & randomNumber into global testUsername
 	
 	Log "Generated Random Number: " & randomNumber
+<<<<<<< HEAD
 	Log "Generated Username: " & global testUsername
 	
+=======
+    Log "Generated Username: " & global testUsername
+
+>>>>>>> origin/main
 	CommonHandlers.EnterFieldValue "Username:", global testUsername
 	CommonHandlers.EnterFieldValue "Password:", global testData.Password
 	CommonHandlers.EnterFieldValue "Confirm:", global testData.Password
