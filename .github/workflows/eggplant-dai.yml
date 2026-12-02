@@ -11,7 +11,7 @@ jobs:
 
     steps:
       - name: Run Eggplant DAI Tests
-        uses: keysight-eggplant/eggplant-github-action@latest
+        uses: keysight-eggplant/eggplant-github-action@v1.0.0
         with:
           serverURL: ${{ secrets.DAI_SERVER_URL }}
           testConfigID: ${{ secrets.DAI_TEST_CONFIG_ID }}
