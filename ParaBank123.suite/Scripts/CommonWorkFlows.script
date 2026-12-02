@@ -26,7 +26,9 @@ to handle CustomerRegistration
 	put random(100000,999999) into randomNumber
 	put global testData."UsernamePrefix" & randomNumber into global testUsername
 	
-	
+	Log "Generated Random Number: " & randomNumber
+    Log "Generated Username: " & global testUsername
+
 	CommonHandlers.EnterFieldValue "Username:", global testUsername
 	CommonHandlers.EnterFieldValue "Password:", global testData.Password
 	CommonHandlers.EnterFieldValue "Confirm:", global testData.Password
