@@ -195,11 +195,3 @@ function SearchRectangleRelativeToText referenceText, leftOffset, topOffset, rig
 end SearchRectangleRelativeToText
 
 -----------------------------------------------------------------
-
-function IsTextPresent targetText, waitTime:5
-	if ImageFound(Text:targetText, WaitFor:waitTime) then
-		return true
-	else
-		return false
-	end if
-end IsTextPresent
